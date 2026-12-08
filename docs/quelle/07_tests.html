@@ -1,0 +1,55 @@
+<h2 id="tests">Tests</h2>
+<h3 id="tests-methode">Testverfahren</h3>
+<p>Der automatische Test (<code>./test.sh</code>, auch Teil von <code>./build_docs.sh</code>) startet einen eigenen Webserver auf einem freien Port und prüft:</p>
+<ol>
+  <li><b>Erreichbarkeit:</b> App, Stylesheet, Kern, alle Bauteil-Skripte und die Doku-Website liefern HTTP-Status 200.</li>
+  <li><b>Selbsttest im echten Browser</b> (Chrome headless, Modus <code>?test=1</code>): Jedes Bauteil wird aufgebaut, jede Animation 120 Bilder lang gerechnet, danach jeder Regler auf Minimum, Maximum und Startwert gestellt und erneut gerechnet. Geprüft wird auf JavaScript-Fehler, ungültige Zahlen (<code>NaN</code>, <code>Infinity</code>) in Grafiken und Messanzeigen sowie auf Vollständigkeit der fünf Erklärabschnitte.</li>
+  <li><b>Beide Oberflächen in beiden Sprachen</b> (klassisch/„Jung“ × Deutsch/Englisch) durchlaufen denselben Selbsttest; in Englisch wird zusätzlich jeder Text ohne Übersetzung als Fehler gemeldet.</li>
+  <li><b>Zweisprachigkeit der Doku:</b> gleiche Kapitel in Deutsch und Englisch, Glossar und Zeitprotokoll vollständig zweisprachig.</li>
+  <li><b>Maus-Hilfe:</b> Jede Animation muss mindestens 3 erklärte Bauteile haben; jeder Hilfetext jedes Teils wird einmal angezeigt und auf sinnvollen Inhalt (keine leeren oder ungültigen Werte) geprüft.</li>
+  <li><b>Export</b> der Bauteil-Inhalte für die Doku funktioniert.</li>
+  <li><b>PDF</b> existiert und ist eine gültige PDF-Datei.</li>
+</ol>
+<p>Zusätzlich hat Claude alle Animationen per Bildschirmfoto <b>visuell geprüft</b> (siehe unten).</p>
+<h3 id="tests-sicht">Sichtprüfung (Pflicht nach jeder sichtbaren Änderung)</h3>
+<p class="merke">Nach jeder Änderung, die etwas sichtbar verändert, wird <b>jede betroffene Seite wirklich gerendert und angesehen</b> – in Chrome und Firefox, hell und dunkel, in Desktop- und Handybreite. Erst danach gilt eine Änderung als fertig.</p>
+<p>Zusätzlich prüft der Selbsttest die Darstellung automatisch. Für zwölf Seiten (beide Startseiten, vier Apps, beide Doku-Websites, zwei Bauteilseiten und die aufgeklappte Navigation) in drei Fenstergrößen (1280 × 900, 1800 × 1150 und 390 × 820) wird geprüft:</p>
+<ul>
+  <li><b>Kein seitliches Scrollen:</b> Nichts darf breiter sein als das Fenster. Tritt es doch auf, nennt die Meldung die verursachenden Elemente.</li>
+  <li><b>Bilder sind geladen</b> (<code>naturalWidth &gt; 0</code>) – außer solchen, die absichtlich erst beim Scrollen nachgeladen werden.</li>
+  <li><b>Bilder sind unverzerrt</b> (Seitenverhältnis weicht höchstens 25 % ab) und ragen weder aus der Seite noch aus ihrem Rahmen.</li>
+  <li><b>Stehende Ebenen bleiben schmal:</b> Alles, was beim Scrollen stehen bleibt (<code>position: fixed</code> oder <code>sticky</code>), darf zusammen höchstens ein Viertel der Fensterhöhe belegen – ein vom Benutzer aufgeklapptes Menü höchstens drei Fünftel.</li>
+  <li><b>Echtes Scrollen:</b> Die Seite wird bis zum Ende gescrollt; dabei muss sich die Scrollposition wirklich ändern und das Seitenende erreichbar sein.</li>
+  <li><b>Nichts wird dauerhaft verdeckt:</b> An Stichproben sichtbarer Überschriften und Karten wird mit <code>elementFromPoint</code> geprüft, dass keine stehende Ebene darüberliegt.</li>
+  <li><b>Kein Bedienelement ragt über den Fensterrand</b> – Links, Schalter, Eingabefelder und Auswahllisten müssen vollständig im Fenster liegen, außer sie stehen in einer Tabelle, die für sich scrollt.</li>
+</ul>
+<p class="merke">Diese Prüfungen entstanden aus einem von [Name] gemeldeten Fehler: Die Bauteil-Navigation der Version „Jung“ war mit wachsender Bauteilzahl so hoch geworden, dass sie als stehende Ebene über dem Seiteninhalt lag. Die bisherige Sichtprüfung hatte das nicht gefunden, weil sie nur den Zustand ganz oben auf der Seite betrachtete.</p>
+<p>Die <b>Symbole selbst</b> werden mit Pillow geprüft: In jedem Viertel jedes PNG müssen mehrere Farben vorkommen. Ein halb gerendertes oder leeres Bild fällt dadurch sofort auf – genau dieser Fehler war im Doku-Banner aufgetreten.</p>
+<h3 id="tests-geometrie">Automatische Geometrieprüfung der Zeichnungen</h3>
+<p>Jede Animation wird im Selbsttest zusätzlich rechnerisch auf Zeichenfehler geprüft – in jeder Reglerstellung, in beiden Oberflächen und beiden Sprachen:</p>
+<ul>
+  <li><b>Lose Leitungsenden:</b> Jedes Ende einer gezeichneten Leitung muss auf einem Anschlusspunkt liegen – auf dem Pin eines Schaltzeichens, einem Knoten, einer anderen Leitung, einem Symbolkörper oder einer Anschlussbeschriftung. Toleranz: ein halbes Pixel.</li>
+  <li><b>Linien durch Beschriftungen:</b> Keine Leitung darf das Textfeld einer Beschriftung durchqueren.</li>
+  <li><b>Außerhalb der Zeichenfläche:</b> Kein Symbol und kein Text darf über die <code>viewBox</code> hinausragen.</li>
+  <li><b>Kreuzende Leitungen:</b> Zwei Leitungen dürfen sich nur kreuzen, wenn sie verbunden sind (Knotenpunkt) oder wenn eine von ihnen mit einer <b>Leitungsbrücke</b> – einem kleinen Halbkreis – darüberspringt. So ist immer eindeutig, ob eine Verbindung besteht.</li>
+</ul>
+<p>Grundlage dafür ist die <b>Symbolbibliothek</b> <code>app/symbole.js</code>: Jedes Schaltzeichen (Transistor, FET, Thyristor, Triac, Diac, Operationsverstärker, IC-Block) zeichnet sich relativ zu seinem eigenen Bezugspunkt und meldet seine Anschlüsse zurück. Zusatzteile wie der Kernstrich einer Spule werden über eine Option des Symbols gezeichnet (<code>kern: 1</code>) und nicht mehr mit eigenen Koordinaten – genau dort war der gemeldete Fehler entstanden.</p>
+<p class="merke">Was die automatische Prüfung <b>nicht</b> kann: Sie erkennt nicht, ob ein Schaltzeichen der Norm entspricht, ob eine Schaltung fachlich richtig ist, ob ein Pfeil in die richtige Richtung zeigt oder ob ein Bild gut lesbar wirkt. Dafür bleibt die Sichtprüfung nötig – jedes Bild wird einzeln groß gerendert und angesehen.</p>
+<h3 id="tests-zeichnungen">Zeichnungsrevision: geprüfte Bilder und gefundene Fehler</h3>
+<!--GENERIERT:zeichnungen-->
+<h3 id="tests-ergebnis">Ergebnis des letzten Testlaufs</h3>
+<!--GENERIERT:tests-->
+<h3 id="tests-visuell">Visuelle Prüfung und behobene Fehler</h3>
+<table>
+  <tr><th>Gefunden bei</th><th>Problem</th><th>Behebung</th></tr>
+  <tr><td>Widerstand</td><td>Kennlinie zu flach (Achse bis 1,2 A, Werte nur im mA-Bereich)</td><td>Achse auf 150 mA angepasst</td></tr>
+  <tr><td>Diode</td><td>Elektronen im äußeren Stromkreis liefen in die falsche Richtung</td><td>Pfad umgekehrt: vom Minuspol zur Kathode</td></tr>
+  <tr><td>LED</td><td>Leuchtkreis verdeckte das Schaltzeichen</td><td>Zeichenreihenfolge geändert</td></tr>
+  <tr><td>LC-Schwingkreis</td><td>Beschriftungen überlappten Energiebalken und Leitungen</td><td>Beschriftungen versetzt</td></tr>
+  <tr><td>Alle</td><td>Formelzeichen wie „R_V“ wurden als Rohtext angezeigt</td><td>automatische Tiefstellung (R<sub>V</sub>) in Grafiken, Reglern und Texten</td></tr>
+  <tr><td>Relais</td><td>Anker berührte den Kontakt im angezogenen Zustand nicht; Freilauf-Elektronen liefen falsch herum; Beschriftungen überlappten</td><td>Kontaktposition, Flussrichtung und Beschriftungen korrigiert</td></tr>
+  <tr><td>Potentiometer</td><td>Stromanzeige am Endanschlag (0 % / 100 %) falsch</td><td>Stromberechnung für die Endstellungen ergänzt</td></tr>
+  <tr><td>Doku-Banner</td><td>Das Logo war nur zu einem Viertel sichtbar: <code>icon-128.png</code> war halb gerendert, weil Chrome bei genau dieser Fenstergröße ein unvollständiges Bild lieferte</td><td>Symbole werden jetzt einmal in 1024 px gerendert und daraus skaliert; jedes Bild wird nach dem Erzeugen auf Inhalt geprüft</td></tr>
+  <tr><td>Apps und Doku auf Handybreite</td><td>Seiten waren bis zu 578 px zu breit (Kopfzeile, breite Tabellen)</td><td>Kopfzeile bricht um und kürzt die Beschriftungen, breite Tabellen scrollen in einem eigenen Rahmen</td></tr>
+  <tr><td>LC-Schwingkreis</td><td>„Neu laden“ war als Umschalter mit Zeitverzögerung gebaut</td><td>neuer Bedienelement-Typ „Knopf“</td></tr>
+</table>

@@ -1,0 +1,25 @@
+
+Alle notwendigen Dateien, Tools und Programme liegen im Verzeichnis "/path/to/project" . Der
+Zugang erfolgt per Claude Remote Control.
+
+Es soll eine PDF-Datei angelegt werden, die stets auf dem neuesten Stand ist.
+Sie enthält alles, was recherchiert, getestet und entwickelt wurde,
+[Name]s Vorgaben, alle Aufrufe, die ein Nutzer zum Starten und Bedienen der Programme und
+Websites kennen muss, sowie die Zeiträume und Tokens jeder Aufgabe.
+Sie soll ansprechend und übersichtlich gestaltet und aufgebaut sein.
+
+Dieselben Inhalte und Vorgaben gelten für eine lokale Website, die ebenfalls jederzeit aktuell sein muss.
+
+Das Projekt beginnt bei null. Claude sucht alle Informationen selbst zusammen.
+
+Es gibt weder Termin noch Budget. Die Werkzeugwahl liegt bei Claude. Weitere Personen sind nicht beteiligt.
+
+Bei jedem Aufruf in der Doku steht der cd-Befehl in den Projektordner mit dabei.
+
+
+Fachbegriffe und Abkürzungen werden immer erklärt, gesammelt im Kapitel „Glossar:
+Fachbegriffe und Abkürzungen“ am Ende der Dokumentation.
+
+Es soll ein Programm werden, das elektronische Bauteile ausführlicher erklärt. Deren Aufbau, Wirkung, Wechselwirkung, ...
+Es sollen zu jedem Bauteil Animationen erstellt werden, die die Arbeitsweise zeigen.
+

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de" data-theme="dark" data-version="jung">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Elektronik? Easy!</title>
+<!-- Version „Jung“: eigene Oberfläche, aber dieselben Bauteildaten, Texte, Animationen und Hilfetexte wie ../app/ -->
+<link rel="stylesheet" href="../app/style.css">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="../assets/icon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/icon/icon-jung-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/icon/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../assets/icon/icon-jung-180.png">
+<meta name="theme-color" content="#0b0820">
+</head>
+<body>
+<div class="hintergrund" aria-hidden="true"><span></span><span></span><span></span></div>
+<header class="leiste">
+  <a class="marke" href="#"><span class="logo" aria-hidden="true">⚡</span> Elektronik? <em>Easy!</em></a>
+  <span class="leiste-rechts">
+    <span id="fortschritt" class="pille" title="So viele Bauteile hast du schon angeschaut"></span>
+    <a href="../app/index.html" class="leiste-link" title="Sachliche Oberfläche – gleiche Inhalte">Klassische Version</a>
+    <a href="../app-jung-en/index.html" class="leiste-link" data-mit-hash lang="en" title="English edition">🇬🇧 English</a>
+    <a href="../docs/site/index.html" class="leiste-link zweitrangig">📖 Doku</a>
+    <button id="thema" type="button" class="klein" title="Hell/Dunkel umschalten">🌗</button>
+  </span>
+</header>
+<nav id="nav" aria-label="Bauteile"></nav>
+<main id="inhalt"></main>
+<footer class="fuss">Gleiche Inhalte wie die <a href="../app/index.html">klassische Version</a> – nur bunter. 🔌 Läuft komplett offline.</footer>
+<script src="konfig.js"></script>
+<script src="../app/laden.js" data-sprache="de"></script>
+</body>
+</html>

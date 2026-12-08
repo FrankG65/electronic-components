@@ -1,0 +1,40 @@
+<h2 id="ueberblick">Projektüberblick</h2>
+<p>Ziel des Projekts ist ein Programm, das <b>elektronische Bauteile ausführlich erklärt</b> – ihren Aufbau, ihre Wirkung und ihre Wechselwirkung mit anderen Bauteilen – und zu <b>jedem Bauteil Animationen</b> zeigt, die die Arbeitsweise sichtbar machen. Das Projekt begann bei null; Werkzeugwahl und Inhalte stammen von Claude.</p>
+<div class="karten">
+  <div><b>Die App</b><br>Lokale Web-App (HTML, CSS, JavaScript) ohne Installation und ohne Internetzugang. {{BAUTEILZAHL}} Bauteile, {{ANIMATIONSZAHL}} interaktive Animationen mit Reglern, Messanzeigen und Maus-Hilfe – in zwei Oberflächen: klassisch und „Jung“ (bunt, modern).</div>
+  <div><b>Die Dokumentation</b><br>Diese Website und das gleichlautende PDF entstehen per Skript aus <i>einer</i> gemeinsamen Quelle und werden nach jeder Änderung neu gebaut.</div>
+  <div><b>Qualitätssicherung</b><br>Ein automatischer Selbsttest lädt jede Seite im echten Browser, stellt jeden Regler auf Minimum und Maximum und prüft auf Rechenfehler.</div>
+</div>
+<h3 id="ueberblick-stand">Aktueller Stand</h3>
+<table>
+  <tr><th>Bereich</th><th>Stand</th></tr>
+  <tr><td>Bauteile</td><td><!--GENERIERT:bauteilliste--></td></tr>
+  <tr><td>Je Bauteil</td><td>Schaltzeichen, Aufbau, Funktionsweise, Formeln und Kennwerte, typische Anwendungen, Wechselwirkung mit anderen Bauteilen, mindestens eine interaktive Animation</td></tr>
+  <tr><td>Animationen</td><td>{{ANIMATIONSZAHL}} interaktive Animationen, viele davon zeigen das Zusammenspiel mehrerer Bauteile (Einzelheiten im Kapitel „Die Bauteile“)</td></tr>
+  <tr><td>Oberflächen</td><td>klassisch (<code>app/</code>) und „Jung“ (<code>app-jung/</code>) – gleiche Inhalte aus einer Quelle</td></tr>
+  <tr><td>Sprachen</td><td>Deutsch und Englisch für beide Oberflächen, Startseite und Doku (Website + PDF); gemeinsame Quelle, englische Texte in <code>app/sprache/</code></td></tr>
+  <tr><td>Maus-Hilfe</td><td>Erklärfenster für jedes Schaltungsteil (Maus, Antippen, Tab-Taste), teils mit aktuellen Messwerten</td></tr>
+  <tr><td>Doku</td><td>Website <code>docs/site/index.html</code> und PDF <code>docs/Dokumentation_Simulation_elektronischer_Bauteile.pdf</code></td></tr>
+  <tr><td>Versionsverwaltung</td><td>Git-Repository im Projektordner (nur lokal, kein Push)</td></tr>
+</table>
+<h3 id="ueberblick-ordner">Ordnerstruktur</h3>
+<table>
+  <tr><th>Pfad</th><th>Inhalt</th></tr>
+  <tr><td><code>index.html</code></td><td>Startseite: Auswahl der Version (Klassisch / Jung) mit Vorschaubildern, Links zu Doku und PDF</td></tr>
+  <tr><td><code>start.sh</code></td><td>startet den lokalen Webserver und öffnet die Startseite mit der Versionsauswahl im Browser</td></tr>
+  <tr><td><code>build_docs.sh</code></td><td>Selbsttest + Neubau von Doku-Website und PDF</td></tr>
+  <tr><td><code>test.sh</code></td><td>nur die automatischen Tests</td></tr>
+  <tr><td><code>index-en.html</code>, <code>app-en/</code>, <code>app-jung-en/</code></td><td>englische Startseite und englische Fassungen beider Oberflächen (nur Seitengerüst, Inhalte aus <code>app/</code>)</td></tr>
+  <tr><td><code>README.md</code></td><td>englische Projektbeschreibung für GitHub (MIT-Lizenz)</td></tr>
+  <tr><td><code>github-export/</code></td><td>veröffentlichungsfertiger Export mit eigener Git-Historie (wird von <code>tools/github_export.sh</code> erzeugt, nicht im Hauptrepository)</td></tr>
+  <tr><td><code>assets/icon/</code></td><td>Projekt-Symbol als SVG-Quelle und die daraus erzeugten PNG-/ICO-Dateien</td></tr>
+  <tr><td><code>test.html</code></td><td>Testseite, die den Selbsttest im geöffneten Browser ausführt</td></tr>
+  <tr><td><code>app-jung/</code></td><td>Version „Jung“: nur eigene Oberfläche (<code>index.html</code>, <code>style.css</code>, <code>konfig.js</code>), Inhalte kommen aus <code>app/</code></td></tr>
+  <tr><td><code>app/</code></td><td>die Lern-App: <code>index.html</code>, <code>style.css</code>, <code>core.js</code> (Kern) und <code>bauteile/*.js</code> (ein Bauteil je Datei)</td></tr>
+  <tr><td><code>docs/quelle/</code></td><td>Kapitel der Dokumentation (HTML-Fragmente) – <b>hier wird die Doku bearbeitet</b></td></tr>
+  <tr><td><code>docs/daten/</code></td><td>Zeitprotokoll, Glossar, letztes Testergebnis (JSON)</td></tr>
+  <tr><td><code>docs/vorlage/</code></td><td>Seitenvorlage und Gestaltung (CSS) für Website und PDF</td></tr>
+  <tr><td><code>docs/site/</code></td><td>erzeugte Doku-Website mit Bildschirmfotos (nicht von Hand ändern)</td></tr>
+  <tr><td><code>tools/</code></td><td>Python-Skripte für Doku-Build und Selbsttest</td></tr>
+  <tr><td><code>Claude-Vorgaben-…txt</code></td><td>[Name]s Vorgaben (Original)</td></tr>
+</table>

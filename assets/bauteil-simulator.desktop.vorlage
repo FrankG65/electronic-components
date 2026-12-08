@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Component Simulator
+Name[de]=Bauteil-Simulator
+GenericName=Electronics learning app
+GenericName[de]=Lern-App für Elektronik
+Comment=Interactive animations of electronic components
+Comment[de]=Interaktive Animationen elektronischer Bauteile
+Exec=@PFAD@/start.sh
+Path=@PFAD@
+Icon=bauteil-simulator
+Terminal=true
+Categories=Education;Science;Electronics;
+Keywords=electronics;components;simulation;learning;Elektronik;Bauteile;
+StartupNotify=true

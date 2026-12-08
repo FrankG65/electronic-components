@@ -1,0 +1,72 @@
+<h2 id="entwicklung">Entwicklung: Aufbau der Software</h2>
+<h3 id="entwicklung-architektur">Architektur der App</h3>
+<p>Die App ist bewusst <b>ohne Build-Schritt und ohne Fremdbibliotheken</b> geschrieben: einfache Skriptdateien, die der Browser direkt lädt. Dadurch läuft sie über den lokalen Server <i>und</i> direkt per Doppelklick aus dem Dateisystem.</p>
+<table>
+  <tr><th>Datei</th><th>Aufgabe</th></tr>
+  <tr><td><code>app/index.html</code></td><td>Grundgerüst: Kopfleiste, Navigation, Inhaltsbereich; lädt Kern und Bauteile</td></tr>
+  <tr><td><code>app/style.css</code></td><td>Gestaltung, helles und dunkles Farbschema über CSS-Variablen, Zeichenstil der SVG-Grafiken</td></tr>
+  <tr><td><code>app/core.js</code></td><td>Kern: Bauteil-Registrierung, Zeichenhilfen (Schaltsymbole nach DIN EN 60617), Teilchenfluss, Diagramme, Regler, Animationsschleife, Seitenaufbau, Selbsttest- und Exportmodus</td></tr>
+  <tr><td><code>app/bauteile/*.js</code></td><td>je Bauteil: Texte, Schaltzeichen und Animationen (Simulationen)</td></tr>
+</table>
+<h3 id="entwicklung-kern">Bausteine des Kerns</h3>
+<ul>
+  <li><code>BT.register({...})</code> – meldet ein Bauteil an (Id, Name, Kurztext, Schaltzeichen, Abschnitte, Animationen).</li>
+  <li><code>BT.zweipol(...)</code> – zeichnet Widerstand, Kondensator, Spule, Diode, LED, Z-Diode, Batterie, Lampe, Spannungsquelle oder Schalter zwischen zwei beliebigen Punkten.</li>
+  <li><code>BT.Fluss</code> – bewegt Ladungsträger gleichmäßig entlang eines SVG-Pfades; Geschwindigkeit aus dem Strom (<code>BT.vAusStrom</code>).</li>
+  <li><code>BT.Zeitgraph</code> (Oszilloskop-Ansicht) und <code>BT.Kennlinie</code> (Kennlinie mit Arbeitspunkt).</li>
+  <li><code>BT.PN</code> – animierter PN-Übergang mit Löchern, Elektronen, Ionen, Sperrschicht und Photonen (genutzt von Diode und LED).</li>
+  <li><code>BT.baueSim</code> – baut aus einer Simulationsbeschreibung Zeichenfläche, Regler, Messanzeigen und Steuerknöpfe; eine gemeinsame <code>requestAnimationFrame</code>-Schleife ruft je Bild <code>update(ctx, dt)</code> auf.</li>
+</ul>
+<h3 id="entwicklung-versionen">Zwei Oberflächen, eine Quelle</h3>
+<p>Die Version „Jung“ lädt dieselben Skripte (<code>../app/core.js</code>, <code>../app/bauteile/*.js</code>) und das Basis-Stylesheet der klassischen Version. Vorher setzt <code>app-jung/konfig.js</code> das Objekt <code>window.BT_KONFIG</code>, das nur die Oberfläche ändert: Überschriften der Abschnitte, Starttext, Emojis und Sprüche, Fortschrittsanzeige, Weiter-Knöpfe, eigener Speicherplatz für Hell/Dunkel. <code>app-jung/style.css</code> überschreibt Farben, Formen und Layout. Ein neues Bauteil erscheint deshalb automatisch in beiden Versionen.</p>
+<h3 id="entwicklung-sprachen">Zwei Sprachen, eine Quelle</h3>
+<ul>
+  <li>Deutsch ist die Quellsprache der Bauteildateien. Die englischen Texte stehen in <code>app/sprache/en.js</code> (kurze Texte: Regler, Anzeigen, Hilfen; Schlüssel = deutscher Text) und <code>app/sprache/en-inhalt.js</code> (Name, Abschnitte und Animationstitel je Bauteil).</li>
+  <li>Die Sprache ergibt sich aus <code>&lt;html lang&gt;</code> der Seite. <code>BT.tr(text)</code> übersetzt kurze Texte automatisch (Beschriftungen, Anzeigen, Hilfen); Texte mit eingesetzten Messwerten stehen in den Bauteildateien als <code>BT.T('deutsch', 'english')</code>. Zahlen erscheinen im Englischen mit Dezimalpunkt.</li>
+  <li><b>Prüfung:</b> Im Selbsttest der englischen Seiten wird jeder angezeigte Text ohne englische Entsprechung gemeldet – der Test schlägt dann fehl. Ebenso müssen jedes Doku-Kapitel (<code>docs/quelle/</code> ↔ <code>docs/quelle-en/</code>), jeder Glossareintrag und jede Aufgabe im Zeitprotokoll zweisprachig sein.</li>
+  <li>Neues Bauteil zusätzlich: englische Texte in beiden Sprachdateien ergänzen.</li>
+</ul>
+<h3 id="entwicklung-hilfe">Maus-Hilfe</h3>
+<ul>
+  <li><code>BT.hilfe(element, titel, text)</code> hängt eine Erklärung an ein SVG-Element; <code>text</code> darf eine Funktion sein, die beim Anzeigen ausgewertet wird (aktuelle Messwerte).</li>
+  <li><code>BT.zweipol</code> versieht jedes Schaltsymbol automatisch mit dem Standardtext aus <code>BT.HILFE_TYP</code> und einer unsichtbaren Trefferfläche; Leitungen (<code>BT.draht</code>) bekommen eine breite unsichtbare Trefferlinie.</li>
+  <li>Ein gemeinsamer Tooltip reagiert auf Maus (<code>pointermove</code>), Antippen (<code>pointerdown</code>) und Tastaturfokus (<code>focusin</code>, Tab-Taste).</li>
+  <li>Vorführmodus für Doku-Bilder: <code>?hilfe=N</code> zeigt die Hilfe des N-ten Teils.</li>
+</ul>
+<h3 id="entwicklung-neues-bauteil">Ein neues Bauteil hinzufügen</h3>
+<ol>
+  <li>Datei <code>app/bauteile/NAME.js</code> nach dem Muster unten anlegen.</li>
+  <li>In <code>app/index.html</code> ein <code>&lt;script src="bauteile/NAME.js"&gt;&lt;/script&gt;</code> ergänzen.</li>
+  <li>Neue Fachbegriffe in <code>docs/daten/glossar.json</code> eintragen.</li>
+  <li><code>./build_docs.sh</code> ausführen – Test, Website und PDF übernehmen das Bauteil automatisch.</li>
+</ol>
+<pre class="befehl"><code>BT.register({
+  id: 'beispiel', name: 'Beispiel', kurz: 'Ein Satz, was das Bauteil tut.',
+  symbol(svg) { BT.zweipol(svg, 'R', 15, 50, 145, 50); },
+  abschnitte: { aufbau: '…', funktion: '…', formeln: '…', anwendungen: '…', wechselwirkung: '…' },
+  sims: [{
+    titel: 'Titel der Animation', beschreibung: 'Was man sieht.',
+    regler: [{ id: 'U', label: 'Spannung U', min: 0, max: 12, wert: 5, einheit: 'V' }],
+    setup(c) { /* Zeichnung in c.svg aufbauen */ },
+    aenderung(c) { /* auf Reglerwerte c.p.U reagieren */ },
+    update(c, dt) { /* je Bild animieren, c.anzeige('Name', 'Wert') */ },
+  }],
+});</code></pre>
+<h3 id="entwicklung-doku">Aufbau der Dokumentation</h3>
+<p>Website und PDF haben dieselbe Quelle. <code>tools/build_docs.py</code> erledigt:</p>
+<ol>
+  <li>Kapitel aus <code>docs/quelle/NN_*.html</code> in Nummernreihenfolge einlesen.</li>
+  <li>Platzhalter ersetzen: [Name]s Vorgaben (wörtlich aus der TXT-Datei), Bauteil-Inhalte (per Chrome aus der App exportiert, Modus <code>?export=1</code>), Bildschirmfotos jeder Animation (Modus <code>?bild=1</code>), Testergebnis, Zeitprotokoll, Git-Änderungsprotokoll, Glossar.</li>
+  <li>Überschriften nummerieren, Inhaltsverzeichnis erzeugen, prüfen, ob jede Abkürzung im Glossar steht.</li>
+  <li>Website <code>docs/site/index.html</code> schreiben (mit Kopier-Knöpfen für Befehle).</li>
+  <li>Dieselbe Seite mit Chrome headless als A4-PDF drucken (Druck-CSS: Titelseite, Inhaltsverzeichnis, Kapitel je neue Seite, Seitenzahlen).</li>
+</ol>
+<p>Die Bauteiltexte stehen nur an einer Stelle – im Programm. So können App und Doku nicht auseinanderlaufen.</p>
+<h3 id="entwicklung-entscheidungen">Gestaltungsentscheidungen</h3>
+<ul>
+  <li><b>SVG statt Canvas:</b> gestochen scharf in jeder Größe, mit CSS einfärbbar (Hell/Dunkel), im PDF als Vektorgrafik druckbar.</li>
+  <li><b>Elektronen statt technischer Stromrichtung</b> in den Animationen, weil sie zeigen, was physikalisch passiert; die technische Stromrichtung wird in den Texten erklärt.</li>
+  <li><b>Zeitlupe</b> für schnelle Vorgänge, jeweils im Beschreibungstext angegeben.</li>
+  <li><b>Messanzeigen mit SI-Vorsätzen</b> und deutschem Dezimalkomma (z.&nbsp;B. „12,3 mA“).</li>
+  <li><b>Barrierearmut:</b> Beschriftete Regler (<code>label</code>), Tastaturbedienung der Standard-Bedienelemente, <code>aria</code>-Beschreibungen der Grafiken, Rücksicht auf „reduzierte Bewegung“.</li>
+</ul>

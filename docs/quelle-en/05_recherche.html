@@ -1,0 +1,45 @@
+<h2 id="recherche">Research</h2>
+<h3 id="recherche-werkzeuge">Tools available on the computer</h3>
+<p>Before choosing the tools, Claude checked what was already installed on the development computer (Ubuntu 26.04.1 LTS) – the goal was <b>not having to install anything with <code>sudo</code></b>.</p>
+<table>
+  <tr><th>Tool</th><th>Result</th><th>Used for</th></tr>
+  <tr><td>Python</td><td>3.14 available</td><td>web server (<code>http.server</code>), documentation build, tests</td></tr>
+  <tr><td>Git</td><td>available</td><td>version control</td></tr>
+  <tr><td>Google Chrome</td><td>version 158 available</td><td>headless mode: PDF printing, screenshots, browser tests</td></tr>
+  <tr><td>Node.js / npm</td><td>not available</td><td>not needed – the app needs no build step</td></tr>
+  <tr><td>pandoc, WeasyPrint, wkhtmltopdf</td><td>not available</td><td>not needed – Chrome creates the PDF</td></tr>
+  <tr><td>Python package <code>markdown</code></td><td>not available</td><td>therefore the documentation source is HTML fragments instead of Markdown</td></tr>
+</table>
+<p><b>Decision:</b> HTML/CSS/JavaScript for the app, HTML fragments + JSON as documentation source, Python standard library for build and tests, headless Chrome for PDF and screenshots. <b>No additional software was installed.</b></p>
+
+<h3 id="recherche-fachlich">Technical background</h3>
+<p>The explanations, formulas and ratings were compiled by Claude from knowledge of electrical engineering and semiconductor physics (textbook knowledge, typical datasheet values of common components). Main topics:</p>
+<table>
+  <tr><th>Topic</th><th>Basis</th><th>Used for</th></tr>
+  <tr><td>Ohm’s law, power, series/parallel circuits, Kirchhoff’s laws</td><td>basics of electrical engineering</td><td>resistor, potentiometer</td></tr>
+  <tr><td>Charging/discharging curve, time constant τ = R·C</td><td>first-order differential equation</td><td>capacitor</td></tr>
+  <tr><td>Self-induction, Lenz’s law, τ = L/R</td><td>law of induction</td><td>inductor, relay</td></tr>
+  <tr><td>LC resonant circuit, Thomson’s formula</td><td>coupled differential equations</td><td>inductor</td></tr>
+  <tr><td>PN junction, space-charge region, Shockley equation</td><td>semiconductor physics</td><td>diode, LED, Zener diode</td></tr>
+  <tr><td>Band gap and wavelength (E = h·c/λ)</td><td>solid-state physics</td><td>LED</td></tr>
+  <tr><td>Zener and avalanche breakdown</td><td>semiconductor physics</td><td>Zener diode</td></tr>
+  <tr><td>Current gain, operating regions, Ebers-Moll (simplified)</td><td>bipolar transistor models</td><td>transistor</td></tr>
+  <tr><td>Square-law MOSFET model (Shichman-Hodges), inversion channel</td><td>field-effect transistor models</td><td>MOSFET</td></tr>
+  <tr><td>Circuit symbols</td><td>standard IEC 60617</td><td>all components</td></tr>
+</table>
+<p><b>Example components with typical datasheet values:</b> 1N4007, 1N4148 (diodes), ZPD 5.1 / BZX55C5V1 (Zener diode), BC547 (NPN), IRLZ44N, 2N7000 (MOSFET), 5 mm LEDs.</p>
+<p class="hinweis"><b>Note:</b> no online research took place so far. The datasheet values quoted are typical values from Claude’s knowledge and should be checked against the manufacturer’s datasheet before designing a real circuit (see “Open points”).</p>
+
+<h3 id="recherche-modelle">Models and deliberate simplifications in the animations</h3>
+<table>
+  <tr><th>Animation</th><th>Model</th><th>Simplification</th></tr>
+  <tr><td>All</td><td>particle speed from current</td><td>compressed logarithmically so that µA and A both stay visible; the real drift speed in metals is a fraction of a mm/s</td></tr>
+  <tr><td>RC, RL circuit</td><td>numerical integration (Euler method, 10 sub-steps per frame)</td><td>ideal components; RL in 10× slow motion</td></tr>
+  <tr><td>LC resonant circuit</td><td>symplectic Euler method (energy-conserving), 40 sub-steps</td><td>500× slow motion; losses combined in one resistor</td></tr>
+  <tr><td>Diode</td><td>Shockley equation, I<sub>S</sub> = 1 nA, n = 2</td><td>no bulk resistance, no breakdown; depletion width ∝ √(U<sub>D</sub> − U)</td></tr>
+  <tr><td>LED</td><td>Shockley characteristic scaled so that exactly 20 mA flow at U<sub>F</sub>; operating point by bisection</td><td>U<sub>F</sub> per colour as a typical value</td></tr>
+  <tr><td>Zener diode</td><td>knee characteristic with r<sub>Z</sub> = 5 Ω</td><td>no temperature effect</td></tr>
+  <tr><td>NPN transistor</td><td>I<sub>C</sub> = min(B·I<sub>B</sub>, limit set by load circuit); inside view: I<sub>C</sub> = I<sub>S</sub>·e<sup>U<sub>BE</sub>/U<sub>T</sub></sup></td><td>B constant, soft U<sub>BE</sub> threshold; inside view with B = 10 for clarity</td></tr>
+  <tr><td>MOSFET</td><td>square-law model, U<sub>th</sub> = 2 V, K = 50 mA/V²</td><td>no channel-length modulation, no sub-threshold current</td></tr>
+  <tr><td>Relay</td><td>RL circuit, hysteresis 70/35 mA, spark modelled as a 10 kΩ arc</td><td>300× slow motion; armature moves at constant speed</td></tr>
+</table>

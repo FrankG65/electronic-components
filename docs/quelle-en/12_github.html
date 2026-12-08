@@ -1,0 +1,29 @@
+<h2 id="github">GitHub export and publication</h2>
+<p>For publication there is a <b>separate, clean export</b> into its own folder with a <b>fresh Git history</b>. The original project folder stays unchanged and is not uploaded, so the old commits containing the personal path stay private.</p>
+<h3 id="github-export">Creating the export</h3>
+<pre class="befehl"><code>cd /path/to/project
+./tools/github_export.sh</code></pre>
+<p>The script runs in six steps: self-test, copy files, anonymise the requirements file and re-point the links, rebuild the documentation inside the export (with a neutral path), strict check for personal data, create a fresh Git history with one commit. <b>Nothing is pushed.</b></p>
+<p>A different target folder can be given:</p>
+<pre class="befehl"><code>cd /path/to/project
+./tools/github_export.sh ~/projects/component-simulator</code></pre>
+<h3 id="github-inhalt">What the export contains</h3>
+<table>
+  <tr><th>Topic</th><th>In the export</th></tr>
+  <tr><td>Default language</td><td><b>English</b>: <code>index.html</code> is the English start page, the German one is <code>index-de.html</code> and is reachable through the language switch</td></tr>
+  <tr><td>Languages</td><td>both – all four app editions, both documentation websites and both PDFs</td></tr>
+  <tr><td>Paths</td><td>all commands use <code>/path/to/project</code> instead of a personal folder; the requirement “a cd command with every call” is kept</td></tr>
+  <tr><td>Personal data</td><td>none: no home path, no user name, no e-mail address, no log paths; the quoted requirements text uses placeholders</td></tr>
+  <tr><td>Licence</td><td><code>LICENSE</code> with the MIT licence, “Copyright (c) 2026 FrankG65” (year and name are set at the top of <code>tools/github_export.sh</code>)</td></tr>
+  <tr><td>README</td><td>English project description with images, quick start and project structure</td></tr>
+  <tr><td>Git</td><td>a new repository with exactly one commit; the original folder and its history are left out</td></tr>
+</table>
+<h3 id="github-upload">Uploading with GitHub Desktop</h3>
+<ol>
+  <li>In GitHub Desktop choose <b>File → Add Local Repository…</b> and select the <code>github-export</code> folder.</li>
+  <li>Click <b>Publish repository</b> at the top, choose a name (e.g. <code>electronic-components-simulator</code>) and decide whether the repository should be public or private. Clear “Keep this code private” to make it public.</li>
+  <li>After every new package, create the export again. Because this creates a fresh history, use <b>Publish</b> or <b>Push</b> again in GitHub Desktop; for an already published repository a <i>force push</i> is needed, or copy the files into the existing clone and commit there.</li>
+</ol>
+<p class="merke">Before every upload the export script automatically checks for personal data. The check can also be run on its own:</p>
+<pre class="befehl"><code>cd /path/to/project/github-export
+python3 tools/veroeffentlichung_pruefen.py --alle --erlaubt FrankG65</code></pre>

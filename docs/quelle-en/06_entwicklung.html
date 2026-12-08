@@ -1,0 +1,73 @@
+<h2 id="entwicklung">Development: software structure</h2>
+<h3 id="entwicklung-architektur">Architecture of the app</h3>
+<p>The app is deliberately written <b>without a build step and without third-party libraries</b>: plain script files that the browser loads directly. It therefore runs via the local server <i>and</i> directly from the file system.</p>
+<table>
+  <tr><th>File</th><th>Purpose</th></tr>
+  <tr><td><code>app/index.html</code>, <code>app-en/index.html</code></td><td>page frame (German/English): header, navigation, content area; loads core, language files and components</td></tr>
+  <tr><td><code>app/style.css</code></td><td>styling, light and dark scheme via CSS variables, drawing style of the SVG graphics</td></tr>
+  <tr><td><code>app/core.js</code></td><td>core: component registration, language handling, drawing helpers (circuit symbols according to IEC 60617), particle flow, diagrams, controls, mouse help, animation loop, page layout, self-test and export modes</td></tr>
+  <tr><td><code>app/bauteile/*.js</code></td><td>per component: texts, circuit symbol and animations (simulations)</td></tr>
+  <tr><td><code>app/sprache/en.js</code>, <code>en-inhalt.js</code></td><td>English texts</td></tr>
+</table>
+<h3 id="entwicklung-kern">Building blocks of the core</h3>
+<ul>
+  <li><code>BT.register({...})</code> – registers a component (id, name, summary, circuit symbol, sections, animations).</li>
+  <li><code>BT.zweipol(...)</code> – draws a resistor, capacitor, inductor, diode, LED, Zener diode, battery, lamp, voltage source or switch between any two points, including mouse help.</li>
+  <li><code>BT.Fluss</code> – moves charge carriers evenly along an SVG path; speed derived from the current (<code>BT.vAusStrom</code>).</li>
+  <li><code>BT.Zeitgraph</code> (oscilloscope view) and <code>BT.Kennlinie</code> (characteristic with operating point).</li>
+  <li><code>BT.PN</code> – animated PN junction with holes, electrons, ions, depletion layer and photons (used by diode and LED).</li>
+  <li><code>BT.baueSim</code> – builds drawing area, controls, meters and buttons from a simulation description; one shared <code>requestAnimationFrame</code> loop calls <code>update(ctx, dt)</code> every frame.</li>
+</ul>
+<h3 id="entwicklung-versionen">Two interfaces, one source</h3>
+<p>The “young” edition loads the same scripts (<code>../app/core.js</code>, <code>../app/bauteile/*.js</code>) and the base stylesheet of the classic edition. Before that, <code>app-jung/konfig.js</code> sets the object <code>window.BT_KONFIG</code>, which only changes the interface: section headings, start text, emojis and slogans, progress tracker, next buttons, separate storage for light/dark. <code>app-jung/style.css</code> overrides colours, shapes and layout. A new component therefore appears automatically in all editions.</p>
+<h3 id="entwicklung-sprachen">Two languages, one source</h3>
+<ul>
+  <li>German is the source language of the component files. The English texts are in <code>app/sprache/en.js</code> (short texts: controls, meters, help texts; key = German text) and <code>app/sprache/en-inhalt.js</code> (name, sections and animation titles per component).</li>
+  <li>The language follows <code>&lt;html lang&gt;</code> of the page. <code>BT.tr(text)</code> translates short texts automatically (labels, meters, help texts); texts with inserted values are written in the component files as <code>BT.T('German', 'English')</code>. Numbers use a decimal point in English.</li>
+  <li><b>Check:</b> the self-test of the English pages reports every displayed text without an English translation – the test then fails. Likewise every documentation chapter (<code>docs/quelle/</code> ↔ <code>docs/quelle-en/</code>), every glossary entry and every task in the time log must be bilingual.</li>
+</ul>
+<h3 id="entwicklung-hilfe">Mouse help</h3>
+<ul>
+  <li><code>BT.hilfe(element, title, text)</code> attaches an explanation to an SVG element; <code>text</code> may be a function that is evaluated when the help is shown (current values).</li>
+  <li><code>BT.zweipol</code> automatically gives every circuit symbol the standard text from <code>BT.HILFE_TYP</code> and an invisible hit area; wires (<code>BT.draht</code>) get a wide invisible hit line.</li>
+  <li>One shared tooltip reacts to mouse (<code>pointermove</code>), tap (<code>pointerdown</code>) and keyboard focus (<code>focusin</code>, Tab key).</li>
+  <li>Demo mode for documentation images: <code>?hilfe=N</code> shows the help of the N-th part.</li>
+</ul>
+<h3 id="entwicklung-neues-bauteil">Adding a new component</h3>
+<ol>
+  <li>Create <code>app/bauteile/NAME.js</code> following the pattern below.</li>
+  <li>Add a <code>&lt;script src="…/bauteile/NAME.js"&gt;&lt;/script&gt;</code> line to all four app pages.</li>
+  <li>Add the English texts to <code>app/sprache/en.js</code> and <code>app/sprache/en-inhalt.js</code>.</li>
+  <li>Add new technical terms to <code>docs/daten/glossar.json</code> (German and English).</li>
+  <li>Run <code>./build_docs.sh</code> – tests, websites and PDFs include the component automatically.</li>
+</ol>
+<pre class="befehl"><code>BT.register({
+  id: 'beispiel', name: 'Beispiel', kurz: 'One sentence about what the component does.',
+  symbol(svg) { BT.zweipol(svg, 'R', 15, 50, 145, 50); },
+  abschnitte: { aufbau: '…', funktion: '…', formeln: '…', anwendungen: '…', wechselwirkung: '…' },
+  sims: [{
+    titel: 'Title of the animation', beschreibung: 'What you see.',
+    regler: [{ id: 'U', label: 'Spannung U', min: 0, max: 12, wert: 5, einheit: 'V' }],
+    setup(c) { /* build the drawing in c.svg */ },
+    aenderung(c) { /* react to control values c.p.U */ },
+    update(c, dt) { /* animate every frame, c.anzeige('Name', 'value') */ },
+  }],
+});</code></pre>
+<h3 id="entwicklung-doku">How the documentation is built</h3>
+<p>Website and PDF share the same source. <code>tools/build_docs.py</code> does the following for each language:</p>
+<ol>
+  <li>Read the chapters from <code>docs/quelle-en/NN_*.html</code> (German: <code>docs/quelle/</code>) in numerical order.</li>
+  <li>Replace placeholders: requirements (original text), component content (exported from the app via Chrome, mode <code>?export=1</code>), screenshots of every animation (mode <code>?bild=1</code>), test result, time log with token counts, Git change log, glossary.</li>
+  <li>Number the headings, create the table of contents, check that every abbreviation is in the glossary, and (English) that no personal path appears.</li>
+  <li>Write the website <code>docs/site-en/index.html</code> (with copy buttons for commands).</li>
+  <li>Print the same page with headless Chrome as an A4 PDF (print CSS: title page, table of contents, one chapter per page, page numbers).</li>
+</ol>
+<p>The component texts exist in only one place – in the program. App and documentation cannot drift apart.</p>
+<h3 id="entwicklung-entscheidungen">Design decisions</h3>
+<ul>
+  <li><b>SVG instead of canvas:</b> sharp at any size, can be coloured with CSS (light/dark), printed as vector graphics in the PDF.</li>
+  <li><b>Electrons instead of conventional current</b> in the animations, because they show what physically happens; conventional current direction is explained in the texts.</li>
+  <li><b>Slow motion</b> for fast processes, always stated in the description.</li>
+  <li><b>Meters with SI prefixes</b> (e.g. “12.3 mA”).</li>
+  <li><b>Accessibility:</b> labelled controls, keyboard operation of the controls and the mouse help, <code>aria</code> descriptions of the graphics, respect for “reduced motion”.</li>
+</ul>

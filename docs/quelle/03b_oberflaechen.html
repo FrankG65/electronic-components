@@ -1,0 +1,24 @@
+<h2 id="oberflaechen">Zwei Oberflächen und Maus-Hilfe</h2>
+<p>Die App gibt es in zwei Fassungen – jeweils auf Deutsch und Englisch (<code>app-en/</code>, <code>app-jung-en/</code>). Beide nutzen <b>dieselbe Quelle</b> für Bauteildaten, Texte, Animationslogik und Hilfetexte (<code>app/core.js</code> und <code>app/bauteile/*.js</code>). Inhalte können daher nicht auseinanderlaufen – nur Aussehen und Ansprache unterscheiden sich.</p>
+<table>
+  <tr><th></th><th>Klassisch</th><th>„Jung“</th></tr>
+  <tr><td>Adresse</td><td><code>http://localhost:8000/app/</code></td><td><code>http://localhost:8000/app-jung/</code></td></tr>
+  <tr><td>Ordner</td><td><code>app/</code></td><td><code>app-jung/</code> (nur <code>index.html</code>, <code>style.css</code>, <code>konfig.js</code>)</td></tr>
+  <tr><td>Stil</td><td>sachlich, hell oder dunkel</td><td>Neon-Farben auf dunklem, bewegtem Hintergrund (umschaltbar auf helles Pastell), Glas-Karten, Farbverläufe je Bauteil, Emojis</td></tr>
+  <tr><td>Ansprache</td><td>Lehrbuch-Überschriften</td><td>lockere Überschriften („🔧 Was steckt drin?“, „🚀 Wo steckt’s drin?“), Sprüche je Bauteil</td></tr>
+  <tr><td>Extras</td><td>–</td><td>Fortschrittsanzeige „x / 10 erkundet“ mit Pokal 🏆, Weiter-/Zurück-Knöpfe zwischen den Bauteilen</td></tr>
+  <tr><td>Auswahl beim Start</td><td colspan="2">Startseite <code>http://localhost:8000/</code> (öffnet <code>./start.sh</code> automatisch) mit je einer Karte und Vorschaubild pro Version</td></tr>
+  <tr><td>Umschalten</td><td>Link „✨ Version „Jung““ oben rechts</td><td>Link „Klassische Version“ oben rechts</td></tr>
+</table>
+<h3 id="oberflaechen-jung">Version „Jung“</h3>
+<figure class="bildschirm"><img src="bilder/jung-start.png" alt="Startseite der Version Jung"><figcaption>Startseite der Version „Jung“</figcaption></figure>
+<h3 id="oberflaechen-hilfe">Maus-Hilfe (in beiden Versionen)</h3>
+<p>Zeigt man mit der Maus auf ein Teil einer Schaltung – Batterie, Widerstand, Leitung, Knotenpunkt, Spule, Halbleiterzone, Anker, Diagramm usw. –, leuchtet es auf und ein Hinweisfenster erklärt es. Viele Hilfetexte enthalten die <b>aktuellen Werte</b> (z.&nbsp;B. Strom durch die LED, Zustand des Transistors).</p>
+<ul>
+  <li><b>Maus:</b> einfach auf das Teil zeigen.</li>
+  <li><b>Touchgerät:</b> Teil antippen; das Fenster schließt sich nach 4 Sekunden.</li>
+  <li><b>Tastatur:</b> mit der Tab-Taste von Teil zu Teil springen; Esc schließt das Fenster.</li>
+</ul>
+<p>Die Standardtexte der Schaltsymbole stehen einmal zentral in <code>app/core.js</code> (<code>BT.HILFE_TYP</code>), die Texte für besondere Teile direkt in der jeweiligen Bauteildatei. Insgesamt haben die 13 Animationen über 90 erklärte Teile (Leitungen und Knoten nicht mitgezählt).</p>
+<figure class="bildschirm"><img src="bilder/jung-relais-hilfe.png" alt="Maus-Hilfe am Relais, Version Jung"><figcaption>Maus-Hilfe in der Version „Jung“ (Relais, Teil „Joch“)</figcaption></figure>
+<figure class="bildschirm"><img src="bilder/klassisch-led-hilfe.png" alt="Maus-Hilfe an der LED, klassische Version"><figcaption>Maus-Hilfe in der klassischen Version (LED mit aktuellen Werten)</figcaption></figure>

@@ -1,0 +1,2068 @@
+{
+ "zeit": "2026-12-08T07:08:21+01:00",
+ "ok": true,
+ "anzahl_bauteile": 93,
+ "pruefungen": [
+  {
+   "pruefung": "HTTP 200 für /index.html",
+   "pruefung_en": "HTTP 200 for /index.html",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /index-en.html",
+   "pruefung_en": "HTTP 200 for /index-en.html",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app/index.html",
+   "pruefung_en": "HTTP 200 for /app/index.html",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app/style.css",
+   "pruefung_en": "HTTP 200 for /app/style.css",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app/core.js",
+   "pruefung_en": "HTTP 200 for /app/core.js",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app/sprache/en.js",
+   "pruefung_en": "HTTP 200 for /app/sprache/en.js",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app/sprache/en-inhalt.js",
+   "pruefung_en": "HTTP 200 for /app/sprache/en-inhalt.js",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app-en/index.html",
+   "pruefung_en": "HTTP 200 for /app-en/index.html",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app-jung/index.html",
+   "pruefung_en": "HTTP 200 for /app-jung/index.html",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app-jung/style.css",
+   "pruefung_en": "HTTP 200 for /app-jung/style.css",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app-jung/konfig.js",
+   "pruefung_en": "HTTP 200 for /app-jung/konfig.js",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /app-jung-en/index.html",
+   "pruefung_en": "HTTP 200 for /app-jung-en/index.html",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /docs/site/index.html",
+   "pruefung_en": "HTTP 200 for /docs/site/index.html",
+   "ok": true
+  },
+  {
+   "pruefung": "HTTP 200 für /docs/site-en/index.html",
+   "pruefung_en": "HTTP 200 for /docs/site-en/index.html",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de): richtige Oberfläche und Sprache geladen",
+   "pruefung_en": "Classic edition (de): correct interface and language loaded",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „widerstand“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “widerstand”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „kondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “kondensator”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „spule“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “spule”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „potentiometer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “potentiometer”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „trimmer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “trimmer”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „ntc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “ntc”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „ptc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “ptc”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „ldr“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “ldr”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „varistor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “varistor”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „elko“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “elko”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „drehkondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “drehkondensator”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „superkondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “superkondensator”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „transformator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “transformator”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „drossel“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “drossel”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „quarz“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “quarz”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „sicherung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “sicherung”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „diode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “diode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „schottky“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “schottky”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „brueckengleichrichter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “brueckengleichrichter”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „fotodiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “fotodiode”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „solarzelle“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “solarzelle”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „kapazitaetsdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “kapazitaetsdiode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „led“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “led”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „laserdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 3 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “laserdiode”: 1 animation(s), 6 sections, all controls min/max, 3 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „tvsdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “tvsdiode”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „zdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “zdiode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „transistor“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “transistor”: 2 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „pnp“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “pnp”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „darlington“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “darlington”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „mosfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “mosfet”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „pmosfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “pmosfet”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „jfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “jfet”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „igbt“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “igbt”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „fototransistor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “fototransistor”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „thyristor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “thyristor”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „triac“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “triac”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „diac“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “diac”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „opv“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “opv”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „ne555“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “ne555”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „spannungsregler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “spannungsregler”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „tl431“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “tl431”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „schaltregler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “schaltregler”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „logikgatter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “logikgatter”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „flipflop“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 24 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “flipflop”: 2 animation(s), 6 sections, all controls min/max, 24 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „zaehler“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 38 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “zaehler”: 2 animation(s), 6 sections, all controls min/max, 38 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „adwandler“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 22 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “adwandler”: 2 animation(s), 6 sections, all controls min/max, 22 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „optokoppler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “optokoppler”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „mikrocontroller“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “mikrocontroller”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „hbruecke“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “hbruecke”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „audioverstaerker“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “audioverstaerker”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „taster“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “taster”: 2 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „reedkontakt“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “reedkontakt”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „relais“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “relais”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „elektromagnet“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “elektromagnet”: 2 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „gleichstrommotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “gleichstrommotor”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „schrittmotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “schrittmotor”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „servomotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “servomotor”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „bldc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “bldc”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „generator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “generator”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „lautsprecher“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “lautsprecher”: 2 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „mikrofon“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “mikrofon”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „piezo“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “piezo”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „hall“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “hall”: 2 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „thermoelement“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “thermoelement”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „dms“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “dms”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „feuchte“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “feuchte”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „drehgeber“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “drehgeber”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „beschleunigung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “beschleunigung”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „ultraschall“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “ultraschall”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „pir“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “pir”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „gassensor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “gassensor”: 1 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „batterie“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “batterie”: 1 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „liakku“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “liakku”: 1 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „brennstoffzelle“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “brennstoffzelle”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „netzteil“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 16 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “netzteil”: 1 animation(s), 6 sections, all controls min/max, 16 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „konstantstrom“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “konstantstrom”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „funktionsgenerator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “funktionsgenerator”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „gluehlampe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “gluehlampe”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „glimmlampe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “glimmlampe”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „roehre“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “roehre”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „rcfilter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “rcfilter”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „glaettung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “glaettung”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „verdoppler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “verdoppler”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „emitterschaltung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “emitterschaltung”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „kippstufe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “kippstufe”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „schmitttrigger“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “schmitttrigger”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „wheatstone“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “wheatstone”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „phasenschieber“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 17 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “phasenschieber”: 1 animation(s), 6 sections, all controls min/max, 17 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „wienbruecke“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “wienbruecke”: 1 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „sallenkey“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “sallenkey”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „pwmdimmer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “pwmdimmer”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „halbaddierer“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 23 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “halbaddierer”: 2 animation(s), 6 sections, all controls min/max, 23 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (de), Bauteil „wechselrichter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (de), component “wechselrichter”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de): richtige Oberfläche und Sprache geladen",
+   "pruefung_en": "Young edition (de): correct interface and language loaded",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „widerstand“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “widerstand”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „kondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “kondensator”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „spule“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “spule”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „potentiometer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “potentiometer”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „trimmer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “trimmer”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „ntc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “ntc”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „ptc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “ptc”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „ldr“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “ldr”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „varistor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “varistor”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „elko“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “elko”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „drehkondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “drehkondensator”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „superkondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “superkondensator”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „transformator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “transformator”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „drossel“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “drossel”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „quarz“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “quarz”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „sicherung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “sicherung”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „diode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “diode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „schottky“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “schottky”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „brueckengleichrichter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “brueckengleichrichter”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „fotodiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “fotodiode”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „solarzelle“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “solarzelle”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „kapazitaetsdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “kapazitaetsdiode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „led“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “led”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „laserdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 3 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “laserdiode”: 1 animation(s), 6 sections, all controls min/max, 3 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „tvsdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “tvsdiode”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „zdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “zdiode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „transistor“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “transistor”: 2 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „pnp“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “pnp”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „darlington“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “darlington”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „mosfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “mosfet”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „pmosfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “pmosfet”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „jfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “jfet”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „igbt“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “igbt”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „fototransistor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “fototransistor”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „thyristor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “thyristor”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „triac“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “triac”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „diac“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “diac”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „opv“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “opv”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „ne555“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “ne555”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „spannungsregler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “spannungsregler”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „tl431“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “tl431”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „schaltregler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “schaltregler”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „logikgatter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “logikgatter”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „flipflop“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 24 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “flipflop”: 2 animation(s), 6 sections, all controls min/max, 24 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „zaehler“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 38 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “zaehler”: 2 animation(s), 6 sections, all controls min/max, 38 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „adwandler“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 22 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “adwandler”: 2 animation(s), 6 sections, all controls min/max, 22 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „optokoppler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “optokoppler”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „mikrocontroller“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “mikrocontroller”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „hbruecke“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “hbruecke”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „audioverstaerker“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “audioverstaerker”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „taster“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “taster”: 2 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „reedkontakt“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “reedkontakt”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „relais“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “relais”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „elektromagnet“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “elektromagnet”: 2 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „gleichstrommotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “gleichstrommotor”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „schrittmotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “schrittmotor”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „servomotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “servomotor”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „bldc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “bldc”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „generator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “generator”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „lautsprecher“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “lautsprecher”: 2 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „mikrofon“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “mikrofon”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „piezo“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “piezo”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „hall“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “hall”: 2 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „thermoelement“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “thermoelement”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „dms“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “dms”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „feuchte“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “feuchte”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „drehgeber“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “drehgeber”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „beschleunigung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “beschleunigung”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „ultraschall“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “ultraschall”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „pir“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “pir”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „gassensor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “gassensor”: 1 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „batterie“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “batterie”: 1 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „liakku“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “liakku”: 1 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „brennstoffzelle“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “brennstoffzelle”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „netzteil“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 16 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “netzteil”: 1 animation(s), 6 sections, all controls min/max, 16 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „konstantstrom“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “konstantstrom”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „funktionsgenerator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “funktionsgenerator”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „gluehlampe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “gluehlampe”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „glimmlampe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “glimmlampe”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „roehre“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “roehre”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „rcfilter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “rcfilter”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „glaettung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “glaettung”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „verdoppler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “verdoppler”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „emitterschaltung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “emitterschaltung”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „kippstufe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “kippstufe”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „schmitttrigger“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “schmitttrigger”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „wheatstone“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “wheatstone”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „phasenschieber“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 17 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “phasenschieber”: 1 animation(s), 6 sections, all controls min/max, 17 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „wienbruecke“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “wienbruecke”: 1 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „sallenkey“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “sallenkey”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „pwmdimmer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “pwmdimmer”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „halbaddierer“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 23 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “halbaddierer”: 2 animation(s), 6 sections, all controls min/max, 23 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (de), Bauteil „wechselrichter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (de), component “wechselrichter”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en): richtige Oberfläche und Sprache geladen",
+   "pruefung_en": "Classic edition (en): correct interface and language loaded",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „widerstand“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “widerstand”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „kondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “kondensator”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „spule“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “spule”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „potentiometer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “potentiometer”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „trimmer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “trimmer”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „ntc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “ntc”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „ptc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “ptc”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „ldr“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “ldr”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „varistor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “varistor”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „elko“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “elko”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „drehkondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “drehkondensator”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „superkondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “superkondensator”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „transformator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “transformator”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „drossel“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “drossel”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „quarz“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “quarz”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „sicherung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “sicherung”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „diode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “diode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „schottky“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “schottky”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „brueckengleichrichter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “brueckengleichrichter”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „fotodiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “fotodiode”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „solarzelle“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “solarzelle”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „kapazitaetsdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “kapazitaetsdiode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „led“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “led”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „laserdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 3 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “laserdiode”: 1 animation(s), 6 sections, all controls min/max, 3 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „tvsdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “tvsdiode”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „zdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “zdiode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „transistor“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “transistor”: 2 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „pnp“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “pnp”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „darlington“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “darlington”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „mosfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “mosfet”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „pmosfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “pmosfet”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „jfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “jfet”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „igbt“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “igbt”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „fototransistor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “fototransistor”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „thyristor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “thyristor”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „triac“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “triac”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „diac“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “diac”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „opv“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “opv”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „ne555“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “ne555”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „spannungsregler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “spannungsregler”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „tl431“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “tl431”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „schaltregler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “schaltregler”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „logikgatter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “logikgatter”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „flipflop“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 24 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “flipflop”: 2 animation(s), 6 sections, all controls min/max, 24 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „zaehler“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 38 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “zaehler”: 2 animation(s), 6 sections, all controls min/max, 38 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „adwandler“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 22 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “adwandler”: 2 animation(s), 6 sections, all controls min/max, 22 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „optokoppler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “optokoppler”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „mikrocontroller“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “mikrocontroller”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „hbruecke“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “hbruecke”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „audioverstaerker“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “audioverstaerker”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „taster“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “taster”: 2 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „reedkontakt“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “reedkontakt”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „relais“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “relais”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „elektromagnet“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “elektromagnet”: 2 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „gleichstrommotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “gleichstrommotor”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „schrittmotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “schrittmotor”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „servomotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “servomotor”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „bldc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “bldc”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „generator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “generator”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „lautsprecher“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “lautsprecher”: 2 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „mikrofon“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “mikrofon”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „piezo“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “piezo”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „hall“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “hall”: 2 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „thermoelement“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “thermoelement”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „dms“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “dms”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „feuchte“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “feuchte”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „drehgeber“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “drehgeber”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „beschleunigung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “beschleunigung”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „ultraschall“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “ultraschall”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „pir“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “pir”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „gassensor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “gassensor”: 1 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „batterie“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “batterie”: 1 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „liakku“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “liakku”: 1 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „brennstoffzelle“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “brennstoffzelle”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „netzteil“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 16 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “netzteil”: 1 animation(s), 6 sections, all controls min/max, 16 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „konstantstrom“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “konstantstrom”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „funktionsgenerator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “funktionsgenerator”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „gluehlampe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “gluehlampe”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „glimmlampe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “glimmlampe”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „roehre“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “roehre”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „rcfilter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “rcfilter”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „glaettung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “glaettung”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „verdoppler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “verdoppler”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „emitterschaltung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “emitterschaltung”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „kippstufe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “kippstufe”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „schmitttrigger“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “schmitttrigger”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „wheatstone“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “wheatstone”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „phasenschieber“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 17 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “phasenschieber”: 1 animation(s), 6 sections, all controls min/max, 17 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „wienbruecke“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “wienbruecke”: 1 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „sallenkey“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “sallenkey”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „pwmdimmer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “pwmdimmer”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „halbaddierer“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 23 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “halbaddierer”: 2 animation(s), 6 sections, all controls min/max, 23 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en), Bauteil „wechselrichter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Classic edition (en), component “wechselrichter”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „klassisch“ (en): jeder angezeigte Text hat eine englische Entsprechung",
+   "pruefung_en": "Classic edition (en): every displayed text has an English translation",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en): richtige Oberfläche und Sprache geladen",
+   "pruefung_en": "Young edition (en): correct interface and language loaded",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „widerstand“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “widerstand”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „kondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “kondensator”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „spule“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “spule”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „potentiometer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “potentiometer”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „trimmer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “trimmer”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „ntc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “ntc”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „ptc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “ptc”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „ldr“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “ldr”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „varistor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “varistor”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „elko“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “elko”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „drehkondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “drehkondensator”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „superkondensator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “superkondensator”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „transformator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “transformator”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „drossel“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “drossel”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „quarz“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “quarz”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „sicherung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “sicherung”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „diode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “diode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „schottky“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “schottky”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „brueckengleichrichter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “brueckengleichrichter”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „fotodiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “fotodiode”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „solarzelle“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 4 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “solarzelle”: 1 animation(s), 6 sections, all controls min/max, 4 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „kapazitaetsdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “kapazitaetsdiode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „led“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “led”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „laserdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 3 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “laserdiode”: 1 animation(s), 6 sections, all controls min/max, 3 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „tvsdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “tvsdiode”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „zdiode“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “zdiode”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „transistor“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “transistor”: 2 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „pnp“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “pnp”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „darlington“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “darlington”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „mosfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “mosfet”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „pmosfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “pmosfet”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „jfet“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “jfet”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „igbt“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “igbt”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „fototransistor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “fototransistor”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „thyristor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “thyristor”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „triac“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “triac”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „diac“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “diac”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „opv“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “opv”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „ne555“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “ne555”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „spannungsregler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “spannungsregler”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „tl431“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “tl431”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „schaltregler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “schaltregler”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „logikgatter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “logikgatter”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „flipflop“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 24 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “flipflop”: 2 animation(s), 6 sections, all controls min/max, 24 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „zaehler“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 38 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “zaehler”: 2 animation(s), 6 sections, all controls min/max, 38 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „adwandler“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 22 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “adwandler”: 2 animation(s), 6 sections, all controls min/max, 22 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „optokoppler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “optokoppler”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „mikrocontroller“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “mikrocontroller”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „hbruecke“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “hbruecke”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „audioverstaerker“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “audioverstaerker”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „taster“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “taster”: 2 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „reedkontakt“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “reedkontakt”: 2 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „relais“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “relais”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „elektromagnet“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “elektromagnet”: 2 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „gleichstrommotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “gleichstrommotor”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „schrittmotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “schrittmotor”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „servomotor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “servomotor”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „bldc“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “bldc”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „generator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “generator”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „lautsprecher“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “lautsprecher”: 2 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „mikrofon“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “mikrofon”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „piezo“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “piezo”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „hall“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “hall”: 2 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „thermoelement“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 9 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “thermoelement”: 1 animation(s), 6 sections, all controls min/max, 9 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „dms“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “dms”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „feuchte“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “feuchte”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „drehgeber“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “drehgeber”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „beschleunigung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “beschleunigung”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „ultraschall“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 8 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “ultraschall”: 1 animation(s), 6 sections, all controls min/max, 8 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „pir“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “pir”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „gassensor“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “gassensor”: 1 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „batterie“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 13 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “batterie”: 1 animation(s), 6 sections, all controls min/max, 13 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „liakku“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “liakku”: 1 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „brennstoffzelle“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 10 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “brennstoffzelle”: 1 animation(s), 6 sections, all controls min/max, 10 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „netzteil“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 16 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “netzteil”: 1 animation(s), 6 sections, all controls min/max, 16 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „konstantstrom“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “konstantstrom”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „funktionsgenerator“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 5 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “funktionsgenerator”: 1 animation(s), 6 sections, all controls min/max, 5 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „gluehlampe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “gluehlampe”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „glimmlampe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 6 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “glimmlampe”: 1 animation(s), 6 sections, all controls min/max, 6 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „roehre“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “roehre”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „rcfilter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “rcfilter”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „glaettung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 11 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “glaettung”: 1 animation(s), 6 sections, all controls min/max, 11 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „verdoppler“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “verdoppler”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „emitterschaltung“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “emitterschaltung”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „kippstufe“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “kippstufe”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „schmitttrigger“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “schmitttrigger”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „wheatstone“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 7 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “wheatstone”: 1 animation(s), 6 sections, all controls min/max, 7 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „phasenschieber“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 17 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “phasenschieber”: 1 animation(s), 6 sections, all controls min/max, 17 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „wienbruecke“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 15 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “wienbruecke”: 1 animation(s), 6 sections, all controls min/max, 15 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „sallenkey“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “sallenkey”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „pwmdimmer“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 12 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “pwmdimmer”: 1 animation(s), 6 sections, all controls min/max, 12 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „halbaddierer“: 2 Animation(en), 6 Abschnitte, alle Regler Min/Max, 23 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “halbaddierer”: 2 animation(s), 6 sections, all controls min/max, 23 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en), Bauteil „wechselrichter“: 1 Animation(en), 6 Abschnitte, alle Regler Min/Max, 14 Teile mit Maus-Hilfe",
+   "pruefung_en": "Young edition (en), component “wechselrichter”: 1 animation(s), 6 sections, all controls min/max, 14 parts with mouse help",
+   "ok": true
+  },
+  {
+   "pruefung": "Version „jung“ (en): jeder angezeigte Text hat eine englische Entsprechung",
+   "pruefung_en": "Young edition (en): every displayed text has an English translation",
+   "ok": true
+  },
+  {
+   "pruefung": "Startseite (de): beide Versionen, Doku und Sprachumschalter verlinkt",
+   "pruefung_en": "Start page (de): both editions, docs and language switch linked",
+   "ok": true
+  },
+  {
+   "pruefung": "Startseite (en): beide Versionen, Doku und Sprachumschalter verlinkt",
+   "pruefung_en": "Start page (en): both editions, docs and language switch linked",
+   "ok": true
+  },
+  {
+   "pruefung": "start.sh öffnet die Startseite mit der Versionsauswahl (deutsch bzw. englisch)",
+   "pruefung_en": "start.sh opens the start page with the edition chooser (German or English)",
+   "ok": true
+  },
+  {
+   "pruefung": "Inhaltsexport der App für die Doku (de)",
+   "pruefung_en": "Content export of the app for the docs (de)",
+   "ok": true
+  },
+  {
+   "pruefung": "Inhaltsexport der App für die Doku (en)",
+   "pruefung_en": "Content export of the app for the docs (en)",
+   "ok": true
+  },
+  {
+   "pruefung": "Browser-Test in Google Chrome (Blink): alle vier Fassungen",
+   "pruefung_en": "Browser test in Google Chrome (Blink): all four editions",
+   "ok": true
+  },
+  {
+   "pruefung": "Browser-Test in Mozilla Firefox (Gecko): alle vier Fassungen",
+   "pruefung_en": "Browser test in Mozilla Firefox (Gecko): all four editions",
+   "ok": true
+  },
+  {
+   "pruefung": "Browser-Test in Brave (Blink): alle vier Fassungen",
+   "pruefung_en": "Browser test in Brave (Blink): all four editions",
+   "ok": true
+  },
+  {
+   "pruefung": "Browser-Test in Opera (Blink): alle vier Fassungen",
+   "pruefung_en": "Browser test in Opera (Blink): all four editions",
+   "ok": true
+  },
+  {
+   "pruefung": "Icons vorhanden (9/9)",
+   "pruefung_en": "Icons present (9/9)",
+   "ok": true
+  },
+  {
+   "pruefung": "Alle Seiten binden das Icon ein",
+   "pruefung_en": "All pages reference the icon",
+   "ok": true
+  },
+  {
+   "pruefung": "site.webmanifest vorhanden",
+   "pruefung_en": "site.webmanifest present",
+   "ok": true
+  },
+  {
+   "pruefung": "Alle Symbole zeigen in jedem Viertel Inhalt",
+   "pruefung_en": "All icons have content in every quadrant",
+   "ok": true
+  },
+  {
+   "pruefung": "Desktop-Starter-Vorlage ohne persönlichen Pfad",
+   "pruefung_en": "Desktop launcher template without a personal path",
+   "ok": true
+  },
+  {
+   "pruefung": "Jedes deutsche Doku-Kapitel hat ein englisches Gegenstück",
+   "pruefung_en": "Every German documentation chapter has an English counterpart",
+   "ok": true
+  },
+  {
+   "pruefung": "Glossar: alle 377 Einträge zweisprachig",
+   "pruefung_en": "Glossary: all 377 entries bilingual",
+   "ok": true
+  },
+  {
+   "pruefung": "Zeitprotokoll: alle Aufgaben zweisprachig",
+   "pruefung_en": "Time log: all tasks bilingual",
+   "ok": true
+  },
+  {
+   "pruefung": "Genannte Bauteilzahl stimmt überall mit der Liste überein (93)",
+   "pruefung_en": "The stated number of components matches the list everywhere (93)",
+   "ok": true
+  },
+  {
+   "pruefung": "PDF vorhanden und gültig: Dokumentation_Simulation_elektronischer_Bauteile.pdf",
+   "pruefung_en": "PDF exists and is valid: Dokumentation_Simulation_elektronischer_Bauteile.pdf",
+   "ok": true
+  },
+  {
+   "pruefung": "PDF vorhanden und gültig: Documentation_Simulation_of_Electronic_Components.pdf",
+   "pruefung_en": "PDF exists and is valid: Documentation_Simulation_of_Electronic_Components.pdf",
+   "ok": true
+  }
+ ],
+ "fehler": []
+}

@@ -1,0 +1,110 @@
+<h2 id="bedienung">Schnellstart und Bedienung</h2>
+<p>Alle Befehle werden in einem Terminal eingegeben. Jeder Block beginnt mit dem Wechsel in den Projektordner – so funktioniert er unabhängig davon, wo das Terminal gerade steht. Voraussetzung ist nur <b>Python&nbsp;3</b> (unter Ubuntu vorinstalliert); für Doku-Build und Tests zusätzlich <b>Google Chrome</b> oder Chromium (vorhanden: Google Chrome).</p>
+
+<h3 id="bedienung-start">App und Doku starten</h3>
+<p>Startet den lokalen Webserver auf Port 8000 und <b>öffnet die Startseite mit der Versionsauswahl (Klassisch / Jung) automatisch im Standard-Browser</b>:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./start.sh</code></pre>
+<p>Weitere Adressen (bei laufendem Server):</p>
+<table>
+  <tr><th>Was</th><th>Adresse</th></tr>
+  <tr><td>Startseite mit Versionsauswahl (öffnet sich automatisch)</td><td><code>http://localhost:8000/</code></td></tr>
+  <tr><td>App (klassisch)</td><td><code>http://localhost:8000/app/</code></td></tr>
+  <tr><td>App „Jung“ (bunt, gleiche Inhalte)</td><td><code>http://localhost:8000/app-jung/</code></td></tr>
+  <tr><td>Ein bestimmtes Bauteil, z.&nbsp;B. LED</td><td><code>http://localhost:8000/app/#led</code> (weitere: <code>#widerstand</code>, <code>#kondensator</code>, <code>#spule</code>, <code>#diode</code>, <code>#zdiode</code>, <code>#transistor</code>, <code>#mosfet</code>, <code>#potentiometer</code>, <code>#relais</code>)</td></tr>
+  <tr><td>Englische Startseite / Apps</td><td><code>http://localhost:8000/index-en.html</code>, <code>/app-en/</code>, <code>/app-jung-en/</code></td></tr>
+  <tr><td>Doku-Website</td><td><code>http://localhost:8000/docs/site/</code> (englisch: <code>/docs/site-en/</code>)</td></tr>
+  <tr><td>PDF</td><td><code>http://localhost:8000/docs/Dokumentation_Simulation_elektronischer_Bauteile.pdf</code></td></tr>
+</table>
+<p>Beenden: im Terminal <b>Strg + C</b> drücken. Ist Port 8000 belegt, einen anderen Port angeben:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./start.sh 8080</code></pre>
+<p>Nur den Server starten, ohne Browser zu öffnen (Port wahlweise davor oder danach):</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./start.sh --ohne-browser</code></pre>
+<p>Sprache der Ausgabe und der geöffneten Startseite: automatisch nach der Systemsprache (<code>$LANG</code>), erzwingen mit <code>--de</code> bzw. <code>--en</code>:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./start.sh --en</code></pre>
+<p>Gleichwertig ohne Startskript (öffnet keinen Browser):</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+python3 -m http.server 8000 --bind 127.0.0.1</code></pre>
+
+<h3 id="bedienung-ohne-server">Ohne Server öffnen</h3>
+<p>Die App verwendet keine Module und keine Netzwerkzugriffe – sie funktioniert auch direkt aus dem Dateisystem:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+xdg-open index.html</code></pre>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+xdg-open app/index.html</code></pre>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+xdg-open app-jung/index.html</code></pre>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+xdg-open docs/site/index.html</code></pre>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+xdg-open docs/Dokumentation_Simulation_elektronischer_Bauteile.pdf</code></pre>
+
+<h3 id="bedienung-app">Bedienung der App</h3>
+<ul>
+  <li><b>Navigation:</b> Links die Liste der Bauteile, nach Gruppen geordnet; sie scrollt für sich, damit sie den Seiteninhalt nicht verdrängt. „Übersicht“ zeigt alle Bauteile als Kacheln mit Schaltzeichen.</li>
+  <li><b>Suchfeld:</b> ganz oben in der Navigation. Es findet Bauteile auch über Stichwörter (etwa „Dimmer“ oder „Netzteil“); Esc leert es, die Eingabetaste springt zum ersten Treffer.</li>
+  <li><b>Bauteilliste auf- und zuklappen:</b> In der Version „Jung“ und auf schmalen Bildschirmen steht unter dem Suchfeld der Schalter „▾ Bauteile (<span>Anzahl</span>)“. Er öffnet die Liste über dem Inhalt und schließt sie nach der Wahl wieder – so bleibt die Seite auch mit vielen Bauteilen übersichtlich.</li>
+  <li><b>Animationen:</b> Jede Animation hat rechts <b>Regler</b> (Schieberegler, Umschalter, Auswahllisten) und darunter <b>Messanzeigen</b> mit den berechneten Werten. Orange umrandete Anzeigen weisen auf Besonderheiten hin (Überlast, Sättigung, Spannungsspitze).</li>
+  <li><b>Pause / Weiter</b> hält die Animation an, <b>Tempo</b> (¼ bis 2×) verlangsamt oder beschleunigt sie, <b>Neu starten</b> setzt sie auf den Anfang zurück.</li>
+  <li><b>Maus-Hilfe:</b> Mit der Maus auf ein Teil der Schaltung zeigen – es leuchtet auf und ein Fenster erklärt es (Touch: antippen, Tastatur: Tab-Taste, Esc schließt). Details im Kapitel „Zwei Oberflächen und Maus-Hilfe“.</li>
+  <li><b>Version wechseln:</b> oben rechts „✨ Version „Jung““ bzw. „Klassische Version“.</li>
+  <li><b>Sprache wechseln:</b> oben rechts „🇬🇧 English“ bzw. „🇩🇪 Deutsch“ – das gerade angezeigte Bauteil bleibt erhalten.</li>
+  <li><b>Hell/Dunkel</b> (oben rechts) schaltet die Farbdarstellung um; die Wahl wird im Browser gespeichert.</li>
+  <li><b>Farben in den Animationen:</b> blaue Punkte = Elektronen, rote Punkte = Löcher; grüne gestrichelte Linien = Magnetfeld, violette Linien = elektrisches Feld.</li>
+  <li>Unter den Animationen folgen die Erklärtexte: Aufbau, Funktionsweise, Formeln und Kennwerte, Anwendungen, Wechselwirkungen.</li>
+</ul>
+
+<h3 id="bedienung-starter">Starter im Anwendungsmenü (Ubuntu)</h3>
+<p>Damit der Bauteil-Simulator wie ein normales Programm im Anwendungsmenü erscheint, legt dieses Skript einen Starter mit Symbol an. Es schreibt nach <code>~/.local/share/applications</code> und <code>~/.local/share/icons</code>, also außerhalb des Projektordners, und braucht kein <code>sudo</code>:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./tools/desktop_starter_installieren.sh</code></pre>
+<p>Danach im Anwendungsmenü nach „Bauteil-Simulator“ suchen. Der Starter ruft <code>start.sh</code> auf, öffnet also Server und Startseite. Wieder entfernen:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./tools/desktop_starter_installieren.sh --entfernen</code></pre>
+<p class="klein">Der Pfad zum Projektordner steht nicht in der mitgelieferten Vorlage, sondern wird erst beim Installieren eingesetzt – so enthält das veröffentlichte Projekt keine persönlichen Pfade.</p>
+
+<h3 id="bedienung-icons">Symbole neu erzeugen</h3>
+<p>Alle Symbole entstehen aus den SVG-Quellen in <code>assets/icon/</code>. Der Doku-Build erzeugt fehlende Dateien automatisch; von Hand geht es so:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+python3 tools/icons_bauen.py</code></pre>
+
+<h3 id="bedienung-doku">Dokumentation neu bauen</h3>
+<p>Führt zuerst den Selbsttest aus und erzeugt dann Website <i>und</i> PDF neu – auf Deutsch und Englisch (dauert etwa zwei Minuten, weil auch die Bildschirmfotos neu aufgenommen werden):</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./build_docs.sh</code></pre>
+<p>Schneller, wenn sich an den Animationen nichts geändert hat (vorhandene Bildschirmfotos werden wiederverwendet):</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./build_docs.sh --ohne-bilder</code></pre>
+<p>Nur eine Sprache bauen:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+python3 tools/build_docs.py --sprache de</code></pre>
+<p>Nur die Website ohne PDF:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+python3 tools/build_docs.py --ohne-pdf</code></pre>
+<p class="merke">Die Doku wird ausschließlich in <code>docs/quelle/</code>, <code>docs/daten/</code> und <code>docs/vorlage/</code> bearbeitet. Die Dateien in <code>docs/site/</code> und das PDF werden bei jedem Build überschrieben.</p>
+
+<h3 id="bedienung-tests">Tests ausführen</h3>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./test.sh</code></pre>
+<p>Ausgabe: eine Zeile je Prüfung mit <code>OK</code> oder <code>FEHLER</code>, am Ende <code>ALLE TESTS BESTANDEN</code>. Exit-Code 0 bedeutet Erfolg.</p>
+<p>Den Selbsttest der App kann man auch im Browser sehen (bei laufendem Server): <code>http://localhost:8000/app/index.html?test=1</code> – unten erscheint das Ergebnis als JSON.</p>
+
+<h3 id="bedienung-veroeffentlichung">Vor dem Veröffentlichen prüfen</h3>
+<p>Prüft alle Dateien der englischen Veröffentlichungsfassung auf persönliche Daten (Pfade, Namen, E-Mail-Adressen):</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+python3 tools/veroeffentlichung_pruefen.py</code></pre>
+
+<h3 id="bedienung-git">Versionsverwaltung</h3>
+<p>Änderungsverlauf anzeigen:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+git log --oneline</code></pre>
+<p>Was hat sich seit dem letzten Commit geändert?</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+git status
+git diff</code></pre>
+<p>Eigene Änderungen sichern (lokal):</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./build_docs.sh &amp;&amp; git add -A &amp;&amp; git commit -m "Beschreibung der Änderung"</code></pre>

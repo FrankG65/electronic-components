@@ -1,0 +1,29 @@
+<h2 id="vorgaben">[Name]s Vorgaben</h2>
+<h3 id="vorgaben-original">Originaltext</h3>
+<!--GENERIERT:vorgaben-->
+<h3 id="vorgaben-festlegungen">Festlegungen zur Umsetzung</h3>
+<p>Zu Beginn wurden die Vorgaben über den Projekt-Assistenten in Claude (Remote Control) präzisiert. Diese Festlegungen gelten zusätzlich:</p>
+<ul>
+  <li>Kommunikation und alle Inhalte auf <b>Deutsch</b>.</li>
+  <li>Programm als <b>lokale Web-App ohne Build-Schritt</b> (HTML/CSS/JavaScript), Animationen mit SVG und JavaScript (<code>requestAnimationFrame</code>), Start über <code>python3 -m http.server</code> bzw. ein Startskript. <b>Keine Internetabhängigkeit</b> zur Laufzeit.</li>
+  <li>Erste Bauteile: Widerstand, Kondensator, Spule, Diode, LED, Z-Diode, Bipolartransistor (NPN), MOSFET (N-Kanal), Potentiometer, Relais.</li>
+  <li>Je Bauteil: Aufbau, Funktionsweise, Formeln/Kennwerte, Schaltzeichen, typische Anwendungen, Wechselwirkung mit anderen Bauteilen und mindestens eine interaktive Animation mit Reglern.</li>
+  <li>Dokumentation aus <b>einer gemeinsamen Quelle</b> (Ordner <code>docs/</code>), daraus per Skript Website und PDF; Inhaltsverzeichnis; Zeitprotokoll und Tokens je Aufgabe (nicht exakt verfügbare Werte als Schätzung gekennzeichnet); Glossar am Ende. Nach jeder Änderung Doku-Build ausführen.</li>
+  <li><b>Git</b> im Projektordner, sinnvolle Commits, nur lokal (kein Push).</li>
+  <li>Die Website muss in <b>Chrome, Firefox, Brave, Edge und Opera</b> laufen.</li>
+  <li>Ein <b>eigenes Projekt-Symbol</b> (Favicon, App-Symbol) und ein <b>Starter für den Ubuntu-Desktop</b>.</li>
+  <li>Nach jeder sichtbaren Änderung wird jede betroffene Seite <b>wirklich gerendert und angesehen</b> (Chrome und Firefox, hell und dunkel, Desktop- und Handybreite), bevor etwas gemeldet wird.</li>
+  <li><b>Zeichnungsregel:</b> Jede neue oder geänderte Zeichnung wird einzeln groß gerendert und nach der Checkliste angesehen (Symbol normgerecht und vollständig, Teile richtig zueinander, Leitungen enden am Anschluss, Knoten nur an echten Verbindungen, keine Linie durch Text oder Symbol, Beschriftungen frei, Stromkreis geschlossen, Richtungen und Polungen richtig, Achsen beschriftet, nichts abgeschnitten) – und sie muss die <b>automatische Geometrieprüfung</b> des Selbsttests in allen Reglerstellungen bestehen. Erst danach gilt sie als fertig. Schaltzeichen werden aus der <b>Symbolbibliothek</b> (<code>app/symbole.js</code>) aufgebaut, nicht aus Einzellinien mit festen Koordinaten.</li>
+  <li>Testen, dass Server startet, Seiten laden und das PDF erzeugt wird. Bei Entscheidungen, die [Name] treffen muss (z.&nbsp;B. Installation mit <code>sudo</code>), anhalten und fragen.</li>
+</ul>
+<h3 id="vorgaben-umsetzung">Wie die Vorgaben erfüllt werden</h3>
+<table>
+  <tr><th>Vorgabe</th><th>Umsetzung</th></tr>
+  <tr><td>PDF stets auf dem neuesten Stand</td><td><code>./build_docs.sh</code> erzeugt das PDF neu; wird nach jeder Änderung ausgeführt. Titelseite zeigt Stand und Git-Commit.</td></tr>
+  <tr><td>Alles Recherchierte, Getestete, Entwickelte</td><td>Kapitel Recherche, Entwicklung, Tests; Bauteil-Kapitel wird direkt aus dem Programm erzeugt</td></tr>
+  <tr><td>Alle Aufrufe mit <code>cd</code>-Befehl</td><td>Kapitel „Schnellstart und Bedienung“ – jeder Befehlsblock beginnt mit dem <code>cd</code> in den Projektordner</td></tr>
+  <tr><td>Zeiträume und Tokens je Aufgabe</td><td>Kapitel „Zeit- und Tokenprotokoll“ (Quelle: <code>docs/daten/zeitprotokoll.json</code>)</td></tr>
+  <tr><td>Lokale Website mit gleichen Inhalten</td><td><code>docs/site/index.html</code> – dieselbe HTML-Datei ist auch die Druckvorlage des PDF</td></tr>
+  <tr><td>Glossar am Ende</td><td>Kapitel „Glossar: Fachbegriffe und Abkürzungen“; der Build prüft automatisch, ob jede verwendete Abkürzung erklärt ist</td></tr>
+  <tr><td>Animationen zu jedem Bauteil</td><td>{{ANIMATIONSZAHL}} interaktive Animationen, mindestens eine pro Bauteil; vom Selbsttest geprüft</td></tr>
+</table>

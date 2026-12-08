@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITEL}} – Dokumentation</title>
+<!-- Diese Datei wird von tools/build_docs.py erzeugt. Nicht von Hand bearbeiten – Quelle: docs/quelle, docs/daten, docs/vorlage. -->
+<style>{{CSS}}</style>
+<style>
+@page { size: A4; margin: 18mm 15mm 18mm 15mm;
+  @top-right { content: "Simulation elektronischer Bauteile – Dokumentation"; font: 8pt system-ui, sans-serif; color: #6b7280; }
+  @bottom-center { content: "Seite " counter(page) " von " counter(pages); font: 8.5pt system-ui, sans-serif; color: #6b7280; } }
+@page :first { @top-right { content: none; } @bottom-center { content: none; } }
+</style>
+<link rel="icon" href="../../assets/icon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../../assets/icon/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../../assets/icon/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../../assets/icon/icon-180.png">
+<meta name="theme-color" content="#0f766e">
+</head>
+<body>
+<header class="kopf">
+  <span class="marke"><img class="logo-bild" src="../../assets/icon/icon-64.png" alt="" width="22" height="22"> {{TITEL}} – Dokumentation</span>
+  <span class="kopf-rechts">Stand {{STAND}} · <a href="../site-en/index.html" lang="en">🇬🇧 English</a> · <a href="../../index-de.html">Zur App ▶</a></span>
+</header>
+
+<section class="titelseite">
+  <div class="band">
+    <img class="band-logo" src="../../assets/icon/icon-128.png" alt="" width="72" height="72">
+    <p class="ober">Projektdokumentation</p>
+    <h1>{{TITEL}}</h1>
+    <p class="unter">Interaktive Lern-App: Aufbau, Funktionsweise und Wechselwirkungen elektronischer Bauteile – mit Animationen</p>
+  </div>
+  <svg class="titelgrafik" viewBox="0 0 600 120" aria-hidden="true">
+    <path d="M0 60 H90 M150 60 H210 M250 60 H320 M380 60 H600" stroke="currentColor" stroke-width="3" fill="none"/>
+    <rect x="90" y="48" width="60" height="24" fill="none" stroke="currentColor" stroke-width="3"/>
+    <path d="M226 38 V82 M234 38 V82" stroke="currentColor" stroke-width="4"/>
+    <path d="M320 40 L350 60 L320 80 Z M350 40 V80" stroke="currentColor" stroke-width="3" fill="none"/>
+    <path d="M356 34 l12 -12 M366 40 l12 -12" stroke="currentColor" stroke-width="2"/>
+    <g fill="#2563eb"><circle cx="30" cy="60" r="5"/><circle cx="185" cy="60" r="5"/><circle cx="290" cy="60" r="5"/><circle cx="430" cy="60" r="5"/><circle cx="520" cy="60" r="5"/></g>
+  </svg>
+  <dl class="meta">
+    <dt>Stand</dt><dd>{{STAND}}</dd>
+    <dt>Version (Git-Commit)</dt><dd><code>{{COMMIT}}</code></dd>
+    <dt>Bauteile in der App</dt><dd>{{ANZAHL}}</dd>
+    <dt>Auftraggeber</dt><dd>[Name]</dd>
+    <dt>Umsetzung</dt><dd>Claude (KI-Assistent von Anthropic) über Claude Remote Control</dd>
+    <dt>Projektordner</dt><dd><code>{{PROJEKTPFAD}}</code></dd>
+  </dl>
+</section>
+
+<div class="layout">
+  <nav class="toc" aria-label="Inhaltsverzeichnis">
+    <p class="toc-titel">Inhaltsverzeichnis</p>
+    {{TOC}}
+  </nav>
+  <main>
+{{INHALT}}
+  </main>
+</div>
+
+<script>
+// Kopier-Knöpfe für Befehle (nur Website)
+document.querySelectorAll('pre.befehl').forEach(pre => {
+  const b = document.createElement('button');
+  b.className = 'kopieren'; b.type = 'button'; b.textContent = 'Kopieren';
+  b.addEventListener('click', () => {
+    const t = pre.querySelector('code').innerText;
+    const fertig = () => { b.textContent = 'Kopiert ✓'; setTimeout(() => b.textContent = 'Kopieren', 1500); };
+    if (navigator.clipboard) navigator.clipboard.writeText(t).then(fertig, () => {});
+  });
+  pre.appendChild(b);
+});
+// Aktiven Abschnitt im Inhaltsverzeichnis markieren
+const links = [...document.querySelectorAll('.toc a')];
+const ziele = links.map(a => document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+addEventListener('scroll', () => {
+  let aktiv = ziele[0];
+  for (const z of ziele) if (z.getBoundingClientRect().top < 120) aktiv = z;
+  links.forEach(a => a.classList.toggle('aktiv', aktiv && a.getAttribute('href') === '#' + aktiv.id));
+}, { passive: true });
+</script>
+</body>
+</html>

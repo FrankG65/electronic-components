@@ -1,0 +1,45 @@
+<h2 id="recherche">Recherche</h2>
+<h3 id="recherche-werkzeuge">Vorhandene Werkzeuge auf dem Rechner</h3>
+<p>Vor der Werkzeugwahl wurde geprüft, was auf [Name]s Rechner (Ubuntu 26.04.1 LTS) bereits installiert ist – Ziel: <b>nichts mit <code>sudo</code> installieren müssen</b>.</p>
+<table>
+  <tr><th>Werkzeug</th><th>Ergebnis</th><th>Verwendung</th></tr>
+  <tr><td>Python</td><td>3.14.4 vorhanden</td><td>Webserver (<code>http.server</code>), Doku-Build, Tests</td></tr>
+  <tr><td>Git</td><td>vorhanden, Name/E-Mail konfiguriert</td><td>Versionsverwaltung</td></tr>
+  <tr><td>Google Chrome</td><td>Version 158 vorhanden</td><td>Headless-Modus: PDF-Druck, Bildschirmfotos, Browser-Tests</td></tr>
+  <tr><td>Node.js / npm</td><td>nicht vorhanden</td><td>nicht nötig – App kommt ohne Build-Schritt aus</td></tr>
+  <tr><td>pandoc, WeasyPrint, wkhtmltopdf</td><td>nicht vorhanden</td><td>nicht nötig – Chrome erzeugt das PDF</td></tr>
+  <tr><td>Python-Paket <code>markdown</code></td><td>nicht vorhanden</td><td>daher Doku-Quelle als HTML-Fragmente statt Markdown</td></tr>
+</table>
+<p><b>Entscheidung:</b> HTML/CSS/JavaScript für die App, HTML-Fragmente + JSON als Doku-Quelle, Python-Standardbibliothek für Build und Tests, Chrome headless für PDF und Bildschirmfotos. Es wurde <b>keine zusätzliche Software installiert</b>.</p>
+
+<h3 id="recherche-fachlich">Fachliche Grundlagen</h3>
+<p>Die Erklärtexte, Formeln und Kennwerte wurden von Claude aus Fachwissen der Elektrotechnik und Halbleiterphysik zusammengestellt (Lehrbuchwissen, typische Datenblattwerte gängiger Bauteile). Wichtige Inhalte:</p>
+<table>
+  <tr><th>Thema</th><th>Grundlage</th><th>Verwendet bei</th></tr>
+  <tr><td>Ohmsches Gesetz, Leistung, Reihen-/Parallelschaltung, Kirchhoffsche Regeln</td><td>Grundlagen der Elektrotechnik</td><td>Widerstand, Potentiometer</td></tr>
+  <tr><td>Lade-/Entladekurve, Zeitkonstante τ = R·C</td><td>Differentialgleichung 1. Ordnung</td><td>Kondensator</td></tr>
+  <tr><td>Selbstinduktion, Lenzsche Regel, τ = L/R</td><td>Induktionsgesetz</td><td>Spule, Relais</td></tr>
+  <tr><td>LC-Schwingkreis, Thomsonsche Schwingungsgleichung</td><td>gekoppelte Differentialgleichungen</td><td>Spule</td></tr>
+  <tr><td>PN-Übergang, Raumladungszone, Shockley-Gleichung</td><td>Halbleiterphysik</td><td>Diode, LED, Z-Diode</td></tr>
+  <tr><td>Bandlücke und Wellenlänge (E = h·c/λ)</td><td>Festkörperphysik</td><td>LED</td></tr>
+  <tr><td>Zener- und Lawinendurchbruch</td><td>Halbleiterphysik</td><td>Z-Diode</td></tr>
+  <tr><td>Stromverstärkung, Betriebsbereiche, Ebers-Moll (vereinfacht)</td><td>Bipolartransistor-Modelle</td><td>Transistor</td></tr>
+  <tr><td>Quadratisches MOSFET-Modell (Shichman-Hodges), Inversionskanal</td><td>Feldeffekttransistor-Modelle</td><td>MOSFET</td></tr>
+  <tr><td>Schaltzeichen</td><td>Norm DIN EN 60617 (IEC 60617)</td><td>alle Bauteile</td></tr>
+</table>
+<p><b>Beispiel-Bauteile mit typischen Datenblattwerten:</b> 1N4007, 1N4148 (Dioden), ZPD 5,1 / BZX55C5V1 (Z-Diode), BC547 (NPN), IRLZ44N, 2N7000 (MOSFET), 5-mm-LEDs.</p>
+<p class="hinweis"><b>Hinweis:</b> In dieser Sitzung fand keine Online-Recherche statt. Die genannten Datenblattwerte sind typische Werte aus Claudes Fachwissen und sollten vor einer praktischen Schaltungsauslegung im jeweiligen Hersteller-Datenblatt geprüft werden (siehe „Offene Punkte“).</p>
+
+<h3 id="recherche-modelle">Modelle und bewusste Vereinfachungen in den Animationen</h3>
+<table>
+  <tr><th>Animation</th><th>Rechenmodell</th><th>Vereinfachung</th></tr>
+  <tr><td>Alle</td><td>Teilchengeschwindigkeit aus Strom</td><td>logarithmisch gestaucht, damit µA und A sichtbar bleiben; echte Driftgeschwindigkeit in Metallen liegt bei Bruchteilen von mm/s</td></tr>
+  <tr><td>RC-, RL-Glied</td><td>numerische Integration (Euler-Verfahren, 10 Teilschritte je Bild)</td><td>ideale Bauteile; RL in 10-facher Zeitlupe</td></tr>
+  <tr><td>LC-Schwingkreis</td><td>symplektisches Euler-Verfahren (energieerhaltend), 40 Teilschritte</td><td>500-fache Zeitlupe; Verluste in einem Widerstand zusammengefasst</td></tr>
+  <tr><td>Diode</td><td>Shockley-Gleichung, I<sub>S</sub> = 1 nA, n = 2</td><td>kein Bahnwiderstand, kein Durchbruch; Sperrschichtbreite ∝ √(U<sub>D</sub> − U)</td></tr>
+  <tr><td>LED</td><td>Shockley-Kennlinie, so skaliert, dass bei U<sub>F</sub> genau 20 mA fließen; Arbeitspunkt per Bisektion</td><td>U<sub>F</sub> je Farbe als Typwert</td></tr>
+  <tr><td>Z-Diode</td><td>Knick-Kennlinie mit r<sub>Z</sub> = 5 Ω</td><td>kein Temperatureinfluss</td></tr>
+  <tr><td>NPN-Transistor</td><td>I<sub>C</sub> = min(B·I<sub>B</sub>, Grenze durch Lastkreis); Innenansicht: I<sub>C</sub> = I<sub>S</sub>·e<sup>U<sub>BE</sub>/U<sub>T</sub></sup></td><td>B konstant, U<sub>BE</sub>-Schwelle weich modelliert; Innenansicht mit B = 10 zur Anschauung</td></tr>
+  <tr><td>MOSFET</td><td>quadratisches Modell, U<sub>th</sub> = 2 V, K = 50 mA/V²</td><td>keine Kanallängenmodulation, kein Unterschwellstrom</td></tr>
+  <tr><td>Relais</td><td>RL-Glied, Hysterese 70/35 mA, Funke als 10-kΩ-Lichtbogen modelliert</td><td>300-fache Zeitlupe; Ankerbewegung mit konstanter Geschwindigkeit</td></tr>
+</table>

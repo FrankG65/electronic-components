@@ -1,0 +1,40 @@
+<h2 id="vorgaben">Requirements</h2>
+<h3 id="vorgaben-original">Original text</h3>
+<!--GENERIERT:vorgaben-->
+<h3 id="vorgaben-uebersetzung">English translation</h3>
+<blockquote class="merke">
+<p>All necessary files, tools and programs are located in the project folder. Access is via Claude Remote Control.</p>
+<p>A PDF file is to be created that is always up to date. It contains everything that was researched, tested and developed, the owner’s requirements, all commands a user needs to know to start and operate the programs and websites, as well as the time periods and tokens of every task. It should be attractively and clearly designed and structured.</p>
+<p>The same content and requirements apply to a local website, which must also be up to date at all times.</p>
+<p>The project starts from scratch. Claude gathers all information itself.</p>
+<p>There is neither a deadline nor a budget. The choice of tools is up to Claude. No other people are involved.</p>
+<p>Every command in the documentation includes the cd command into the project folder.</p>
+<p>Technical terms and abbreviations are always explained, collected in the chapter “Glossary: technical terms and abbreviations” at the end of the documentation.</p>
+<p>The result should be a program that explains electronic components in more detail: their construction, effect, interaction, …</p>
+<p>Animations are to be created for every component that show how it works.</p>
+</blockquote>
+<h3 id="vorgaben-festlegungen">Decisions on the implementation</h3>
+<p>At the start, the requirements were refined via the project assistant in Claude (Remote Control). These decisions apply in addition:</p>
+<ul>
+  <li>Communication and content in <b>German</b>; later additionally an <b>English edition</b> of everything (apps and documentation), intended for publication on GitHub.</li>
+  <li>Program as a <b>local web app without a build step</b> (HTML/CSS/JavaScript), animations with SVG and JavaScript (<code>requestAnimationFrame</code>), started via <code>python3 -m http.server</code> or a start script. <b>No internet dependency</b> at runtime.</li>
+  <li>First components: resistor, capacitor, inductor, diode, LED, Zener diode, bipolar transistor (NPN), MOSFET (N-channel), potentiometer, relay.</li>
+  <li>Per component: construction, operation, formulas/ratings, circuit symbol, typical applications, interaction with other components and at least one interactive animation with controls.</li>
+  <li>Documentation from <b>one shared source</b> (folder <code>docs/</code>); a script generates website and PDF; table of contents; time log and tokens per task; glossary at the end. Rebuild the documentation after every change.</li>
+  <li><b>Git</b> in the project folder, meaningful commits.</li>
+  <li>After every visible change, every affected page is <b>really rendered and looked at</b> (Chrome and Firefox, light and dark, desktop and phone width) before anything is reported.</li>
+  <li><b>Drawing rule:</b> every new or changed drawing is rendered large on its own and checked against the list (symbol standard-compliant and complete, parts correctly placed relative to each other, wires ending at a terminal, nodes only at real connections, no line through text or a symbol, labels clear, circuit closed, directions and polarities right, axes labelled, nothing cut off) – and it has to pass the <b>automatic geometry check</b> of the self-test in every control position. Only then is it finished. Circuit symbols are built from the <b>symbol library</b> (<code>app/symbole.js</code>), not from single lines with fixed coordinates.</li>
+  <li>The website must run in <b>Chrome, Firefox, Brave, Edge and Opera</b>, and the project needs its <b>own icon</b> and a <b>launcher for the Ubuntu desktop</b>.</li>
+  <li>Later additions by the owner: <b>mouse help</b> for all circuit parts, a second, <b>colourful “young” edition</b>, a <b>start page with edition chooser</b> that <code>start.sh</code> opens, <b>token counts</b> from the session logs, and the <b>English edition</b>.</li>
+</ul>
+<h3 id="vorgaben-umsetzung">How the requirements are met</h3>
+<table>
+  <tr><th>Requirement</th><th>Implementation</th></tr>
+  <tr><td>PDF always up to date</td><td><code>./build_docs.sh</code> regenerates the PDFs; run after every change. The title page shows the date and Git commit.</td></tr>
+  <tr><td>Everything researched, tested, developed</td><td>chapters Research, Development, Tests; the component chapter is generated directly from the program</td></tr>
+  <tr><td>All commands with a <code>cd</code> command</td><td>chapter “Quick start and usage” – every command block starts with the <code>cd</code> into the project folder</td></tr>
+  <tr><td>Time periods and tokens per task</td><td>chapter “Time and token log” (token counts read automatically from the session logs)</td></tr>
+  <tr><td>Local website with the same content</td><td><code>docs/site-en/index.html</code> – the same HTML file is also the print source of the PDF</td></tr>
+  <tr><td>Glossary at the end</td><td>chapter “Glossary: technical terms and abbreviations”; the build checks automatically that every abbreviation used is explained</td></tr>
+  <tr><td>Animations for every component</td><td>{{ANIMATIONSZAHL}} interactive animations, at least one per component; checked by the self-test</td></tr>
+</table>

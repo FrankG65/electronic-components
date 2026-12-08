@@ -1,0 +1,55 @@
+<h2 id="tests">Tests</h2>
+<h3 id="tests-methode">Test procedure</h3>
+<p>The automatic test (<code>./test.sh</code>, also part of <code>./build_docs.sh</code>) starts its own web server on a free port and checks:</p>
+<ol>
+  <li><b>Availability:</b> start pages, all app pages, stylesheets, core, language files, all component scripts and both documentation websites return HTTP status 200.</li>
+  <li><b>Self-test in a real browser</b> (headless Chrome, mode <code>?test=1</code>) for <b>both interfaces in both languages</b>: every component is built, every animation is computed for 120 frames, then every control is set to minimum, maximum and start value and computed again. Checks for JavaScript errors, invalid numbers (<code>NaN</code>, <code>Infinity</code>) in graphics and meters, completeness of the five explanation sections, and the mouse help (at least 3 explained parts per animation, every help text shown once and checked).</li>
+  <li><b>Translations:</b> in the English editions every displayed text without an English translation is an error; every documentation chapter, glossary entry and time-log task must exist in both languages.</li>
+  <li><b>Start pages</b> link both editions, the documentation and the language switch; <code>start.sh</code> opens the start page.</li>
+  <li><b>Export</b> of the component content for both documentations works.</li>
+  <li><b>PDFs</b> exist and are valid PDF files.</li>
+</ol>
+<p>In addition, Claude <b>checked all animations visually</b> using screenshots (see below).</p>
+<h3 id="tests-sicht">Visual check (mandatory after every visible change)</h3>
+<p class="merke">After every change that alters something visible, <b>every affected page is really rendered and looked at</b> – in Chrome and Firefox, light and dark, at desktop and phone width. Only then is a change considered finished.</p>
+<p>In addition the self-test checks the layout automatically. For twelve pages (both start pages, four apps, both documentation websites, two component pages and the opened navigation) at three window sizes (1280 × 900, 1800 × 1150 and 390 × 820) it checks:</p>
+<ul>
+  <li><b>No horizontal scrolling:</b> nothing may be wider than the window. If it happens anyway, the message names the elements that cause it.</li>
+  <li><b>Images are loaded</b> (<code>naturalWidth &gt; 0</code>) – except those deliberately loaded only when scrolled into view.</li>
+  <li><b>Images are undistorted</b> (aspect ratio off by at most 25 %) and stick out neither from the page nor from their box.</li>
+  <li><b>Fixed layers stay slim:</b> everything that stays in place while scrolling (<code>position: fixed</code> or <code>sticky</code>) may take up at most a quarter of the window height together – a menu the user has opened at most three fifths.</li>
+  <li><b>Real scrolling:</b> the page is scrolled to its end; the scroll position must really change and the end of the page must be reachable.</li>
+  <li><b>Nothing is permanently covered:</b> samples of visible headings and cards are tested with <code>elementFromPoint</code> to make sure no fixed layer lies on top of them.</li>
+  <li><b>No control sticks out of the window</b> – links, buttons, input fields and drop-down lists must lie completely inside the window, unless they sit in a table that scrolls on its own.</li>
+</ul>
+<p class="merke">These checks grew out of a bug reported by the user: with a growing number of components, the component navigation of the “young” edition had become so tall that it lay over the page content as a fixed layer. The earlier visual check had not found it, because it only looked at the state at the very top of the page.</p>
+<p>The <b>icons themselves</b> are checked with Pillow: every quadrant of every PNG must contain several colours. A half-rendered or empty image is caught immediately – exactly the fault that had occurred in the documentation banner.</p>
+<h3 id="tests-geometrie">Automatic geometry check of the drawings</h3>
+<p>In the self-test every animation is additionally checked arithmetically for drawing errors – in every control position, in both interfaces and both languages:</p>
+<ul>
+  <li><b>Loose wire ends:</b> every end of a drawn wire must lie on a connection point – a pin of a circuit symbol, a node, another wire, the body of a symbol or a terminal label. Tolerance: half a pixel.</li>
+  <li><b>Lines through labels:</b> no wire may cross the text box of a label.</li>
+  <li><b>Outside the drawing area:</b> no symbol and no text may stick out of the <code>viewBox</code>.</li>
+  <li><b>Crossing wires:</b> two wires may only cross if they are connected (a node) or if one of them jumps over the other with a <b>wire bridge</b> – a small semicircle. That way it is always clear whether there is a connection.</li>
+</ul>
+<p>The basis for this is the <b>symbol library</b> <code>app/symbole.js</code>: every circuit symbol (transistor, FET, thyristor, triac, diac, operational amplifier, IC block) draws itself relative to its own reference point and reports its terminals back. Extra parts such as the core bar of a coil are drawn through an option of the symbol (<code>kern: 1</code>) instead of with their own coordinates – which is exactly where the reported fault had come from.</p>
+<p class="merke">What the automatic check <b>cannot</b> do: it does not know whether a symbol follows the standard, whether a circuit is technically correct, whether an arrow points the right way or whether a picture reads well. That still needs the visual check – every picture is rendered large on its own and looked at.</p>
+<h3 id="tests-zeichnungen">Drawing review: pictures checked and faults found</h3>
+<!--GENERIERT:zeichnungen-->
+<h3 id="tests-ergebnis">Result of the last test run</h3>
+<!--GENERIERT:tests-->
+<h3 id="tests-visuell">Visual checks and fixed bugs</h3>
+<table>
+  <tr><th>Found in</th><th>Problem</th><th>Fix</th></tr>
+  <tr><td>Resistor</td><td>characteristic too flat (axis up to 1.2 A, values only in the mA range)</td><td>axis adjusted to 150 mA</td></tr>
+  <tr><td>Diode</td><td>electrons in the external circuit moved in the wrong direction</td><td>path reversed: from the negative terminal to the cathode</td></tr>
+  <tr><td>LED</td><td>glow circle covered the circuit symbol</td><td>drawing order changed</td></tr>
+  <tr><td>LC resonant circuit</td><td>labels overlapped energy bars and wires</td><td>labels moved</td></tr>
+  <tr><td>All</td><td>symbols such as “R_V” were shown as raw text</td><td>automatic subscript (R<sub>V</sub>) in graphics, controls and texts</td></tr>
+  <tr><td>Relay</td><td>armature did not touch the contact when pulled in; flyback electrons moved the wrong way; overlapping labels</td><td>contact position, flow direction and labels corrected</td></tr>
+  <tr><td>Potentiometer</td><td>current display wrong at the end positions (0 % / 100 %)</td><td>current calculation added for the end positions</td></tr>
+  <tr><td>LC resonant circuit</td><td>“recharge” was built as a switch with a time delay</td><td>new control type “button”</td></tr>
+  <tr><td>English editions</td><td>material names of the LED (AlGaInP, GaAs, InGaN) reported as untranslated</td><td>added to the English texts</td></tr>
+  <tr><td>Documentation banner</td><td>Only a quarter of the logo was visible: <code>icon-128.png</code> had been rendered incompletely, because Chrome delivered a partial image at exactly that window size</td><td>Icons are now rendered once at 1024 px and scaled down from there; every image is checked for content after it is created</td></tr>
+  <tr><td>Apps and docs at phone width</td><td>Pages were up to 578 px too wide (header, wide tables)</td><td>The header wraps and shortens its labels, wide tables scroll inside their own frame</td></tr>
+</table>

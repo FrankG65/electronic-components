@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser-Test · Browser test</title>
+<link rel="icon" href="assets/icon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon/favicon.ico" sizes="48x48">
+<meta name="theme-color" content="#0f766e">
+<style>
+  :root { --bg:#f4f6fa; --karte:#fff; --text:#17202b; --gedimmt:#5b6778; --rand:#dbe2ec; --akzent:#0f766e; --gut:#15803d; --schlecht:#b91c1c; color-scheme: light; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e141c; --karte:#161e29; --text:#e6edf5; --gedimmt:#9aa7b8; --rand:#263243; --akzent:#2dd4bf; --gut:#4ade80; --schlecht:#f87171; color-scheme: dark; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 system-ui,-apple-system,"Segoe UI",Ubuntu,sans-serif; }
+  main { max-width: 900px; margin: 0 auto; padding: 1.6rem 1rem 3rem; }
+  h1 { font-size: 1.7rem; margin: .3rem 0; }
+  p.lead { color: var(--gedimmt); }
+  .karte { background: var(--karte); border: 1px solid var(--rand); border-radius: 14px; padding: 1rem 1.2rem; margin-bottom: 1rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border-bottom: 1px solid var(--rand); padding: .4rem .5rem; text-align: left; vertical-align: top; }
+  .ok { color: var(--gut); font-weight: 700; }
+  .fehler { color: var(--schlecht); font-weight: 700; }
+  .gross { font-size: 1.25rem; font-weight: 700; }
+  code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; background: rgba(125,125,125,.14); padding: 0 .3em; border-radius: 4px; }
+  iframe { position: absolute; width: 1200px; height: 900px; left: -4000px; top: 0; border: 0; }
+  ul { margin: .3rem 0 0; padding-left: 1.2rem; }
+  .fuss { color: var(--gedimmt); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Browser-Test · Browser test</h1>
+  <p class="lead">Diese Seite führt den Selbsttest der App in <b>diesem</b> Browser aus: alle Bauteile, alle Regler auf Minimum und Maximum, alle Hilfetexte – in beiden Oberflächen und beiden Sprachen.<br>
+  This page runs the app’s self-test in <b>this</b> browser: all components, all controls at minimum and maximum, all help texts – in both interfaces and both languages.</p>
+
+  <div class="karte">
+    <div id="browser" class="gross">…</div>
+    <div id="stand" class="lead">Test läuft … / test running …</div>
+  </div>
+
+  <div class="karte">
+    <table id="tabelle">
+      <tr><th>Fassung / edition</th><th>Bauteile / components</th><th>Ergebnis / result</th></tr>
+    </table>
+    <div id="meldungen"></div>
+  </div>
+
+  <div class="karte fuss">
+    <p><b>Hinweis / note:</b> Über <code>file://</code> (Doppelklick) blockieren manche Browser – vor allem Firefox – den Zugriff zwischen Dateien. Dann bitte den lokalen Server benutzen:</p>
+    <p><code>cd "&lt;Projektordner&gt;" &amp;&amp; ./start.sh --no-browser</code> und danach <code>http://localhost:8000/test.html</code> öffnen.</p>
+  </div>
+</main>
+
+<script>
+'use strict';
+const SEITEN = [
+  ['Startseite / start page (de)', 'index.html'],
+  ['Startseite / start page (en)', 'index-en.html'],
+  ['App klassisch / classic (de)', 'app/index.html'],
+  ['App Jung / young (de)', 'app-jung/index.html'],
+  ['App klassisch / classic (en)', 'app-en/index.html'],
+  ['App Jung / young (en)', 'app-jung-en/index.html'],
+  ['Doku / docs (de)', 'docs/site/index.html'],
+  ['Doku / docs (en)', 'docs/site-en/index.html'],
+  // Auch je eine Bauteilseite, nicht nur die Übersicht – dort gilt dasselbe für die Navigation
+  ['Bauteilseite klassisch / component page classic', 'app/index.html#relais'],
+  ['Bauteilseite Jung / component page young', 'app-jung/index.html#relais'],
+  // Navigation aufgeklappt: so hoch darf sie auch im geöffneten Zustand nicht werden
+  ['Navigation offen / navigation open (Jung)', 'app-jung/index.html?nav=1'],
+  ['Navigation offen / navigation open (klassisch)', 'app/index.html?nav=1'],
+];
+const BREITEN = [[1280, 900, 'Desktop'], [1800, 1150, 'Großes Fenster / large window'], [390, 820, 'Handy / phone']];
+
+const FASSUNGEN = [
+  ['Klassisch / classic (de)', 'app/index.html?test=1'],
+  ['Jung / young (de)', 'app-jung/index.html?test=1'],
+  ['Klassisch / classic (en)', 'app-en/index.html?test=1'],
+  ['Jung / young (en)', 'app-jung-en/index.html?test=1'],
+];
+
+function browserName() {
+  const u = navigator.userAgent;
+  const marke = (navigator.userAgentData && navigator.userAgentData.brands || [])
+    .map(b => b.brand).filter(b => !/Not.?A.?Brand|Chromium/i.test(b)).join(', ');
+  if (/Firefox\//.test(u)) return 'Firefox ' + (u.match(/Firefox\/([\d.]+)/) || [])[1];
+  if (/OPR\//.test(u)) return 'Opera ' + (u.match(/OPR\/([\d.]+)/) || [])[1];
+  if (/Edg\//.test(u)) return 'Edge ' + (u.match(/Edg\/([\d.]+)/) || [])[1];
+  if (marke) return marke + ' ' + ((u.match(/Chrome\/([\d.]+)/) || [])[1] || '');
+  if (/Chrome\//.test(u)) return 'Chrome/Chromium ' + (u.match(/Chrome\/([\d.]+)/) || [])[1];
+  if (/Safari\//.test(u)) return 'Safari ' + (u.match(/Version\/([\d.]+)/) || [])[1];
+  return u;
+}
+
+/** Eine Fassung in einem unsichtbaren Rahmen laden und ihr Testergebnis abholen. */
+function pruefe(url) {
+  return new Promise((fertig) => {
+    const rahmen = document.createElement('iframe');
+    rahmen.src = url;
+    document.body.appendChild(rahmen);
+    const grenze = Date.now() + 40000;
+    const schauen = () => {
+      let pre = null;
+      try { pre = rahmen.contentDocument && rahmen.contentDocument.getElementById('testergebnis'); }
+      catch (e) { rahmen.remove(); return fertig({ ok: false, fehler: 'Zugriff auf die Seite blockiert (file://?) – bitte den lokalen Server benutzen. / Access blocked (file://?) – please use the local server.' }); }
+      if (pre) {
+        let e;
+        try { e = JSON.parse(pre.textContent); } catch (err) { e = { ok: false, fehler: String(err) }; }
+        rahmen.remove();
+        return fertig(e);
+      }
+      if (Date.now() > grenze) { rahmen.remove(); return fertig({ ok: false, fehler: 'Zeitüberschreitung / timeout' }); }
+      setTimeout(schauen, 250);
+    };
+    setTimeout(schauen, 400);
+  });
+}
+
+/** Darstellung einer Seite prüfen: nichts abgeschnitten, keine leeren Bilder, kein seitliches Scrollen. */
+function pruefeDarstellung(url, breite, hoehe) {
+  return new Promise((fertig) => {
+    const rahmen = document.createElement('iframe');
+    rahmen.style.width = breite + 'px';
+    rahmen.style.height = hoehe + 'px';
+    rahmen.src = url;
+    document.body.appendChild(rahmen);
+    const grenze = Date.now() + 25000;
+    const schauen = () => {
+      let d = null;
+      try { d = rahmen.contentDocument; } catch (e) {
+        rahmen.remove();
+        return fertig(['Zugriff blockiert (file://?) / access blocked']);
+      }
+      const fertigGeladen = d && d.readyState === 'complete' && d.body && d.body.scrollHeight > 50;
+      if (!fertigGeladen) {
+        if (Date.now() > grenze) { rahmen.remove(); return fertig(['Zeitüberschreitung / timeout']); }
+        return setTimeout(schauen, 250);
+      }
+      setTimeout(() => {
+        const probleme = [];
+        const w = rahmen.contentWindow;
+        const ueberbreite = d.documentElement.scrollWidth - d.documentElement.clientWidth;
+        if (ueberbreite > 2) {
+          // Mitnennen, welche Elemente herausragen – sonst ist die Ursache schwer zu finden
+          const schuld = [...d.body.querySelectorAll('*')].filter(e => {
+            const r = e.getBoundingClientRect();
+            return r.width > 8 && r.right > d.documentElement.clientWidth + 2 && w.getComputedStyle(e).position !== 'fixed';
+          }).filter(e => ![...e.children].some(k => k.getBoundingClientRect().right > d.documentElement.clientWidth + 2))
+            .slice(0, 4).map(e => e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.split(' ')[0] : ''));
+          probleme.push('seitliches Scrollen / horizontal scrolling: ' + ueberbreite + ' px' + (schuld.length ? ' (' + [...new Set(schuld)].join(', ') + ')' : ''));
+        }
+        for (const bild of d.images) {
+          const r = bild.getBoundingClientRect();
+          if (r.width < 1 || r.height < 1) continue;                   // ausgeblendet
+          // Bilder mit loading="lazy" laden erst beim Scrollen – weit unterhalb des Fensters ist das kein Fehler
+          const spaeter = bild.loading === 'lazy' && r.top > w.innerHeight;
+          if (!bild.complete || bild.naturalWidth === 0) {
+            if (!spaeter) probleme.push('Bild nicht geladen / image not loaded: ' + bild.getAttribute('src'));
+            continue;
+          }
+          // Seitenverhältnis: wird das Bild verzerrt oder beschnitten dargestellt?
+          const sollVerhaeltnis = bild.naturalWidth / bild.naturalHeight;
+          const istVerhaeltnis = r.width / r.height;
+          if (Math.abs(sollVerhaeltnis - istVerhaeltnis) / sollVerhaeltnis > 0.25)
+            probleme.push('Bild verzerrt / image distorted: ' + bild.getAttribute('src'));
+          if (r.right > w.innerWidth + 2 || r.left < -2)
+            probleme.push('Bild ragt aus der Seite / image sticks out: ' + bild.getAttribute('src'));
+          // liegt das Bild vollständig in seinem Elternelement?
+          const e = bild.parentElement && bild.parentElement.getBoundingClientRect();
+          if (e && e.height > 2 && (r.bottom > e.bottom + 2 || r.top < e.top - 2) && d.defaultView.getComputedStyle(bild).position !== 'absolute')
+            probleme.push('Bild ragt aus seinem Rahmen / image overflows its box: ' + bild.getAttribute('src'));
+        }
+        // ---- Fixierte und klebende Ebenen dürfen den Inhalt nicht verdecken ----
+        // (vom Benutzer gemeldeter Fehler: die Bauteil-Navigation war mit vielen Bauteilen so hoch,
+        //  dass sie als klebende Ebene über der Seite lag.)
+        let festeHoehe = 0, bandUnten = 0; const festeRechtecke = [];
+        for (const el of d.body.querySelectorAll('*')) {
+          const st = w.getComputedStyle(el);
+          if (st.position !== 'fixed' && st.position !== 'sticky') continue;
+          if (st.display === 'none' || st.visibility === 'hidden') continue;
+          const r = el.getBoundingClientRect();
+          if (r.height < 2 || r.width < 2 || r.bottom < 0 || r.top > w.innerHeight) continue;
+          if (el.closest('[class*="hintergrund"]') || st.pointerEvents === 'none') continue;   // reine Deko
+          // Eine schmale Spalte neben dem Inhalt (z. B. Seitenleiste) verdeckt nichts – nur breite Ebenen zählen
+          if (r.width < w.innerWidth * 0.6) continue;
+          if (el.parentElement && el.parentElement.closest('*') &&
+              [...el.parentElement.children].some(g => g !== el && w.getComputedStyle(g).position === st.position &&
+                g.getBoundingClientRect().top <= r.top && g.getBoundingClientRect().bottom >= r.bottom)) continue;  // innen liegend
+          festeHoehe = Math.max(festeHoehe, Math.min(r.bottom, w.innerHeight) - Math.max(r.top, 0));
+          festeRechtecke.push(r);
+        }
+        // Der oben stehende Streifen kann aus mehreren Ebenen bestehen (Kopfzeile + Navigation):
+        // zusammenhängend von oben her aufaddieren.
+        festeRechtecke.sort((a, b) => a.top - b.top);
+        for (const r of festeRechtecke) if (r.top <= bandUnten + 8) bandUnten = Math.max(bandUnten, r.bottom);
+        // Ein vom Benutzer aufgeklapptes Menü darf mehr Platz belegen als der ständige Streifen,
+        // muss aber den größeren Teil des Fensters frei lassen.
+        const offenesMenue = !!d.querySelector('[aria-expanded="true"]');
+        const grenze = offenesMenue ? 0.6 : 0.25;
+        if (bandUnten > w.innerHeight * grenze)
+          probleme.push('stehender Streifen zu hoch / fixed band too tall: ' + Math.round(bandUnten) + ' px von / of ' + w.innerHeight);
+        else if (festeHoehe > w.innerHeight * grenze)
+          probleme.push('fixierte Ebene zu hoch / fixed layer too tall: ' + Math.round(festeHoehe) + ' px von / of ' + w.innerHeight);
+
+        // ---- Nichts Bedienbares darf über den Fensterrand hinausragen ----
+        const inScrollbehaelter = (el) => {
+          for (let p = el.parentElement; p && p !== d.body; p = p.parentElement) {
+            const o = w.getComputedStyle(p).overflowX;
+            if ((o === 'auto' || o === 'scroll') && p.scrollWidth > p.clientWidth + 2) return true;
+          }
+          return false;
+        };
+        for (const el of d.body.querySelectorAll('a, button, input, select, summary')) {
+          const r = el.getBoundingClientRect();
+          if (r.width < 2 || r.height < 2) continue;
+          if (inScrollbehaelter(el)) continue;   // steht in einer Tabelle, die für sich scrollt
+          if (r.right > w.innerWidth + 2 || r.left < -2)
+            probleme.push('Bedienelement ragt über den Rand / control sticks out: ' + (el.id || el.className || el.tagName));
+        }
+
+        // ---- Echtes Scrollen: ans Seitenende und prüfen, dass der Inhalt dort sichtbar ist ----
+        const scrollbar = d.documentElement.scrollHeight - w.innerHeight;
+        if (scrollbar > 40) {
+          // „behavior: instant“, weil die Doku-Seiten weiches Scrollen eingeschaltet haben
+          try { w.scrollTo({ top: d.documentElement.scrollHeight, left: 0, behavior: 'instant' }); }
+          catch (e) { w.scrollTo(0, d.documentElement.scrollHeight); }
+          setTimeout(() => {
+            const unten = w.scrollY + w.innerHeight >= d.documentElement.scrollHeight - 12;
+            if (w.scrollY < 10) probleme.push('Seite lässt sich nicht scrollen / page does not scroll');
+            else if (!unten) probleme.push('Seitenende nicht erreichbar / end of page not reachable');
+            // Stichproben: liegt über sichtbarem Inhalt eine fixierte oder klebende Ebene?
+            const proben = [...d.body.querySelectorAll('h1, h2, h3, .karte, main p, .kapitel p')].filter(e => {
+              const r = e.getBoundingClientRect();
+              // Unterhalb des oben klebenden Streifens: dass Inhalt dort durchläuft, ist gewollt
+              return r.height > 18 && r.width > 60 && r.top > bandUnten + 6 && r.bottom < w.innerHeight - 2;
+            }).slice(0, 12);
+            for (const e of proben) {
+              const mx = Math.max(4, Math.min(w.innerWidth - 4, e.getBoundingClientRect().left + 20));
+              const my = Math.max(bandUnten + 6, Math.min(w.innerHeight - 4, e.getBoundingClientRect().top + 6));
+              const oben = d.elementFromPoint(mx, my);
+              if (!oben || e.contains(oben) || oben.contains(e)) continue;
+              // Nur melden, wenn das darüberliegende Element wirklich eine stehende Ebene ist
+              let p = oben, fest = null;
+              while (p && p !== d.body) { const s = w.getComputedStyle(p); if (s.position === 'fixed' || s.position === 'sticky') { fest = p; break; } p = p.parentElement; }
+              if (fest) { probleme.push('Inhalt von fixierter Ebene verdeckt / content covered by a fixed layer: ' + (fest.id || fest.className || fest.tagName)); break; }
+            }
+            rahmen.remove();
+            fertig(probleme);
+          }, 500);
+          return;
+        }
+        rahmen.remove();
+        fertig(probleme);
+      }, 600);
+    };
+    setTimeout(schauen, 400);
+  });
+}
+
+(async () => {
+  document.getElementById('browser').textContent = browserName();
+  const tabelle = document.getElementById('tabelle');
+  const meldungen = document.getElementById('meldungen');
+  let allesOk = true;
+  const bericht = { browser: browserName(), userAgent: navigator.userAgent, fassungen: [] };
+  for (const [name, url] of FASSUNGEN) {
+    const zeile = tabelle.insertRow();
+    zeile.insertCell().textContent = name;
+    const zelleAnzahl = zeile.insertCell();
+    const zelleOk = zeile.insertCell();
+    zelleOk.textContent = '…';
+    const e = await pruefe(url);
+    const anzahl = (e.bauteile || []).length;
+    const schlecht = (e.bauteile || []).filter(b => !b.ok);
+    const fehlendeUeb = (e.fehlende_uebersetzungen || []).length;
+    // e.fehler kann eine (leere) Liste sein – nur echte Meldungen zählen
+    const fehlertext = Array.isArray(e.fehler) ? e.fehler.join('; ') : (e.fehler || '');
+    const ok = !!e.ok && !fehlertext && anzahl > 0;
+    zelleAnzahl.textContent = anzahl ? anzahl + ' ✓' : '–';
+    zelleOk.innerHTML = ok ? '<span class="ok">bestanden / passed</span>' : '<span class="fehler">Fehler / failed</span>';
+    if (!ok) {
+      allesOk = false;
+      const p = document.createElement('p');
+      p.className = 'fehler';
+      p.textContent = name + ': ' + (fehlertext || schlecht.map(b => b.id + ' – ' + (b.meldungen || []).join('; ')).join(' | ')
+        || (fehlendeUeb ? fehlendeUeb + ' fehlende Übersetzungen / missing translations' : 'unbekannt'));
+      meldungen.appendChild(p);
+    }
+    bericht.fassungen.push({ name, ok, anzahl, fehler: fehlertext || null, fehlende_uebersetzungen: fehlendeUeb });
+  }
+  // Darstellung aller Seiten in zwei Breiten prüfen
+  bericht.darstellung = [];
+  for (const [name, url] of SEITEN) {
+    for (const [bw, bh, bname] of BREITEN) {
+      const zeile = tabelle.insertRow();
+      zeile.insertCell().textContent = name + ' · ' + bname;
+      zeile.insertCell().textContent = bw + '×' + bh;
+      const zelle = zeile.insertCell();
+      const probleme = await pruefeDarstellung(url, bw, bh);
+      const ok = probleme.length === 0;
+      zelle.innerHTML = ok ? '<span class="ok">Darstellung ok / layout ok</span>' : '<span class="fehler">Fehler / failed</span>';
+      if (!ok) {
+        allesOk = false;
+        const p = document.createElement('p');
+        p.className = 'fehler';
+        p.textContent = name + ' (' + bname + '): ' + probleme.join(' | ');
+        meldungen.appendChild(p);
+      }
+      bericht.darstellung.push({ name, breite: bw, ok, probleme });
+    }
+  }
+
+  bericht.ok = allesOk;
+  const stand = document.getElementById('stand');
+  stand.innerHTML = allesOk
+    ? '<span class="ok gross">Alle Tests bestanden / all tests passed</span>'
+    : '<span class="fehler gross">Mindestens ein Test ist fehlgeschlagen / at least one test failed</span>';
+  document.title = (allesOk ? 'OK' : 'FEHLER') + ' · ' + browserName();
+  // Für den automatischen Lauf: Ergebnis an den Testserver melden
+  if (new URLSearchParams(location.search).has('melde')) {
+    const ziel = 'ergebnis?daten=' + encodeURIComponent(JSON.stringify(bericht));
+    try { await fetch(ziel, { cache: 'no-store' }); } catch (e) {
+      // Rückfallweg, falls fetch nicht erlaubt ist: Bild-Anfrage
+      const i = new Image(); i.src = ziel;
+    }
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<h2 id="oberflaechen">Two interfaces and mouse help</h2>
+<p>The app comes in two editions, each in English and German. All of them use <b>the same source</b> for component data, texts, animation logic and help texts (<code>app/core.js</code>, <code>app/bauteile/*.js</code> and the English texts in <code>app/sprache/</code>). The content therefore cannot drift apart – only look and tone differ.</p>
+<table>
+  <tr><th></th><th>Classic</th><th>“Young”</th></tr>
+  <tr><td>Address</td><td><code>http://localhost:8000/app-en/</code></td><td><code>http://localhost:8000/app-jung-en/</code></td></tr>
+  <tr><td>Folder</td><td><code>app-en/</code> (German: <code>app/</code>)</td><td><code>app-jung-en/</code> (German: <code>app-jung/</code>; look in <code>app-jung/style.css</code> and <code>konfig.js</code>)</td></tr>
+  <tr><td>Style</td><td>plain, light or dark</td><td>neon colours on a dark, moving background (switchable to light pastel), glass cards, colour gradients per component, emojis</td></tr>
+  <tr><td>Tone</td><td>textbook headings</td><td>casual headings (“🔧 What’s inside?”, “🚀 Where is it used?”), a slogan per component</td></tr>
+  <tr><td>Extras</td><td>–</td><td>progress tracker “x / 10 explored” with trophy 🏆, next/previous buttons between components</td></tr>
+  <tr><td>Choice at start</td><td colspan="2">start page <code>http://localhost:8000/index-en.html</code> (opened by <code>./start.sh</code>) with one card and preview per edition</td></tr>
+  <tr><td>Switching</td><td>link “✨ Young edition” top right</td><td>link “Classic edition” top right</td></tr>
+</table>
+<h3 id="oberflaechen-jung">“Young” edition</h3>
+<figure class="bildschirm"><img src="bilder/jung-start.png" alt="Start page of the young edition"><figcaption>Start page of the “young” edition</figcaption></figure>
+<h3 id="oberflaechen-hilfe">Mouse help (in all editions)</h3>
+<p>When you point at a part of a circuit – battery, resistor, wire, junction, coil, semiconductor region, armature, diagram and so on – it lights up and a pop-up explains it. Many help texts include the <b>current values</b> (e.g. the current through the LED, the state of the transistor).</p>
+<ul>
+  <li><b>Mouse:</b> simply point at the part.</li>
+  <li><b>Touch device:</b> tap the part; the pop-up closes after 4 seconds.</li>
+  <li><b>Keyboard:</b> use the Tab key to jump from part to part; Esc closes the pop-up.</li>
+</ul>
+<p>The standard texts of the circuit symbols are defined once in <code>app/core.js</code> (<code>BT.HILFE_TYP</code>), the texts for special parts directly in the component file. In total the 13 animations have more than 90 explained parts (wires and junctions not counted).</p>
+<figure class="bildschirm"><img src="bilder/jung-relais-hilfe.png" alt="Mouse help on the relay, young edition"><figcaption>Mouse help in the “young” edition (relay, part “yoke”)</figcaption></figure>
+<figure class="bildschirm"><img src="bilder/klassisch-led-hilfe.png" alt="Mouse help on the LED, classic edition"><figcaption>Mouse help in the classic edition (LED with current values)</figcaption></figure>

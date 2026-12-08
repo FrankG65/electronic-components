@@ -1,0 +1,32 @@
+<h2 id="browser">Supported browsers</h2>
+<p>The apps, the start pages and the documentation websites run in all common browsers. Only widely supported web standards are used – no framework, no modules, no Chromium-only features. Where newer CSS properties are used (<code>color-mix</code>, <code>backdrop-filter</code>), a fallback value comes first, so older browsers only look a little plainer but work completely.</p>
+<h3 id="browser-mindest">Minimum versions</h3>
+<table>
+  <tr><th>Browser</th><th>Engine</th><th>recommended from</th><th>Reason for the limit</th></tr>
+  <tr><td>Google Chrome</td><td>Blink</td><td>111</td><td><code>color-mix()</code> (older versions use the fallback)</td></tr>
+  <tr><td>Mozilla Firefox</td><td>Gecko</td><td>113</td><td><code>color-mix()</code>; <code>backdrop-filter</code> from version 103</td></tr>
+  <tr><td>Microsoft Edge</td><td>Blink</td><td>111</td><td>same as Chrome</td></tr>
+  <tr><td>Brave</td><td>Blink</td><td>1.49 (Chromium 111)</td><td>same as Chrome</td></tr>
+  <tr><td>Opera</td><td>Blink</td><td>97 (Chromium 111)</td><td>same as Chrome</td></tr>
+  <tr><td>Safari</td><td>WebKit</td><td>16.2</td><td>not tested, but should work</td></tr>
+</table>
+<p>Without those properties, that is in much older browsers, all animations, controls, readings and the mouse help remain usable; only soft colour blends and frosted-glass effects are missing.</p>
+<h3 id="browser-ergebnis">Test result per browser</h3>
+<!--GENERIERT:browser-->
+<h3 id="browser-selbst">Checking it yourself</h3>
+<p>The page <code>test.html</code> runs the complete self-test in whichever browser opens it: all components, all controls at minimum and maximum, all help texts, in both interfaces and both languages. Start the server:</p>
+<pre class="befehl"><code>cd /path/to/project
+./start.sh --no-browser</code></pre>
+<p>Then open <code>http://localhost:8000/test.html</code> in every browser you want to check. The result is shown at the top of the page.</p>
+<p>Open a specific browser directly:</p>
+<pre class="befehl"><code>cd /path/to/project
+./start.sh --browser firefox</code></pre>
+<p>Possible values are <code>chrome</code>, <code>chromium</code>, <code>firefox</code>, <code>brave</code>, <code>edge</code> and <code>opera</code>. Without this option the system’s default browser is used.</p>
+<p>The automatic self-test (<code>./test.sh</code>) additionally starts every browser it finds, invisibly in the background, lets it run <code>test.html</code> and evaluates the result. A browser session that is already open is not touched: every test run gets its own fresh profile.</p>
+<h3 id="browser-hinweise">Things to know</h3>
+<ul>
+  <li><b>Opening by double-click (<code>file://</code>):</b> the apps themselves also run without a server. The test page <code>test.html</code>, however, needs the local server, because Firefox blocks access between local files.</li>
+  <li><b>Firefox as a snap package</b> (the Ubuntu default) can only access folders below <code>~/snap/firefox/</code>. The self-test therefore creates its test profile there.</li>
+  <li><b>Opera and Brave</b> are snap packages too; they behave like Chrome because they use the same engine (Blink).</li>
+  <li><b>Light/dark</b> follows the system setting and can be switched in every app; the choice is stored locally by the browser.</li>
+</ul>

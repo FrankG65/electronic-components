@@ -1,0 +1,232 @@
+/* Bauteil-Simulator – Gestaltung (hell/dunkel über CSS-Variablen) */
+:root {
+  --bg: #f4f6fa; --karte: #ffffff; --text: #18202c; --gedimmt: #5a6678; --rand: #dde3ec;
+  --akzent: #0f766e; --akzent2: #b45309; --akzent-hell: #ccfbf1;
+  --draht: #1f2937; --symbol-fl: #ffffff; --flaeche: #eef2f7; --graph-bg: #f8fafc; --gitter: #e2e8f0;
+  --elektron: #2563eb; --loch: #dc2626; --kurve1: #0f766e; --kurve2: #c2410c; --kurve3: #7c3aed;
+  --p-zone: #fde2e2; --n-zone: #dbeafe; --sperr: #fff7d6; --metall: #94a3b8; --oxid: #fde68a;
+  --feld: #7c3aed; --magnet: #059669;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e141c; --karte: #161e29; --text: #e6edf5; --gedimmt: #98a6b8; --rand: #263243;
+    --akzent: #2dd4bf; --akzent2: #f59e0b; --akzent-hell: #134e4a;
+    --draht: #cbd5e1; --symbol-fl: #161e29; --flaeche: #1c2634; --graph-bg: #111923; --gitter: #233041;
+    --elektron: #60a5fa; --loch: #f87171; --kurve1: #2dd4bf; --kurve2: #fb923c; --kurve3: #a78bfa;
+    --p-zone: #3b1d22; --n-zone: #172a46; --sperr: #3a3216; --metall: #64748b; --oxid: #7c6a1e;
+    --feld: #a78bfa; --magnet: #34d399;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e141c; --karte: #161e29; --text: #e6edf5; --gedimmt: #98a6b8; --rand: #263243;
+  --akzent: #2dd4bf; --akzent2: #f59e0b; --akzent-hell: #134e4a;
+  --draht: #cbd5e1; --symbol-fl: #161e29; --flaeche: #1c2634; --graph-bg: #111923; --gitter: #233041;
+  --elektron: #60a5fa; --loch: #f87171; --kurve1: #2dd4bf; --kurve2: #fb923c; --kurve3: #a78bfa;
+  --p-zone: #3b1d22; --n-zone: #172a46; --sperr: #3a3216; --metall: #64748b; --oxid: #7c6a1e;
+  --feld: #a78bfa; --magnet: #34d399;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  background: var(--bg); color: var(--text); overflow-wrap: break-word;
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Ubuntu, Cantarell, sans-serif;
+}
+a { color: var(--akzent); }
+h1, h2, h3, h4 { line-height: 1.25; }
+code { font-family: ui-monospace, "DejaVu Sans Mono", monospace; background: var(--flaeche); padding: 0 .3em; border-radius: 4px; }
+
+.leiste {
+  position: sticky; top: 0; z-index: 5; display: flex; align-items: center; justify-content: space-between;
+  padding: .6rem 1.6rem .6rem 1.2rem; background: var(--karte); border-bottom: 1px solid var(--rand);
+}
+.marke { font-weight: 700; font-size: 1.1rem; text-decoration: none; color: var(--text); }
+.logo { color: var(--akzent); font-size: 1.3rem; }
+.leiste-rechts { display: flex; gap: .8rem; align-items: center; padding-right: .2rem; }
+.leiste-link { text-decoration: none; font-weight: 600; }
+
+.rahmen { display: grid; grid-template-columns: 220px 1fr; gap: 1.5rem; max-width: 1400px; margin: 0 auto; padding: 1.2rem; }
+#nav { position: sticky; top: 4.2rem; align-self: start; display: flex; flex-direction: column; gap: 2px; }
+/* Die Bauteilliste wächst mit jedem Paket: Sie scrollt in sich, statt die Seite zu verlängern. */
+.nav-panel { display: flex; flex-direction: column; gap: 2px; max-height: calc(100vh - 7rem); overflow-y: auto;
+  overscroll-behavior: contain; padding-right: .2rem; }
+.nav-schalter { display: none; font: inherit; font-weight: 600; text-align: left; padding: .45rem .8rem; margin-bottom: .3rem;
+  border-radius: 8px; border: 1px solid var(--rand); background: var(--karte); color: var(--text); cursor: pointer; }
+#nav.zu .nav-panel { display: none; }
+#nav a { padding: .45rem .8rem; border-radius: 8px; text-decoration: none; color: var(--text); }
+#nav a:hover { background: var(--flaeche); }
+#nav a.aktiv { background: var(--akzent-hell); color: var(--akzent); font-weight: 600; }
+#nav .nav-start { font-weight: 600; margin-bottom: .4rem; }
+main { min-width: 0; }
+
+.karte { background: var(--karte); border: 1px solid var(--rand); border-radius: 14px; padding: 1.1rem 1.3rem; }
+.lead { color: var(--gedimmt); font-size: 1.08rem; margin-top: .2rem; }
+.kopf-start h1 { font-size: 2rem; margin: .2rem 0; }
+
+.raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.kachel { display: flex; flex-direction: column; gap: .3rem; text-decoration: none; color: var(--text); transition: transform .15s, box-shadow .15s; }
+.kachel:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,.08); border-color: var(--akzent); }
+.kachel span { color: var(--gedimmt); font-size: .92rem; }
+.symbol-svg { width: 100%; height: 90px; }
+.legende-karte ul { padding-left: 1.1rem; }
+.punkt { display: inline-block; width: 11px; height: 11px; border-radius: 50%; vertical-align: middle; }
+.punkt.e { background: var(--elektron); } .punkt.h { background: var(--loch); }
+
+.bauteil-kopf { display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1rem; }
+.bauteil-kopf h1 { margin: 0; font-size: 2rem; }
+.symbol-gross { width: 150px; height: 94px; flex: none; background: var(--karte); border: 1px solid var(--rand); border-radius: 12px; }
+
+.sims { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 1rem; }
+.sim h3 { margin: 0 0 .3rem; color: var(--akzent); }
+.sim-beschr { margin: 0 0 .7rem; color: var(--gedimmt); }
+.sim-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 1rem; }
+.sim-buehne { background: var(--flaeche); border-radius: 10px; overflow: hidden; }
+.sim-svg { width: 100%; height: auto; display: block; }
+.sim-seite { display: flex; flex-direction: column; gap: .8rem; }
+.regler { display: flex; flex-direction: column; gap: .55rem; }
+.regler-zeile { display: grid; grid-template-columns: 1fr auto; gap: .1rem .5rem; align-items: center; font-size: .93rem; }
+.regler-zeile.inaktiv { opacity: .45; }   /* gerade wirkungslos (z. B. nur im Handbetrieb aktiv) */
+.regler-zeile label { font-weight: 600; }
+.regler-zeile input[type=range] { grid-column: 1 / -1; grid-row: 2; width: 100%; accent-color: var(--akzent); }
+/* Fallback für Browser ohne accent-color (ältere Firefox-Versionen): sichtbarer Rahmen */
+.regler-zeile input[type=range]:focus-visible { outline: 2px solid var(--akzent); outline-offset: 2px; }
+.regler-zeile output { font-variant-numeric: tabular-nums; color: var(--akzent); font-weight: 600; }
+.anzeigen { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem; }
+.anzeige { background: var(--flaeche); border-radius: 8px; padding: .35rem .55rem; display: flex; flex-direction: column; }
+.anz-name { font-size: .75rem; color: var(--gedimmt); }
+.anz-wert { font-weight: 700; font-variant-numeric: tabular-nums; }
+.anzeige.hinweis { outline: 2px solid var(--akzent2); }
+.sim-knoepfe { display: flex; gap: .4rem; flex-wrap: wrap; }
+button, select {
+  font: inherit; color: var(--text); background: var(--flaeche); border: 1px solid var(--rand);
+  border-radius: 8px; padding: .35rem .7rem; cursor: pointer;
+}
+button:hover, select:hover { border-color: var(--akzent); }
+.klein { font-size: .85rem; padding: .25rem .6rem; }
+.schalter-knopf { min-width: 7rem; font-weight: 600; }
+.schalter-knopf.an { background: var(--akzent); color: var(--karte); border-color: var(--akzent); }
+
+.abschnitte { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; }
+.abschnitt { min-width: 0; }   /* sonst drückt eine breite Tabelle die ganze Spalte auf */
+.abschnitt h2 { margin: 0 0 .5rem; font-size: 1.25rem; color: var(--akzent); }
+.abschnitt:first-child, .abschnitt:last-child { grid-column: 1 / -1; }
+.abschnitt table { border-collapse: collapse; width: 100%; font-size: .93rem; }
+.abschnitt td, .abschnitt th { border-bottom: 1px solid var(--rand); padding: .3rem .4rem; text-align: left; vertical-align: top; }
+.formel { font-family: "Cambria Math", "STIX Two Math", "DejaVu Serif", serif; font-size: 1.12rem; background: var(--flaeche); padding: .4rem .8rem; border-radius: 8px; margin: .4rem 0; display: block; }
+.merke { border-left: 4px solid var(--akzent2); padding: .3rem .8rem; background: var(--flaeche); border-radius: 0 8px 8px 0; }
+
+/* ---------- SVG-Zeichenstil ---------- */
+.draht { stroke: var(--draht); stroke-width: 2.4; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.draht.dick { stroke-width: 4; } .draht.dicker { stroke-width: 7; } .draht.duenn { stroke-width: 1.5; }
+.symbol { stroke: var(--draht); stroke-width: 2.4; fill: var(--symbol-fl); }
+.symbol.gefuellt { fill: var(--draht); }
+.pfeilspitze { fill: var(--draht); }
+.knoten { fill: var(--draht); }
+.beschr { fill: var(--text); font-size: 15px; font-weight: 600; }
+.klein-beschr { fill: var(--gedimmt); font-size: 12.5px; }
+.gross-beschr { fill: var(--text); font-size: 20px; font-weight: 700; }
+.e { fill: var(--elektron); }
+.h { fill: var(--loch); }
+.ion-p { fill: none; stroke: var(--loch); stroke-width: 1.5; }
+.ion-n { fill: none; stroke: var(--elektron); stroke-width: 1.5; }
+.flaeche { fill: var(--flaeche); stroke: var(--rand); }
+.p-zone { fill: var(--p-zone); } .n-zone { fill: var(--n-zone); } .sperr { fill: var(--sperr); }
+.metall { fill: var(--metall); } .oxid { fill: var(--oxid); }
+.feldlinie { stroke: var(--feld); stroke-width: 1.6; fill: none; }
+.magnetlinie { stroke: var(--magnet); stroke-width: 2; fill: none; }
+.graph-flaeche { fill: var(--graph-bg); stroke: var(--rand); }
+.gitter { stroke: var(--gitter); stroke-width: 1; }
+.nulllinie { stroke: var(--gedimmt); stroke-width: 1; stroke-dasharray: 3 3; }
+.kurve { stroke-width: 2.5; stroke-linejoin: round; }
+.kurve1 { stroke: var(--kurve1); fill: var(--kurve1); } .kurve2 { stroke: var(--kurve2); fill: var(--kurve2); } .kurve3 { stroke: var(--kurve3); fill: var(--kurve3); }
+polyline.kurve { fill: none; }
+.legende { font-size: 12px; font-weight: 600; stroke: none; }
+.graph-titel { fill: var(--text); font-size: 12.5px; font-weight: 700; }
+.achse { fill: var(--gedimmt); font-size: 11.5px; }
+.arbeitspunkt { fill: var(--akzent2); stroke: var(--karte); stroke-width: 2; }
+.glas { fill: var(--flaeche); stroke: var(--draht); stroke-width: 2; }
+.funke { fill: #facc15; }
+
+/* Bildmodus für Screenshots in der Doku */
+body.bildmodus .leiste, body.bildmodus #nav, body.bildmodus .abschnitte { display: none; }
+body.bildmodus .rahmen { grid-template-columns: 1fr; padding: .6rem; }
+
+@media (max-width: 900px) {
+  .rahmen { grid-template-columns: 1fr; padding: 1rem; }
+  #nav { position: static; flex-direction: row; flex-wrap: wrap; }
+  .sim-layout, .abschnitte { grid-template-columns: minmax(0, 1fr); }
+  .bauteil-kopf { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) { .kachel { transition: none; } }
+
+/* ---------- Maus-Hilfe (Tooltips) ---------- */
+.sim-svg text, .fluss, .deko { pointer-events: none; }
+.treffer { fill: transparent; stroke: none; pointer-events: all; }
+.treffer-linie { stroke: transparent; stroke-width: 14; fill: none; pointer-events: stroke; }
+.hat-hilfe { cursor: help; }
+.hat-hilfe:focus { outline: none; }
+.hat-hilfe.hilfe-aktiv, .hat-hilfe:focus-visible { filter: drop-shadow(0 0 2px var(--akzent)) drop-shadow(0 0 6px var(--akzent)); }
+#hilfe-tip {
+  position: fixed; z-index: 50; max-width: 340px; pointer-events: none; opacity: 0; transform: translateY(4px);
+  transition: opacity .12s, transform .12s; background: var(--karte); color: var(--text);
+  border: 1px solid var(--akzent); border-left: 5px solid var(--akzent); border-radius: 10px;
+  padding: .55rem .75rem; box-shadow: 0 10px 30px rgba(0,0,0,.18); font-size: .9rem; line-height: 1.45;
+}
+#hilfe-tip.sichtbar { opacity: 1; transform: none; }
+#hilfe-tip b { display: block; color: var(--akzent); margin-bottom: .15rem; }
+.sim-tipp { margin: -.3rem 0 .7rem; font-size: .85rem; color: var(--gedimmt); }
+.sim-tipp::before { content: "💡 "; }
+
+/* ---------- Gruppen und Suche ---------- */
+.nav-suche { width: 100%; font: inherit; font-size: .92rem; padding: .4rem .7rem; border-radius: 10px;
+  border: 1px solid var(--rand); background: var(--karte); color: var(--text); margin-bottom: .5rem; }
+.nav-suche:focus { outline: 2px solid var(--akzent); outline-offset: 1px; }
+.nav-gruppe { margin: .7rem 0 .15rem; padding: 0 .8rem; font-size: .75rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .07em; color: var(--gedimmt); }
+.nav-liste, .nav-treffer { display: flex; flex-direction: column; gap: 2px; }
+.nav-leer { color: var(--gedimmt); padding: .4rem .8rem; }
+.gruppen-titel { font-size: 1.25rem; margin: 1.4rem 0 .2rem; display: flex; align-items: center; gap: .5rem; }
+.gruppen-titel .anzahl { font-size: .8rem; font-weight: 600; color: var(--gedimmt); background: var(--flaeche);
+  border-radius: 999px; padding: .1rem .55rem; }
+.gruppen-marke { display: inline-block; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--akzent); text-decoration: none; }
+.raster { margin-top: .6rem; }
+.datenblatt .beleg { font-size: .82rem; font-weight: 700; border-radius: 999px; padding: .1rem .5rem; white-space: nowrap; }
+.beleg.geprueft { background: #dcfce7; color: #14532d; text-decoration: none; }
+.beleg.richtwert { background: var(--flaeche); color: var(--gedimmt); }
+:root[data-theme="dark"] .beleg.geprueft, :root:not([data-theme="light"]) .beleg.geprueft { background: #14532d; color: #bbf7d0; }
+
+/* ---------- Schmale Bildschirme: nichts darf seitlich herausragen ---------- */
+.leiste { flex-wrap: wrap; row-gap: .4rem; }
+.marke, .leiste-rechts { min-width: 0; }
+.leiste-rechts { flex-wrap: wrap; justify-content: flex-end; row-gap: .35rem; }
+.abschnitt table, .sim-seite, .anzeigen, .regler-zeile { min-width: 0; }
+.abschnitt table { display: block; overflow-x: auto; }       /* breite Tabellen scrollen in sich, nicht die Seite */
+.anz-name, .anz-wert, .regler-zeile label { overflow-wrap: anywhere; }
+@media (max-width: 1000px) {
+  /* Zu wenig Höhe oder Breite für die ganze Liste: Navigation zuklappbar, Kopfzeile bleibt frei */
+  #nav { position: static; }
+  .nav-schalter { display: block; }
+  .nav-panel { max-height: 50vh; }
+}
+@media (max-height: 700px) {
+  #nav { position: static; }
+  .nav-schalter { display: block; }
+  .nav-panel { max-height: 55vh; }
+}
+@media (max-width: 760px) {
+  .leiste { padding: .5rem .8rem; }
+  .leiste-rechts { gap: .5rem; font-size: .9rem; }
+  .leiste-rechts .leiste-link.zweitrangig { display: none; }
+  .marke { font-size: 1rem; }
+  /* Beschriftungen kürzen, damit die Kopfzeile auf schmalen Bildschirmen passt */
+  .leiste-rechts .leiste-link { font-size: 0; }                 /* Text ausblenden … */
+  .leiste-rechts .leiste-link::first-letter { font-size: 1rem; } /* … Symbol bleibt sichtbar */
+  #thema { font-size: 0; padding: .3rem .5rem; }
+  #thema::first-letter { font-size: 1rem; }
+  .bauteil-kopf { gap: .6rem; }
+  .symbol-gross { width: 110px; }
+}

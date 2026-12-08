@@ -1,0 +1,4339 @@
+[
+ {
+  "begriff": "A (Ampere)",
+  "erklaerung": "Einheit der elektrischen Stromstärke. 1 mA = 0,001 A, 1 µA = 0,000 001 A.",
+  "auch": [
+   "mA"
+  ],
+  "begriff_en": "A (ampere)",
+  "erklaerung_en": "Unit of electric current. 1 mA = 0.001 A, 1 µA = 0.000001 A.",
+  "auch_en": [
+   "mA"
+  ]
+ },
+ {
+  "begriff": "AC",
+  "erklaerung": "<i>Alternating Current</i> – Wechselstrom bzw. Wechselspannung, deren Richtung sich periodisch ändert (Steckdose: 50 Hz).",
+  "begriff_en": "AC",
+  "erklaerung_en": "<i>Alternating current</i> – current or voltage whose direction changes periodically (mains: 50/60 Hz)."
+ },
+ {
+  "begriff": "ADC",
+  "erklaerung": "<i>Analog-to-Digital Converter</i>, Analog-Digital-Umsetzer: wandelt eine Spannung in eine Zahl um (z. B. im Mikrocontroller).",
+  "begriff_en": "ADC",
+  "erklaerung_en": "<i>Analogue-to-digital converter</i>: turns a voltage into a number (e.g. inside a microcontroller)."
+ },
+ {
+  "begriff": "AlGaInP",
+  "erklaerung": "Aluminium-Gallium-Indium-Phosphid – Halbleitermaterial für rote, orange und gelbe LEDs.",
+  "begriff_en": "AlGaInP",
+  "erklaerung_en": "Aluminium gallium indium phosphide – semiconductor material for red, orange and yellow LEDs."
+ },
+ {
+  "begriff": "AM",
+  "erklaerung": "Amplitudenmodulation – Rundfunkverfahren, bei dem die Lautstärke des Signals die Stärke der Trägerwelle verändert.",
+  "begriff_en": "AM",
+  "erklaerung_en": "Amplitude modulation – broadcasting method in which the signal changes the strength of the carrier wave."
+ },
+ {
+  "begriff": "Anker",
+  "erklaerung": "Beweglicher Eisenteil eines Relais, der vom Elektromagneten angezogen wird und die Kontakte betätigt.",
+  "begriff_en": "Armature",
+  "erklaerung_en": "Movable iron part of a relay that is attracted by the electromagnet and operates the contacts."
+ },
+ {
+  "begriff": "Anode",
+  "erklaerung": "Anschluss einer Diode/LED, an dem in Durchlassrichtung der (technische) Strom hineinfließt; P-Seite. Beim Bauteil das lange Bein der LED.",
+  "auch": [
+   "A"
+  ],
+  "begriff_en": "Anode",
+  "erklaerung_en": "Terminal of a diode/LED where the (conventional) current enters in the forward direction; P side. The long leg of an LED."
+ },
+ {
+  "begriff": "Arbeitspunkt",
+  "erklaerung": "Der Punkt auf einer Kennlinie, an dem eine Schaltung tatsächlich arbeitet (zusammengehörige Werte von Spannung und Strom).",
+  "begriff_en": "Operating point",
+  "erklaerung_en": "The point on a characteristic curve at which a circuit actually works (matching values of voltage and current)."
+ },
+ {
+  "begriff": "Bandlücke",
+  "erklaerung": "Energieabstand zwischen gebundenen Elektronen (Valenzband) und frei beweglichen Elektronen (Leitungsband) in einem Halbleiter. Bestimmt bei LEDs die Lichtfarbe.",
+  "begriff_en": "Band gap",
+  "erklaerung_en": "Energy gap between bound electrons (valence band) and free electrons (conduction band) in a semiconductor. Determines the colour of an LED."
+ },
+ {
+  "begriff": "Basis (B)",
+  "erklaerung": "Mittlere, dünne Schicht eines Bipolartransistors; Steueranschluss.",
+  "auch": [
+   "B"
+  ],
+  "begriff_en": "Base (B)",
+  "erklaerung_en": "Middle, thin layer of a bipolar transistor; control terminal.",
+  "auch_en": [
+   "B"
+  ]
+ },
+ {
+  "begriff": "Bash",
+  "erklaerung": "Standard-Kommandozeile (Shell) unter Linux; die Skripte <code>start.sh</code>, <code>test.sh</code> und <code>build_docs.sh</code> sind Bash-Skripte.",
+  "begriff_en": "Bash",
+  "erklaerung_en": "Standard command-line shell on Linux; <code>start.sh</code>, <code>test.sh</code> and <code>build_docs.sh</code> are Bash scripts."
+ },
+ {
+  "begriff": "Bipolartransistor",
+  "erklaerung": "Transistor aus drei Halbleiterschichten (NPN oder PNP), der mit einem Strom gesteuert wird. „Bipolar“, weil Elektronen und Löcher am Stromfluss beteiligt sind.",
+  "begriff_en": "Bipolar transistor",
+  "erklaerung_en": "Transistor made of three semiconductor layers (NPN or PNP), controlled by a current. “Bipolar” because both electrons and holes carry the current."
+ },
+ {
+  "begriff": "Blindwiderstand",
+  "erklaerung": "Wechselstromwiderstand von Kondensator (X<sub>C</sub>) und Spule (X<sub>L</sub>); hängt von der Frequenz ab und wandelt keine Energie in Wärme um.",
+  "begriff_en": "Reactance",
+  "erklaerung_en": "AC resistance of a capacitor (X<sub>C</sub>) or inductor (X<sub>L</sub>); depends on frequency and does not turn energy into heat."
+ },
+ {
+  "begriff": "Body-Diode",
+  "erklaerung": "Bauartbedingte Diode zwischen Source und Drain eines MOSFETs (Substrat-Drain-Übergang).",
+  "begriff_en": "Body diode",
+  "erklaerung_en": "Diode between source and drain of a MOSFET that exists because of its construction (substrate-drain junction)."
+ },
+ {
+  "begriff": "Bonddraht",
+  "erklaerung": "Hauchdünner Draht (Gold/Aluminium), der einen Halbleiterchip mit seinem Gehäuseanschluss verbindet.",
+  "begriff_en": "Bond wire",
+  "erklaerung_en": "Extremely thin wire (gold/aluminium) that connects a semiconductor chip to its package lead."
+ },
+ {
+  "begriff": "Browser",
+  "erklaerung": "Programm zum Anzeigen von Webseiten, z. B. Google Chrome oder Firefox.",
+  "begriff_en": "Browser",
+  "erklaerung_en": "Program for displaying web pages, e.g. Google Chrome or Firefox."
+ },
+ {
+  "begriff": "Build",
+  "erklaerung": "Automatisches Erzeugen eines Endprodukts aus Quelldateien – hier: Doku-Website und PDF aus <code>docs/quelle</code>.",
+  "begriff_en": "Build",
+  "erklaerung_en": "Automatically creating an end product from source files – here: documentation website and PDF from <code>docs/</code>."
+ },
+ {
+  "begriff": "C (Coulomb)",
+  "erklaerung": "Einheit der elektrischen Ladung: 1 C = 1 A · 1 s.",
+  "begriff_en": "C (coulomb)",
+  "erklaerung_en": "Unit of electric charge: 1 C = 1 A · 1 s."
+ },
+ {
+  "begriff": "C (Kollektor)",
+  "erklaerung": "Anschlussbezeichnung des Kollektors beim Bipolartransistor.",
+  "begriff_en": "C (collector)",
+  "erklaerung_en": "Terminal name of the collector of a bipolar transistor."
+ },
+ {
+  "begriff": "Cermet",
+  "erklaerung": "Keramik-Metall-Gemisch als Widerstandsmaterial (z. B. in Trimmpotentiometern), sehr stabil.",
+  "begriff_en": "Cermet",
+  "erklaerung_en": "Ceramic-metal mixture used as resistive material (e.g. in trimmer potentiometers), very stable."
+ },
+ {
+  "begriff": "Chrome headless",
+  "erklaerung": "Google Chrome ohne sichtbares Fenster, per Befehl gesteuert; erzeugt hier PDF und Bildschirmfotos und führt die Browser-Tests aus.",
+  "begriff_en": "Chrome headless",
+  "erklaerung_en": "Google Chrome without a visible window, controlled by commands; here it creates the PDF and screenshots and runs the browser tests."
+ },
+ {
+  "begriff": "CMOS",
+  "erklaerung": "<i>Complementary Metal-Oxide-Semiconductor</i> – Technik, die N- und P-Kanal-MOSFETs paarweise kombiniert; Grundlage fast aller Prozessoren und Logikchips.",
+  "begriff_en": "CMOS",
+  "erklaerung_en": "<i>Complementary metal-oxide-semiconductor</i> – technology that combines N- and P-channel MOSFETs in pairs; the basis of almost all processors and logic chips."
+ },
+ {
+  "begriff": "COM",
+  "erklaerung": "<i>Common</i> – gemeinsamer Anschluss eines Wechselkontakts beim Relais.",
+  "begriff_en": "COM",
+  "erklaerung_en": "<i>Common</i> – common terminal of a relay changeover contact."
+ },
+ {
+  "begriff": "Commit",
+  "erklaerung": "Gespeicherter Versionsstand in Git mit Beschreibung; erhält eine eindeutige Kennung (Hash, z. B. <code>a1b2c3d</code>).",
+  "begriff_en": "Commit",
+  "erklaerung_en": "Saved version in Git with a description; gets a unique identifier (hash, e.g. <code>a1b2c3d</code>)."
+ },
+ {
+  "begriff": "CSS",
+  "erklaerung": "<i>Cascading Style Sheets</i> – Sprache für das Aussehen von Webseiten (Farben, Schriften, Layout).",
+  "begriff_en": "CSS",
+  "erklaerung_en": "<i>Cascading Style Sheets</i> – language for the appearance of web pages (colours, fonts, layout)."
+ },
+ {
+  "begriff": "Darlington-Schaltung",
+  "erklaerung": "Zwei hintereinander geschaltete Bipolartransistoren; die Stromverstärkungen multiplizieren sich.",
+  "begriff_en": "Darlington pair",
+  "erklaerung_en": "Two bipolar transistors connected in cascade; their current gains multiply."
+ },
+ {
+  "begriff": "DC",
+  "erklaerung": "<i>Direct Current</i> – Gleichstrom bzw. Gleichspannung (z. B. Batterie).",
+  "begriff_en": "DC",
+  "erklaerung_en": "<i>Direct current</i> – constant current or voltage (e.g. a battery)."
+ },
+ {
+  "begriff": "Dielektrikum",
+  "erklaerung": "Isolierende Schicht zwischen den Platten eines Kondensators (Luft, Keramik, Kunststofffolie, Oxid).",
+  "begriff_en": "Dielectric",
+  "erklaerung_en": "Insulating layer between the plates of a capacitor (air, ceramic, plastic film, oxide)."
+ },
+ {
+  "begriff": "Diffusionsspannung",
+  "erklaerung": "Spannung, die sich im stromlosen PN-Übergang durch die Raumladungszone aufbaut (Silizium ≈ 0,7 V).",
+  "begriff_en": "Built-in voltage",
+  "erklaerung_en": "Voltage that builds up across the depletion layer of an unbiased PN junction (silicon ≈ 0.7 V)."
+ },
+ {
+  "begriff": "DIN EN 60617",
+  "erklaerung": "Deutsche/europäische Norm für grafische Schaltzeichen, identisch mit der internationalen IEC 60617. DIN = Deutsches Institut für Normung, EN = Europäische Norm.",
+  "auch": [
+   "DIN",
+   "EN"
+  ],
+  "begriff_en": "IEC 60617",
+  "erklaerung_en": "International standard for graphical circuit symbols (in Germany published as DIN EN 60617).",
+  "auch_en": [
+   "DIN",
+   "EN"
+  ]
+ },
+ {
+  "begriff": "Diode",
+  "erklaerung": "Halbleiterbauteil, das Strom nur in eine Richtung leitet (elektrisches Ventil).",
+  "begriff_en": "Diode",
+  "erklaerung_en": "Semiconductor component that conducts current in one direction only (electrical valve)."
+ },
+ {
+  "begriff": "DO-35",
+  "erklaerung": "Genormte Gehäusebauform (<i>Diode Outline</i>) für kleine bedrahtete Dioden im Glasgehäuse.",
+  "auch": [
+   "DO"
+  ],
+  "begriff_en": "DO-35",
+  "erklaerung_en": "Standard package (<i>diode outline</i>) for small leaded diodes in a glass body.",
+  "auch_en": [
+   "DO"
+  ]
+ },
+ {
+  "begriff": "DOM",
+  "erklaerung": "<i>Document Object Model</i> – die Baumstruktur einer im Browser geladenen Webseite; der Doku-Build liest sie per Chrome aus.",
+  "begriff_en": "DOM",
+  "erklaerung_en": "<i>Document Object Model</i> – the tree structure of a web page loaded in the browser; the documentation build reads it via Chrome."
+ },
+ {
+  "begriff": "Dotierung",
+  "erklaerung": "Gezieltes Einbringen von Fremdatomen in einen Halbleiter: fünfwertige Atome (z. B. Phosphor) ergeben N-, dreiwertige (z. B. Bor) P-Leitung.",
+  "begriff_en": "Doping",
+  "erklaerung_en": "Deliberately adding impurity atoms to a semiconductor: pentavalent atoms (e.g. phosphorus) give N-type, trivalent atoms (e.g. boron) P-type conduction."
+ },
+ {
+  "begriff": "Drain (D)",
+  "erklaerung": "Anschluss eines Feldeffekttransistors, an dem die Elektronen den Kanal verlassen („Abfluss“).",
+  "auch": [
+   "D"
+  ],
+  "begriff_en": "Drain (D)",
+  "erklaerung_en": "Terminal of a field-effect transistor where the electrons leave the channel.",
+  "auch_en": [
+   "D"
+  ]
+ },
+ {
+  "begriff": "Drossel",
+  "erklaerung": "Spule, die Wechselstromanteile oder Störungen dämpft.",
+  "begriff_en": "Choke",
+  "erklaerung_en": "Inductor that suppresses AC components or interference."
+ },
+ {
+  "begriff": "E (Emitter)",
+  "erklaerung": "Anschlussbezeichnung des Emitters beim Bipolartransistor.",
+  "begriff_en": "E (emitter)",
+  "erklaerung_en": "Terminal name of the emitter of a bipolar transistor."
+ },
+ {
+  "begriff": "E-Feld (elektrisches Feld)",
+  "erklaerung": "Zustand des Raumes um elektrische Ladungen, in dem Kräfte auf Ladungen wirken; im Kondensator zwischen den Platten.",
+  "begriff_en": "E-field (electric field)",
+  "erklaerung_en": "State of space around electric charges in which forces act on charges; in a capacitor between the plates."
+ },
+ {
+  "begriff": "E-Reihe (E12, E24, E96)",
+  "erklaerung": "Genormte Wertereihen für Widerstände und Kondensatoren; E12 hat 12 Werte pro Zehnerstufe (1,0 – 1,2 – 1,5 – 1,8 – 2,2 – 2,7 – 3,3 – 3,9 – 4,7 – 5,6 – 6,8 – 8,2).",
+  "begriff_en": "E series (E12, E24, E96)",
+  "erklaerung_en": "Standard value series for resistors and capacitors; E12 has 12 values per decade (1.0 – 1.2 – 1.5 – 1.8 – 2.2 – 2.7 – 3.3 – 3.9 – 4.7 – 5.6 – 6.8 – 8.2)."
+ },
+ {
+  "begriff": "Ebers-Moll-Modell",
+  "erklaerung": "Mathematisches Modell des Bipolartransistors; vereinfacht: der Kollektorstrom wächst exponentiell mit U<sub>BE</sub>.",
+  "begriff_en": "Ebers-Moll model",
+  "erklaerung_en": "Mathematical model of the bipolar transistor; simplified: the collector current grows exponentially with U<sub>BE</sub>."
+ },
+ {
+  "begriff": "Elektrolytkondensator (Elko)",
+  "erklaerung": "Gepolter Kondensator mit sehr großer Kapazität; Dielektrikum ist eine dünne Oxidschicht.",
+  "begriff_en": "Electrolytic capacitor",
+  "erklaerung_en": "Polarised capacitor with very large capacitance; the dielectric is a thin oxide layer."
+ },
+ {
+  "begriff": "Elektron",
+  "erklaerung": "Negativ geladenes Elementarteilchen; Träger des Stroms in Metallen und im N-Halbleiter. In den Animationen blau.",
+  "begriff_en": "Electron",
+  "erklaerung_en": "Negatively charged elementary particle; carries the current in metals and N-type semiconductors. Blue in the animations."
+ },
+ {
+  "begriff": "Emitter",
+  "erklaerung": "Hoch dotierte Schicht des Bipolartransistors, die Ladungsträger in die Basis „aussendet“.",
+  "begriff_en": "Emitter",
+  "erklaerung_en": "Heavily doped layer of a bipolar transistor that “emits” charge carriers into the base."
+ },
+ {
+  "begriff": "Emitterfolger",
+  "erklaerung": "Transistorschaltung (Kollektorschaltung), bei der die Emitterspannung der Basisspannung minus 0,7 V folgt; liefert großen Strom bei kleinem Steuerstrom.",
+  "begriff_en": "Emitter follower",
+  "erklaerung_en": "Transistor circuit (common collector) whose emitter voltage follows the base voltage minus 0.7 V; delivers a large current from a small control current."
+ },
+ {
+  "begriff": "ESR",
+  "erklaerung": "<i>Equivalent Series Resistance</i> – Ersatz-Serienwiderstand eines Kondensators, fasst seine inneren Verluste zusammen.",
+  "begriff_en": "ESR",
+  "erklaerung_en": "<i>Equivalent series resistance</i> of a capacitor; sums up its internal losses."
+ },
+ {
+  "begriff": "F (Farad)",
+  "erklaerung": "Einheit der Kapazität. 1 µF = 10<sup>−6</sup> F, 1 nF = 10<sup>−9</sup> F, 1 pF = 10<sup>−12</sup> F.",
+  "begriff_en": "F (farad)",
+  "erklaerung_en": "Unit of capacitance. 1 µF = 10<sup>−6</sup> F, 1 nF = 10<sup>−9</sup> F, 1 pF = 10<sup>−12</sup> F."
+ },
+ {
+  "begriff": "Farbcode",
+  "erklaerung": "Farbringe auf bedrahteten Widerständen, die Wert und Toleranz angeben.",
+  "begriff_en": "Colour code",
+  "erklaerung_en": "Coloured bands on leaded resistors that give value and tolerance."
+ },
+ {
+  "begriff": "Feldeffekttransistor (FET)",
+  "erklaerung": "Transistor, bei dem ein elektrisches Feld (Spannung am Gate) die Leitfähigkeit eines Kanals steuert.",
+  "auch": [
+   "FET"
+  ],
+  "begriff_en": "Field-effect transistor (FET)",
+  "erklaerung_en": "Transistor in which an electric field (voltage at the gate) controls the conductivity of a channel.",
+  "auch_en": [
+   "FET"
+  ]
+ },
+ {
+  "begriff": "Freilaufdiode",
+  "erklaerung": "Diode antiparallel zu einer Spule (Relais, Motor), die beim Abschalten den Spulenstrom übernimmt und so die Spannungsspitze verhindert.",
+  "begriff_en": "Flyback diode",
+  "erklaerung_en": "Diode connected in reverse across a coil (relay, motor) that takes over the coil current at switch-off and so prevents the voltage spike."
+ },
+ {
+  "begriff": "G (Gate)",
+  "erklaerung": "Steueranschluss eines Feldeffekttransistors.",
+  "auch": [
+   "G"
+  ],
+  "begriff_en": "G (gate)",
+  "erklaerung_en": "Control terminal of a field-effect transistor.",
+  "auch_en": [
+   "G"
+  ]
+ },
+ {
+  "begriff": "GaAs",
+  "erklaerung": "Galliumarsenid – Halbleitermaterial, u. a. für Infrarot-LEDs.",
+  "begriff_en": "GaAs",
+  "erklaerung_en": "Gallium arsenide – semiconductor material, e.g. for infrared LEDs."
+ },
+ {
+  "begriff": "GaN / InGaN",
+  "erklaerung": "Galliumnitrid bzw. Indium-Galliumnitrid – Halbleitermaterial für blaue, grüne und weiße LEDs.",
+  "auch": [
+   "GaN",
+   "InGaN"
+  ],
+  "begriff_en": "GaN / InGaN",
+  "erklaerung_en": "Gallium nitride / indium gallium nitride – semiconductor material for blue, green and white LEDs.",
+  "auch_en": [
+   "GaN",
+   "InGaN"
+  ]
+ },
+ {
+  "begriff": "Galvanische Trennung",
+  "erklaerung": "Zwei Stromkreise ohne leitende Verbindung; Energie oder Signale werden magnetisch, optisch oder mechanisch übertragen (Relais, Transformator, Optokoppler).",
+  "begriff_en": "Galvanic isolation",
+  "erklaerung_en": "Two circuits without a conductive connection; energy or signals are transferred magnetically, optically or mechanically (relay, transformer, optocoupler)."
+ },
+ {
+  "begriff": "Git",
+  "erklaerung": "Versionsverwaltung: speichert jede Änderung an den Projektdateien nachvollziehbar.",
+  "begriff_en": "Git",
+  "erklaerung_en": "Version control system: records every change to the project files in a traceable way."
+ },
+ {
+  "begriff": "Glättung",
+  "erklaerung": "Verringern der Schwankungen einer gleichgerichteten Spannung, meist mit einem Kondensator.",
+  "begriff_en": "Smoothing",
+  "erklaerung_en": "Reducing the ripple of a rectified voltage, usually with a capacitor."
+ },
+ {
+  "begriff": "Gleichrichter",
+  "erklaerung": "Schaltung aus Dioden, die Wechselspannung in (pulsierende) Gleichspannung umwandelt.",
+  "begriff_en": "Rectifier",
+  "erklaerung_en": "Circuit of diodes that converts AC into (pulsating) DC."
+ },
+ {
+  "begriff": "H (Henry)",
+  "erklaerung": "Einheit der Induktivität. 1 mH = 0,001 H, 1 µH = 10<sup>−6</sup> H.",
+  "begriff_en": "H (henry)",
+  "erklaerung_en": "Unit of inductance. 1 mH = 0.001 H, 1 µH = 10<sup>−6</sup> H."
+ },
+ {
+  "begriff": "Halbleiter",
+  "erklaerung": "Material (z. B. Silizium), dessen Leitfähigkeit zwischen Leiter und Isolator liegt und sich durch Dotierung, Temperatur, Licht oder Felder stark beeinflussen lässt.",
+  "begriff_en": "Semiconductor",
+  "erklaerung_en": "Material (e.g. silicon) whose conductivity lies between conductor and insulator and can be strongly changed by doping, temperature, light or fields."
+ },
+ {
+  "begriff": "h<sub>FE</sub>",
+  "erklaerung": "Datenblattbezeichnung der Gleichstromverstärkung B eines Bipolartransistors.",
+  "auch": [
+   "hFE",
+   "FE"
+  ],
+  "begriff_en": "h<sub>FE</sub>",
+  "erklaerung_en": "Datasheet name for the DC current gain B of a bipolar transistor.",
+  "auch_en": [
+   "hFE",
+   "FE"
+  ]
+ },
+ {
+  "begriff": "HTML",
+  "erklaerung": "<i>Hypertext Markup Language</i> – Auszeichnungssprache für Webseiten.",
+  "begriff_en": "HTML",
+  "erklaerung_en": "<i>Hypertext Markup Language</i> – markup language for web pages."
+ },
+ {
+  "begriff": "HTTP",
+  "erklaerung": "<i>Hypertext Transfer Protocol</i> – Übertragungsprotokoll zwischen Browser und Webserver. Status 200 bedeutet „in Ordnung“.",
+  "begriff_en": "HTTP",
+  "erklaerung_en": "<i>Hypertext Transfer Protocol</i> – protocol between browser and web server. Status 200 means “all right”."
+ },
+ {
+  "begriff": "Hysterese",
+  "erklaerung": "Ein Umschaltpunkt hängt von der Richtung ab (z. B. Relais zieht bei 70 mA an, fällt erst bei 35 mA ab).",
+  "begriff_en": "Hysteresis",
+  "erklaerung_en": "A switching point depends on the direction (e.g. a relay pulls in at 70 mA but only drops out at 35 mA)."
+ },
+ {
+  "begriff": "Hz (Hertz)",
+  "erklaerung": "Einheit der Frequenz: Schwingungen pro Sekunde.",
+  "begriff_en": "Hz (hertz)",
+  "erklaerung_en": "Unit of frequency: oscillations per second.",
+  "auch": [
+   "kHz",
+   "MHz",
+   "GHz"
+  ],
+  "auch_en": [
+   "kHz",
+   "MHz",
+   "GHz"
+  ]
+ },
+ {
+  "begriff": "I",
+  "erklaerung": "Formelzeichen für die Stromstärke (Einheit Ampere). Mit Index: I<sub>B</sub> Basisstrom, I<sub>C</sub> Kollektorstrom, I<sub>D</sub> Drainstrom, I<sub>F</sub> Durchlassstrom, I<sub>Z</sub> Z-Strom, I<sub>L</sub> Laststrom, I<sub>S</sub> Sättigungssperrstrom, I<sub>R</sub> Sperrstrom.",
+  "auch": [
+   "CEO",
+   "FSM",
+   "IB",
+   "IC",
+   "ID",
+   "IF",
+   "IL",
+   "IR",
+   "IS",
+   "IZ",
+   "PP",
+   "RRM",
+   "SC",
+   "DSS",
+   "IDSS",
+   "GT",
+   "H",
+   "IH",
+   "IGT",
+   "TAV",
+   "TRMS"
+  ],
+  "begriff_en": "I",
+  "erklaerung_en": "Symbol for current (unit ampere). With index: I<sub>B</sub> base current, I<sub>C</sub> collector current, I<sub>D</sub> drain current, I<sub>F</sub> forward current, I<sub>Z</sub> Zener current, I<sub>L</sub> load current, I<sub>S</sub> saturation current, I<sub>R</sub> reverse current.",
+  "auch_en": [
+   "CEO",
+   "FSM",
+   "IB",
+   "IC",
+   "ID",
+   "IF",
+   "IL",
+   "IR",
+   "IS",
+   "IZ",
+   "PP",
+   "RRM",
+   "SC",
+   "DSS",
+   "IDSS",
+   "GT",
+   "H",
+   "IH",
+   "IGT",
+   "TAV",
+   "TRMS"
+  ]
+ },
+ {
+  "begriff": "IC",
+  "erklaerung": "<i>Integrated Circuit</i> – integrierte Schaltung („Chip“) mit vielen Bauteilen auf einem Halbleiterplättchen. (Nicht zu verwechseln mit I<sub>C</sub>, dem Kollektorstrom.)",
+  "begriff_en": "IC",
+  "erklaerung_en": "<i>Integrated circuit</i> (“chip”) with many components on one piece of semiconductor. (Not to be confused with I<sub>C</sub>, the collector current.)"
+ },
+ {
+  "begriff": "IEC",
+  "erklaerung": "<i>International Electrotechnical Commission</i> – internationale Normungsorganisation der Elektrotechnik.",
+  "begriff_en": "IEC",
+  "erklaerung_en": "<i>International Electrotechnical Commission</i> – international standards organisation for electrical engineering."
+ },
+ {
+  "begriff": "Induktivität",
+  "erklaerung": "Eigenschaft einer Spule, bei Stromänderung eine Spannung zu induzieren; Formelzeichen L, Einheit Henry.",
+  "begriff_en": "Inductance",
+  "erklaerung_en": "Property of a coil to induce a voltage when the current changes; symbol L, unit henry."
+ },
+ {
+  "begriff": "Inversionsschicht (Kanal)",
+  "erklaerung": "Dünne leitende Elektronenschicht unter dem Gate eines MOSFETs, die ab der Schwellspannung entsteht.",
+  "begriff_en": "Inversion layer (channel)",
+  "erklaerung_en": "Thin conducting layer of electrons under the gate of a MOSFET that forms above the threshold voltage."
+ },
+ {
+  "begriff": "Ion",
+  "erklaerung": "Atom mit zu vielen oder zu wenigen Elektronen, also elektrisch geladen. In der Sperrschicht ortsfest.",
+  "begriff_en": "Ion",
+  "erklaerung_en": "Atom with too many or too few electrons, i.e. electrically charged. Fixed in place in the depletion layer."
+ },
+ {
+  "begriff": "IR / Infrarot",
+  "erklaerung": "Für das Auge unsichtbares Licht mit Wellenlängen über ≈ 780 nm (Fernbedienungen).",
+  "auch": [
+   "IR"
+  ],
+  "begriff_en": "IR / infrared",
+  "erklaerung_en": "Light invisible to the eye with wavelengths above ≈ 780 nm (remote controls).",
+  "auch_en": [
+   "IR"
+  ]
+ },
+ {
+  "begriff": "ISO 8601",
+  "erklaerung": "Internationales Datums- und Zeitformat, z. B. <code>2026-12-07T07:04:27+01:00</code>; verwendet im Zeitprotokoll.",
+  "auch": [
+   "ISO"
+  ],
+  "begriff_en": "ISO 8601",
+  "erklaerung_en": "International date and time format, e.g. <code>2026-12-07T07:04:27+01:00</code>; used in the time log.",
+  "auch_en": [
+   "ISO"
+  ]
+ },
+ {
+  "begriff": "J (Joule)",
+  "erklaerung": "Einheit der Energie: 1 J = 1 W · 1 s.",
+  "begriff_en": "J (joule)",
+  "erklaerung_en": "Unit of energy: 1 J = 1 W · 1 s."
+ },
+ {
+  "begriff": "JavaScript (JS)",
+  "erklaerung": "Programmiersprache, die im Browser läuft; enthält die gesamte Logik und Animation der App.",
+  "auch": [
+   "JS"
+  ],
+  "begriff_en": "JavaScript (JS)",
+  "erklaerung_en": "Programming language that runs in the browser; contains all the logic and animation of the app.",
+  "auch_en": [
+   "JS"
+  ]
+ },
+ {
+  "begriff": "JSON",
+  "erklaerung": "<i>JavaScript Object Notation</i> – einfaches Textformat für strukturierte Daten (Zeitprotokoll, Glossar, Testergebnis).",
+  "begriff_en": "JSON",
+  "erklaerung_en": "<i>JavaScript Object Notation</i> – simple text format for structured data (time log, glossary, test result)."
+ },
+ {
+  "begriff": "Joch",
+  "erklaerung": "Eisenteil im Relais, das den magnetischen Kreis zwischen Kern und Anker schließt.",
+  "begriff_en": "Yoke",
+  "erklaerung_en": "Iron part of a relay that closes the magnetic circuit between core and armature."
+ },
+ {
+  "begriff": "K (Kelvin)",
+  "erklaerung": "Einheit der Temperatur bzw. Temperaturdifferenz; 1 K Änderung = 1 °C Änderung.",
+  "begriff_en": "K (kelvin)",
+  "erklaerung_en": "Unit of temperature or temperature difference; a change of 1 K equals a change of 1 °C."
+ },
+ {
+  "begriff": "K (Kathode)",
+  "erklaerung": "Anschluss einer Diode/LED, an dem in Durchlassrichtung der (technische) Strom herausfließt; N-Seite, gekennzeichnet durch Ring bzw. Strich.",
+  "begriff_en": "K (cathode)",
+  "erklaerung_en": "Terminal of a diode/LED where the (conventional) current leaves in the forward direction; N side, marked by a ring or bar."
+ },
+ {
+  "begriff": "K (Steilheitsparameter)",
+  "erklaerung": "Kenngröße im MOSFET-Modell (in A/V²), bestimmt, wie stark der Drainstrom mit der Gate-Spannung wächst.",
+  "begriff_en": "K (transconductance parameter)",
+  "erklaerung_en": "Parameter of the MOSFET model (in A/V²); determines how strongly the drain current grows with the gate voltage."
+ },
+ {
+  "begriff": "Kapazität",
+  "erklaerung": "Fähigkeit eines Kondensators, Ladung zu speichern: C = Q/U, Einheit Farad.",
+  "begriff_en": "Capacitance",
+  "erklaerung_en": "Ability of a capacitor to store charge: C = Q/U, unit farad."
+ },
+ {
+  "begriff": "Kathode",
+  "erklaerung": "Siehe „K (Kathode)“.",
+  "begriff_en": "Cathode",
+  "erklaerung_en": "See “K (cathode)”."
+ },
+ {
+  "begriff": "Kennlinie",
+  "erklaerung": "Diagramm, das zeigt, wie zwei Größen eines Bauteils zusammenhängen, meist Strom über Spannung.",
+  "begriff_en": "Characteristic curve",
+  "erklaerung_en": "Diagram that shows how two quantities of a component are related, usually current versus voltage."
+ },
+ {
+  "begriff": "Kfz",
+  "erklaerung": "Kraftfahrzeug.",
+  "begriff_en": "Kfz",
+  "erklaerung_en": "German abbreviation for motor vehicle (only in the German documentation)."
+ },
+ {
+  "begriff": "KI",
+  "erklaerung": "Künstliche Intelligenz. Hier: Claude, der KI-Assistent von Anthropic, der das Projekt umsetzt.",
+  "begriff_en": "AI",
+  "erklaerung_en": "Artificial intelligence. Here: Claude, the AI assistant by Anthropic who implemented the project.",
+  "auch_en": [
+   "KI"
+  ]
+ },
+ {
+  "begriff": "Kollektor",
+  "erklaerung": "Schicht des Bipolartransistors, die die Ladungsträger aus der Basis „einsammelt“.",
+  "begriff_en": "Collector",
+  "erklaerung_en": "Layer of a bipolar transistor that “collects” the charge carriers from the base."
+ },
+ {
+  "begriff": "Kondensator",
+  "erklaerung": "Bauteil zur Speicherung elektrischer Ladung zwischen zwei isolierten Platten.",
+  "begriff_en": "Capacitor",
+  "erklaerung_en": "Component that stores electric charge between two insulated plates.",
+  "auch": [
+   "K1",
+   "K2",
+   "CK1",
+   "CK2"
+  ],
+  "auch_en": [
+   "K1",
+   "K2",
+   "CK1",
+   "CK2"
+  ]
+ },
+ {
+  "begriff": "L",
+  "erklaerung": "Formelzeichen der Induktivität (Einheit Henry).",
+  "begriff_en": "L",
+  "erklaerung_en": "Symbol for inductance (unit henry)."
+ },
+ {
+  "begriff": "Lawinen-Effekt",
+  "erklaerung": "Durchbruchmechanismus: beschleunigte Elektronen schlagen weitere Elektronen frei (Z-Dioden über ≈ 5 V).",
+  "begriff_en": "Avalanche effect",
+  "erklaerung_en": "Breakdown mechanism: accelerated electrons knock out further electrons (Zener diodes above ≈ 5 V)."
+ },
+ {
+  "begriff": "LC-Schwingkreis",
+  "erklaerung": "Schaltung aus Spule (L) und Kondensator (C), in der Energie mit der Resonanzfrequenz hin- und herpendelt.",
+  "auch": [
+   "LC"
+  ],
+  "begriff_en": "LC resonant circuit",
+  "erklaerung_en": "Circuit of an inductor (L) and a capacitor (C) in which energy swings back and forth at the resonant frequency.",
+  "auch_en": [
+   "LC"
+  ]
+ },
+ {
+  "begriff": "LED",
+  "erklaerung": "<i>Light Emitting Diode</i> – Leuchtdiode.",
+  "begriff_en": "LED",
+  "erklaerung_en": "<i>Light-emitting diode</i>.",
+  "auch": [
+   "LED1",
+   "LED2"
+  ],
+  "auch_en": [
+   "LED1",
+   "LED2"
+  ]
+ },
+ {
+  "begriff": "Leitwert",
+  "erklaerung": "Kehrwert des Widerstands, G = 1/R, Einheit Siemens (S).",
+  "begriff_en": "Conductance",
+  "erklaerung_en": "Reciprocal of resistance, G = 1/R, unit siemens (S)."
+ },
+ {
+  "begriff": "Lenzsche Regel",
+  "erklaerung": "Eine induzierte Spannung ist stets so gerichtet, dass sie ihrer Ursache (der Stromänderung) entgegenwirkt.",
+  "begriff_en": "Lenz’s law",
+  "erklaerung_en": "An induced voltage always opposes its cause (the change of current)."
+ },
+ {
+  "begriff": "Loch (Defektelektron)",
+  "erklaerung": "Fehlendes Elektron im Kristallgitter eines Halbleiters; verhält sich wie eine bewegliche positive Ladung. In den Animationen rot.",
+  "begriff_en": "Hole",
+  "erklaerung_en": "Missing electron in the crystal lattice of a semiconductor; behaves like a mobile positive charge. Red in the animations."
+ },
+ {
+  "begriff": "localhost",
+  "erklaerung": "Name für den eigenen Rechner im Netzwerk (Adresse 127.0.0.1); der Webserver ist nur von diesem Rechner aus erreichbar.",
+  "begriff_en": "localhost",
+  "erklaerung_en": "Name of your own computer on the network (address 127.0.0.1); the web server can only be reached from this computer."
+ },
+ {
+  "begriff": "Logic Level",
+  "erklaerung": "MOSFET, der schon mit 3,3–5 V Gate-Spannung (Logikpegel eines Mikrocontrollers) voll durchschaltet.",
+  "begriff_en": "Logic level",
+  "erklaerung_en": "MOSFET that switches fully on with just 3.3–5 V at the gate (the logic level of a microcontroller)."
+ },
+ {
+  "begriff": "Magnetfeld",
+  "erklaerung": "Feld um bewegte Ladungen (Ströme) und Magnete; in der Spule gebündelt. In den Animationen grün gestrichelt.",
+  "begriff_en": "Magnetic field",
+  "erklaerung_en": "Field around moving charges (currents) and magnets; concentrated inside a coil. Green dashed lines in the animations."
+ },
+ {
+  "begriff": "Mikrocontroller",
+  "erklaerung": "Kleiner Computer auf einem Chip (z. B. Arduino, ESP32), der Ein- und Ausgänge steuert.",
+  "auch": [
+   "ESP32"
+  ],
+  "begriff_en": "Microcontroller",
+  "erklaerung_en": "Small computer on a chip (e.g. Arduino, ESP32) that controls inputs and outputs.",
+  "auch_en": [
+   "ESP32"
+  ]
+ },
+ {
+  "begriff": "MLCC",
+  "erklaerung": "<i>Multilayer Ceramic Capacitor</i> – Vielschicht-Keramikkondensator.",
+  "begriff_en": "MLCC",
+  "erklaerung_en": "<i>Multilayer ceramic capacitor</i>."
+ },
+ {
+  "begriff": "MOSFET",
+  "erklaerung": "<i>Metal-Oxide-Semiconductor Field-Effect Transistor</i> – Metall-Oxid-Halbleiter-Feldeffekttransistor; wird mit Spannung gesteuert.",
+  "auch": [
+   "MOS"
+  ],
+  "begriff_en": "MOSFET",
+  "erklaerung_en": "<i>Metal-oxide-semiconductor field-effect transistor</i>; controlled by voltage.",
+  "auch_en": [
+   "MOS"
+  ]
+ },
+ {
+  "begriff": "N-Halbleiter / N-Gebiet",
+  "erklaerung": "Mit fünfwertigen Atomen dotierter Halbleiter; freie Elektronen sind die Ladungsträger. N⁺ bedeutet besonders hoch dotiert.",
+  "auch": [
+   "N"
+  ],
+  "begriff_en": "N-type semiconductor / N region",
+  "erklaerung_en": "Semiconductor doped with pentavalent atoms; free electrons are the charge carriers. N⁺ means particularly heavily doped.",
+  "auch_en": [
+   "N"
+  ]
+ },
+ {
+  "begriff": "NC",
+  "erklaerung": "<i>Normally Closed</i> – Öffner: Relaiskontakt, der im Ruhezustand geschlossen ist.",
+  "begriff_en": "NC",
+  "erklaerung_en": "<i>Normally closed</i>: relay contact that is closed in the rest state."
+ },
+ {
+  "begriff": "NE555",
+  "erklaerung": "Weit verbreiteter Timer-IC zum Erzeugen von Takten und Verzögerungen.",
+  "begriff_en": "NE555",
+  "erklaerung_en": "Widely used timer IC for generating clocks and delays."
+ },
+ {
+  "begriff": "nm (Nanometer)",
+  "erklaerung": "Milliardstel Meter; Einheit der Lichtwellenlänge.",
+  "begriff_en": "nm (nanometre)",
+  "erklaerung_en": "Billionth of a metre; unit of light wavelength."
+ },
+ {
+  "begriff": "NO",
+  "erklaerung": "<i>Normally Open</i> – Schließer: Relaiskontakt, der im Ruhezustand offen ist.",
+  "begriff_en": "NO",
+  "erklaerung_en": "<i>Normally open</i>: relay contact that is open in the rest state."
+ },
+ {
+  "begriff": "NPN / PNP",
+  "erklaerung": "Schichtfolge eines Bipolartransistors: N-P-N oder P-N-P.",
+  "auch": [
+   "NPN",
+   "PNP"
+  ],
+  "begriff_en": "NPN / PNP",
+  "erklaerung_en": "Layer sequence of a bipolar transistor: N-P-N or P-N-P.",
+  "auch_en": [
+   "NPN",
+   "PNP"
+  ]
+ },
+ {
+  "begriff": "NTC / PTC",
+  "erklaerung": "Heißleiter (<i>Negative Temperature Coefficient</i>, Widerstand sinkt mit der Temperatur) bzw. Kaltleiter (<i>Positive …</i>, Widerstand steigt).",
+  "auch": [
+   "NTC",
+   "PTC"
+  ],
+  "begriff_en": "NTC / PTC",
+  "erklaerung_en": "Thermistors: <i>negative temperature coefficient</i> (resistance falls with temperature) or <i>positive …</i> (resistance rises).",
+  "auch_en": [
+   "NTC",
+   "PTC"
+  ]
+ },
+ {
+  "begriff": "LDR",
+  "erklaerung": "<i>Light Dependent Resistor</i> – Fotowiderstand, sein Widerstand sinkt bei Licht.",
+  "begriff_en": "LDR",
+  "erklaerung_en": "<i>Light-dependent resistor</i> – its resistance falls with light."
+ },
+ {
+  "begriff": "Ohmsches Gesetz",
+  "erklaerung": "U = R · I: Spannung ist Widerstand mal Strom.",
+  "begriff_en": "Ohm’s law",
+  "erklaerung_en": "U = R · I: voltage equals resistance times current."
+ },
+ {
+  "begriff": "Optokoppler",
+  "erklaerung": "LED und Fototransistor in einem Gehäuse; überträgt Signale per Licht mit galvanischer Trennung.",
+  "begriff_en": "Optocoupler",
+  "erklaerung_en": "LED and phototransistor in one package; transfers signals by light with galvanic isolation."
+ },
+ {
+  "begriff": "Oszilloskop",
+  "erklaerung": "Messgerät, das Spannungen über der Zeit als Kurve darstellt; die Zeitdiagramme der App sind ihm nachempfunden.",
+  "begriff_en": "Oscilloscope",
+  "erklaerung_en": "Measuring instrument that shows voltages over time as a curve; the time diagrams of the app imitate it."
+ },
+ {
+  "begriff": "P-Halbleiter / P-Gebiet",
+  "erklaerung": "Mit dreiwertigen Atomen dotierter Halbleiter; Löcher sind die Ladungsträger.",
+  "auch": [
+   "P"
+  ],
+  "begriff_en": "P-type semiconductor / P region",
+  "erklaerung_en": "Semiconductor doped with trivalent atoms; holes are the charge carriers.",
+  "auch_en": [
+   "P"
+  ]
+ },
+ {
+  "begriff": "PDF",
+  "erklaerung": "<i>Portable Document Format</i> – Dateiformat für druckfertige Dokumente.",
+  "begriff_en": "PDF",
+  "erklaerung_en": "<i>Portable Document Format</i> – file format for print-ready documents."
+ },
+ {
+  "begriff": "Permeabilität (µ<sub>r</sub>)",
+  "erklaerung": "Maß, wie gut ein Material ein Magnetfeld leitet; Eisen- und Ferritkerne verstärken die Induktivität um ein Vielfaches.",
+  "begriff_en": "Permeability (µ<sub>r</sub>)",
+  "erklaerung_en": "Measure of how well a material conducts a magnetic field; iron and ferrite cores multiply the inductance."
+ },
+ {
+  "begriff": "Permittivität (ε<sub>r</sub>)",
+  "erklaerung": "Maß, wie stark ein Dielektrikum die Kapazität gegenüber Vakuum erhöht.",
+  "begriff_en": "Permittivity (ε<sub>r</sub>)",
+  "erklaerung_en": "Measure of how much a dielectric increases the capacitance compared with vacuum."
+ },
+ {
+  "begriff": "Photon",
+  "erklaerung": "Lichtteilchen; seine Energie bestimmt die Farbe (E = h · f).",
+  "begriff_en": "Photon",
+  "erklaerung_en": "Particle of light; its energy determines the colour (E = h · f)."
+ },
+ {
+  "begriff": "PN-Übergang",
+  "erklaerung": "Grenze zwischen P- und N-dotiertem Halbleiter; Grundlage von Dioden, LEDs und Transistoren.",
+  "auch": [
+   "PN"
+  ],
+  "begriff_en": "PN junction",
+  "erklaerung_en": "Boundary between P- and N-doped semiconductor; basis of diodes, LEDs and transistors.",
+  "auch_en": [
+   "PN"
+  ]
+ },
+ {
+  "begriff": "Port",
+  "erklaerung": "Nummer, unter der ein Serverdienst auf einem Rechner erreichbar ist (hier standardmäßig 8000).",
+  "begriff_en": "Port",
+  "erklaerung_en": "Number under which a server service can be reached on a computer (here 8000 by default)."
+ },
+ {
+  "begriff": "Potentiometer",
+  "erklaerung": "Einstellbarer Widerstand mit Schleifer; als Spannungsteiler oder veränderlicher Widerstand nutzbar.",
+  "begriff_en": "Potentiometer",
+  "erklaerung_en": "Adjustable resistor with a wiper; used as a voltage divider or variable resistor."
+ },
+ {
+  "begriff": "ppm",
+  "erklaerung": "<i>parts per million</i> – Millionstel; 100 ppm/K = 0,01 % Änderung pro Kelvin.",
+  "begriff_en": "ppm",
+  "erklaerung_en": "<i>Parts per million</i>; 100 ppm/K = 0.01 % change per kelvin."
+ },
+ {
+  "begriff": "Pull-up-/Pull-down-Widerstand",
+  "erklaerung": "Widerstand, der einen Eingang ohne Ansteuerung sicher auf Versorgungsspannung bzw. Masse zieht.",
+  "begriff_en": "Pull-up/pull-down resistor",
+  "erklaerung_en": "Resistor that pulls an undriven input safely to the supply voltage or to ground."
+ },
+ {
+  "begriff": "PWM",
+  "erklaerung": "Pulsweitenmodulation – schnelles Ein- und Ausschalten mit veränderlichem Ein-Anteil, um Helligkeit oder Drehzahl verlustarm zu steuern.",
+  "begriff_en": "PWM",
+  "erklaerung_en": "Pulse-width modulation – fast switching on and off with a variable on-time, to control brightness or speed with low losses."
+ },
+ {
+  "begriff": "Python",
+  "erklaerung": "Programmiersprache; hier für Webserver, Doku-Build und Tests verwendet (nur Standardbibliothek).",
+  "begriff_en": "Python",
+  "erklaerung_en": "Programming language; used here for the web server, documentation build and tests (standard library only)."
+ },
+ {
+  "begriff": "Q",
+  "erklaerung": "Formelzeichen für die Ladung (Einheit Coulomb); bei Spulen auch für die Güte, bei MOSFETs Q<sub>g</sub> für die Gate-Ladung.",
+  "begriff_en": "Q",
+  "erklaerung_en": "Symbol for charge (unit coulomb); for coils also the quality factor, for MOSFETs Q<sub>g</sub> is the gate charge."
+ },
+ {
+  "begriff": "R",
+  "erklaerung": "Formelzeichen des Widerstands (Einheit Ohm, Ω). Mit Index: R<sub>V</sub> Vorwiderstand, R<sub>B</sub> Basiswiderstand, R<sub>C</sub> Kollektorwiderstand, R<sub>L</sub> Lastwiderstand, R<sub>DS(on)</sub> Einschaltwiderstand eines MOSFETs.",
+  "auch": [
+   "RV",
+   "RB",
+   "RC",
+   "RL",
+   "RDS",
+   "DS",
+   "DSon",
+   "RDSon",
+   "B1",
+   "B2",
+   "RB1",
+   "RB2",
+   "R1",
+   "R2"
+  ],
+  "begriff_en": "R",
+  "erklaerung_en": "Symbol for resistance (unit ohm, Ω). With index: R<sub>V</sub> series resistor, R<sub>B</sub> base resistor, R<sub>C</sub> collector resistor, R<sub>L</sub> load resistor, R<sub>DS(on)</sub> on-resistance of a MOSFET.",
+  "auch_en": [
+   "RV",
+   "RB",
+   "RC",
+   "RL",
+   "RDS",
+   "DS",
+   "DSon",
+   "RDSon",
+   "B1",
+   "B2",
+   "RB1",
+   "RB2",
+   "R1",
+   "R2"
+  ]
+ },
+ {
+  "begriff": "Raumladungszone (Sperrschicht)",
+  "erklaerung": "Bereich am PN-Übergang ohne freie Ladungsträger, nur mit ortsfesten Ionen; wirkt isolierend. In den Animationen gelb.",
+  "begriff_en": "Space-charge region (depletion layer)",
+  "erklaerung_en": "Region at the PN junction without free charge carriers, containing only fixed ions; acts as an insulator. Yellow in the animations."
+ },
+ {
+  "begriff": "RC-Glied",
+  "erklaerung": "Kombination aus Widerstand (R) und Kondensator (C); bestimmt Zeitkonstanten und Filterfrequenzen.",
+  "auch": [
+   "RC"
+  ],
+  "begriff_en": "RC circuit",
+  "erklaerung_en": "Combination of a resistor (R) and a capacitor (C); sets time constants and filter frequencies.",
+  "auch_en": [
+   "RC"
+  ]
+ },
+ {
+  "begriff": "Rekombination",
+  "erklaerung": "Ein freies Elektron füllt ein Loch; beide Ladungsträger verschwinden, Energie wird als Wärme oder Licht frei.",
+  "begriff_en": "Recombination",
+  "erklaerung_en": "A free electron fills a hole; both charge carriers disappear and energy is released as heat or light."
+ },
+ {
+  "begriff": "Relais",
+  "erklaerung": "Elektromagnetisch betätigter Schalter.",
+  "begriff_en": "Relay",
+  "erklaerung_en": "Electromagnetically operated switch."
+ },
+ {
+  "begriff": "Remote Control (Claude)",
+  "erklaerung": "Verbindung, über die Claude aus der Claude-App heraus auf dem Rechner des Projektinhabers arbeitet.",
+  "begriff_en": "Remote Control (Claude)",
+  "erklaerung_en": "Connection through which Claude works on the owner’s computer from the Claude app."
+ },
+ {
+  "begriff": "requestAnimationFrame",
+  "erklaerung": "Browser-Funktion, die vor jedem Neuzeichnen des Bildschirms (meist 60-mal pro Sekunde) eine Funktion aufruft – Takt der Animationen.",
+  "begriff_en": "requestAnimationFrame",
+  "erklaerung_en": "Browser function that calls a function before every screen refresh (usually 60 times per second) – the clock of the animations."
+ },
+ {
+  "begriff": "Resonanzfrequenz",
+  "erklaerung": "Eigenfrequenz eines Schwingkreises: f₀ = 1/(2π√(LC)).",
+  "begriff_en": "Resonant frequency",
+  "erklaerung_en": "Natural frequency of a resonant circuit: f₀ = 1/(2π√(LC))."
+ },
+ {
+  "begriff": "Rheostat",
+  "erklaerung": "Potentiometer, das nur als veränderlicher Widerstand (zwei Anschlüsse) verwendet wird.",
+  "begriff_en": "Rheostat",
+  "erklaerung_en": "Potentiometer used only as a variable resistor (two terminals)."
+ },
+ {
+  "begriff": "RL-Glied",
+  "erklaerung": "Kombination aus Widerstand (R) und Spule (L); Zeitkonstante τ = L/R.",
+  "auch": [
+   "RL"
+  ],
+  "begriff_en": "RL circuit",
+  "erklaerung_en": "Combination of a resistor (R) and an inductor (L); time constant τ = L/R.",
+  "auch_en": [
+   "RL"
+  ]
+ },
+ {
+  "begriff": "S (Siemens)",
+  "erklaerung": "Einheit des elektrischen Leitwerts: 1 S = 1/Ω.",
+  "begriff_en": "S (siemens)",
+  "erklaerung_en": "Unit of electrical conductance: 1 S = 1/Ω."
+ },
+ {
+  "begriff": "S (Source)",
+  "erklaerung": "Anschluss eines Feldeffekttransistors, aus dem die Elektronen in den Kanal fließen („Quelle“).",
+  "begriff_en": "S (source)",
+  "erklaerung_en": "Terminal of a field-effect transistor from which the electrons flow into the channel."
+ },
+ {
+  "begriff": "Sättigung",
+  "erklaerung": "Beim Bipolartransistor: voll durchgeschaltet, der Lastkreis begrenzt den Strom. Beim MOSFET dagegen der Bereich mit abgeschnürtem Kanal, in dem I<sub>D</sub> kaum noch von U<sub>DS</sub> abhängt. Beim Spulenkern: magnetisch „voll“.",
+  "begriff_en": "Saturation",
+  "erklaerung_en": "Bipolar transistor: fully switched on, the load circuit limits the current. MOSFET: the region with a pinched-off channel, in which I<sub>D</sub> hardly depends on U<sub>DS</sub>. Coil core: magnetically “full”."
+ },
+ {
+  "begriff": "Schaltzeichen",
+  "erklaerung": "Genormtes Symbol eines Bauteils im Schaltplan.",
+  "begriff_en": "Circuit symbol",
+  "erklaerung_en": "Standardised symbol of a component in a schematic."
+ },
+ {
+  "begriff": "Schottky-Diode",
+  "erklaerung": "Diode mit Metall-Halbleiter-Übergang; kleine Durchlassspannung, sehr schnell.",
+  "begriff_en": "Schottky diode",
+  "erklaerung_en": "Diode with a metal-semiconductor junction; low forward voltage, very fast."
+ },
+ {
+  "begriff": "Schwellspannung (U<sub>th</sub>)",
+  "erklaerung": "Gate-Source-Spannung, ab der ein MOSFET zu leiten beginnt (<i>threshold</i>).",
+  "auch": [
+   "th"
+  ],
+  "begriff_en": "Threshold voltage (U<sub>th</sub>)",
+  "erklaerung_en": "Gate-source voltage at which a MOSFET starts to conduct.",
+  "auch_en": [
+   "th"
+  ]
+ },
+ {
+  "begriff": "Selbstinduktion",
+  "erklaerung": "Spannungserzeugung in einer Spule durch Änderung ihres eigenen Stroms.",
+  "begriff_en": "Self-induction",
+  "erklaerung_en": "Voltage generated in a coil by a change of its own current."
+ },
+ {
+  "begriff": "Server (Webserver)",
+  "erklaerung": "Programm, das Dateien an den Browser ausliefert; hier <code>python3 -m http.server</code>.",
+  "begriff_en": "Server (web server)",
+  "erklaerung_en": "Program that delivers files to the browser; here <code>python3 -m http.server</code>."
+ },
+ {
+  "begriff": "Shockley-Gleichung",
+  "erklaerung": "Formel für die Diodenkennlinie: I = I<sub>S</sub> · (e<sup>U/(n·U<sub>T</sub>)</sup> − 1).",
+  "begriff_en": "Shockley equation",
+  "erklaerung_en": "Formula of the diode characteristic: I = I<sub>S</sub> · (e<sup>U/(n·U<sub>T</sub>)</sup> − 1)."
+ },
+ {
+  "begriff": "Shunt",
+  "erklaerung": "Kleiner, genauer Widerstand zur Strommessung über den Spannungsabfall.",
+  "begriff_en": "Shunt",
+  "erklaerung_en": "Small, accurate resistor for measuring current via its voltage drop."
+ },
+ {
+  "begriff": "SI-Vorsätze",
+  "erklaerung": "Vorsilben für Zehnerpotenzen: p (10<sup>−12</sup>), n (10<sup>−9</sup>), µ (10<sup>−6</sup>), m (10<sup>−3</sup>), k (10<sup>3</sup>), M (10<sup>6</sup>), G (10<sup>9</sup>). SI = Internationales Einheitensystem.",
+  "auch": [
+   "SI"
+  ],
+  "begriff_en": "SI prefixes",
+  "erklaerung_en": "Prefixes for powers of ten: p (10<sup>−12</sup>), n (10<sup>−9</sup>), µ (10<sup>−6</sup>), m (10<sup>−3</sup>), k (10<sup>3</sup>), M (10<sup>6</sup>), G (10<sup>9</sup>). SI = International System of Units.",
+  "auch_en": [
+   "SI"
+  ]
+ },
+ {
+  "begriff": "SiO₂",
+  "erklaerung": "Siliziumdioxid – sehr guter Isolator; bildet das Gate-Oxid des MOSFETs.",
+  "auch": [
+   "SiO"
+  ],
+  "begriff_en": "SiO₂",
+  "erklaerung_en": "Silicon dioxide – a very good insulator; forms the gate oxide of the MOSFET.",
+  "auch_en": [
+   "SiO"
+  ]
+ },
+ {
+  "begriff": "Skript",
+  "erklaerung": "Datei mit Befehlen, die automatisch nacheinander ausgeführt werden.",
+  "begriff_en": "Script",
+  "erklaerung_en": "File with commands that are executed automatically one after another."
+ },
+ {
+  "begriff": "SMD",
+  "erklaerung": "<i>Surface Mounted Device</i> – oberflächenmontiertes Bauteil ohne Drahtbeine, wird direkt auf die Platine gelötet. Bauformen wie 0603 geben die Größe an (0,06 × 0,03 Zoll).",
+  "begriff_en": "SMD",
+  "erklaerung_en": "<i>Surface-mounted device</i> – component without wire leads, soldered directly onto the board. Sizes such as 0603 give the dimensions (0.06 × 0.03 inch)."
+ },
+ {
+  "begriff": "Spannungsteiler",
+  "erklaerung": "Zwei (Teil-)Widerstände in Reihe; am Verbindungspunkt liegt ein Bruchteil der Gesamtspannung.",
+  "begriff_en": "Voltage divider",
+  "erklaerung_en": "Two (partial) resistors in series; the junction carries a fraction of the total voltage."
+ },
+ {
+  "begriff": "Sperrrichtung / Durchlassrichtung",
+  "erklaerung": "Polung einer Diode: Plus an der Kathode = Sperrrichtung (sperrt), Plus an der Anode = Durchlassrichtung (leitet ab der Schwellspannung).",
+  "begriff_en": "Reverse / forward direction",
+  "erklaerung_en": "Polarity of a diode: plus at the cathode = reverse direction (blocks), plus at the anode = forward direction (conducts above the threshold voltage)."
+ },
+ {
+  "begriff": "Spule",
+  "erklaerung": "Aufgewickelter Draht; speichert Energie im Magnetfeld.",
+  "begriff_en": "Inductor (coil)",
+  "erklaerung_en": "Coiled wire; stores energy in a magnetic field."
+ },
+ {
+  "begriff": "SSR",
+  "erklaerung": "<i>Solid State Relay</i> – Halbleiterrelais ohne bewegliche Teile.",
+  "begriff_en": "SSR",
+  "erklaerung_en": "<i>Solid-state relay</i> – semiconductor relay without moving parts."
+ },
+ {
+  "begriff": "SVG",
+  "erklaerung": "<i>Scalable Vector Graphics</i> – Vektorgrafikformat für das Web; alle Zeichnungen und Animationen der App sind SVG.",
+  "begriff_en": "SVG",
+  "erklaerung_en": "<i>Scalable Vector Graphics</i> – vector graphics format for the web; all drawings and animations of the app are SVG."
+ },
+ {
+  "begriff": "Temperaturkoeffizient (TK)",
+  "erklaerung": "Änderung eines Kennwerts (z. B. Widerstand, Z-Spannung) pro Kelvin Temperaturänderung.",
+  "auch": [
+   "TK"
+  ],
+  "begriff_en": "Temperature coefficient (TC)",
+  "erklaerung_en": "Change of a property (e.g. resistance, Zener voltage) per kelvin of temperature change.",
+  "auch_en": [
+   "TC"
+  ]
+ },
+ {
+  "begriff": "Temperaturspannung (U<sub>T</sub>)",
+  "erklaerung": "U<sub>T</sub> = k·T/q ≈ 25,85 mV bei 27 °C; Größe in den Halbleitergleichungen.",
+  "begriff_en": "Thermal voltage (U<sub>T</sub>)",
+  "erklaerung_en": "U<sub>T</sub> = k·T/q ≈ 25.85 mV at 27 °C; quantity in the semiconductor equations."
+ },
+ {
+  "begriff": "Tiefpass / Hochpass",
+  "erklaerung": "Filter, das tiefe bzw. hohe Frequenzen durchlässt; einfachste Form ist ein RC-Glied.",
+  "begriff_en": "Low-pass / high-pass filter",
+  "erklaerung_en": "Filter that passes low or high frequencies; the simplest form is an RC circuit."
+ },
+ {
+  "begriff": "Token",
+  "erklaerung": "Recheneinheit von Sprachmodellen wie Claude: ein Wortteil von etwa 3–4 Zeichen. Gelesener und geschriebener Text wird in Tokens gezählt.",
+  "begriff_en": "Token",
+  "erklaerung_en": "Unit of text for language models such as Claude: a word piece of about 3–4 characters. Text that is read or written is counted in tokens."
+ },
+ {
+  "begriff": "Transformator",
+  "erklaerung": "Zwei Spulen auf einem gemeinsamen Eisenkern; setzt Wechselspannungen herauf oder herab.",
+  "begriff_en": "Transformer",
+  "erklaerung_en": "Two coils on a common iron core; steps AC voltages up or down."
+ },
+ {
+  "begriff": "Triac",
+  "erklaerung": "Halbleiterschalter für Wechselstrom (zwei antiparallele Thyristoren).",
+  "begriff_en": "Triac",
+  "erklaerung_en": "Semiconductor switch for AC (two anti-parallel thyristors)."
+ },
+ {
+  "begriff": "Thyristor",
+  "erklaerung": "Steuerbare Halbleiterdiode, die nach einem Zündimpuls leitet, bis der Strom null wird.",
+  "begriff_en": "Thyristor",
+  "erklaerung_en": "Controllable semiconductor diode that conducts after a trigger pulse until the current drops to zero."
+ },
+ {
+  "begriff": "Trimmer (Trimmpotentiometer)",
+  "erklaerung": "Kleines Potentiometer zum einmaligen Abgleich auf der Platine.",
+  "begriff_en": "Trimmer (trim potentiometer)",
+  "erklaerung_en": "Small potentiometer for one-off adjustment on the circuit board."
+ },
+ {
+  "begriff": "U",
+  "erklaerung": "Formelzeichen der Spannung (Einheit Volt). Mit Index: U<sub>B</sub> Betriebsspannung, U<sub>E</sub> Eingangsspannung, U<sub>A</sub> Ausgangsspannung, U<sub>F</sub> Durchlassspannung, U<sub>Z</sub> Z-Spannung, U<sub>BE</sub> Basis-Emitter-, U<sub>CE</sub> Kollektor-Emitter-, U<sub>GS</sub> Gate-Source-, U<sub>DS</sub> Drain-Source-Spannung.",
+  "auch": [
+   "BE",
+   "BR",
+   "CE",
+   "CL",
+   "GS",
+   "OC",
+   "PP",
+   "RWM",
+   "UA",
+   "UB",
+   "UBE",
+   "UCE",
+   "UDS",
+   "UE",
+   "UF",
+   "UGS",
+   "UT",
+   "UZ",
+   "CE0",
+   "CES",
+   "GE",
+   "CB",
+   "EB",
+   "UCB",
+   "UEB",
+   "UGE",
+   "P",
+   "UP",
+   "DRM",
+   "RRM",
+   "BO",
+   "UBO",
+   "T",
+   "EBO",
+   "UEBO"
+  ],
+  "begriff_en": "U",
+  "erklaerung_en": "Symbol for voltage (unit volt). With index: U<sub>B</sub> supply voltage, U<sub>E</sub> input voltage, U<sub>A</sub> output voltage, U<sub>F</sub> forward voltage, U<sub>Z</sub> Zener voltage, U<sub>BE</sub> base-emitter, U<sub>CE</sub> collector-emitter, U<sub>GS</sub> gate-source, U<sub>DS</sub> drain-source voltage.",
+  "auch_en": [
+   "BE",
+   "BR",
+   "CE",
+   "CL",
+   "GS",
+   "OC",
+   "PP",
+   "RWM",
+   "UA",
+   "UB",
+   "UBE",
+   "UCE",
+   "UDS",
+   "UE",
+   "UF",
+   "UGS",
+   "UT",
+   "UZ",
+   "CE0",
+   "CES",
+   "GE",
+   "CB",
+   "EB",
+   "UCB",
+   "UEB",
+   "UGE",
+   "P",
+   "UP",
+   "DRM",
+   "RRM",
+   "BO",
+   "UBO",
+   "T",
+   "EBO",
+   "UEBO"
+  ]
+ },
+ {
+  "begriff": "URL",
+  "erklaerung": "<i>Uniform Resource Locator</i> – Adresse einer Webseite, z. B. <code>http://localhost:8000/app/</code>.",
+  "begriff_en": "URL",
+  "erklaerung_en": "<i>Uniform Resource Locator</i> – address of a web page, e.g. <code>http://localhost:8000/app-en/</code>."
+ },
+ {
+  "begriff": "Ü (Übersteuerungsfaktor)",
+  "erklaerung": "Faktor, um den der Basisstrom beim Transistorschalter größer gewählt wird als rechnerisch nötig, damit er sicher in Sättigung geht.",
+  "begriff_en": "Overdrive factor (k)",
+  "erklaerung_en": "Factor by which the base current of a transistor switch is chosen larger than strictly necessary, so that it reliably saturates."
+ },
+ {
+  "begriff": "V (Volt)",
+  "erklaerung": "Einheit der elektrischen Spannung. 1 mV = 0,001 V.",
+  "begriff_en": "V (volt)",
+  "erklaerung_en": "Unit of voltage. 1 mV = 0.001 V."
+ },
+ {
+  "begriff": "Vorwiderstand",
+  "erklaerung": "Widerstand in Reihe zu einem Bauteil (z. B. LED, Z-Diode), der den Strom begrenzt.",
+  "begriff_en": "Series resistor",
+  "erklaerung_en": "Resistor in series with a component (e.g. LED, Zener diode) that limits the current."
+ },
+ {
+  "begriff": "W (Watt)",
+  "erklaerung": "Einheit der Leistung: 1 W = 1 V · 1 A.",
+  "begriff_en": "W (watt)",
+  "erklaerung_en": "Unit of power: 1 W = 1 V · 1 A."
+ },
+ {
+  "begriff": "Widerstand",
+  "erklaerung": "Bauteil, das den Stromfluss hemmt; auch die physikalische Größe R = U/I (Einheit Ohm, Ω).",
+  "begriff_en": "Resistor / resistance",
+  "erklaerung_en": "Component that impedes the current; also the physical quantity R = U/I (unit ohm, Ω)."
+ },
+ {
+  "begriff": "Z-Diode",
+  "erklaerung": "Diode, die in Sperrrichtung bei einer festgelegten Spannung U<sub>Z</sub> kontrolliert leitet; benannt nach Clarence Zener.",
+  "begriff_en": "Zener diode",
+  "erklaerung_en": "Diode that conducts in a controlled way in the reverse direction at a defined voltage U<sub>Z</sub>; named after Clarence Zener."
+ },
+ {
+  "begriff": "Zeitkonstante (τ)",
+  "erklaerung": "Kennzeit eines RC- oder RL-Glieds (τ = R·C bzw. L/R); nach τ ist ein Lade-/Entladevorgang zu 63 % abgeschlossen, nach 5 τ zu über 99 %.",
+  "begriff_en": "Time constant (τ)",
+  "erklaerung_en": "Characteristic time of an RC or RL circuit (τ = R·C or L/R); after τ a charging/discharging process is 63 % complete, after 5 τ over 99 %."
+ },
+ {
+  "begriff": "Zeitlupe",
+  "erklaerung": "Verlangsamte Darstellung schneller Vorgänge in den Animationen; der Faktor steht jeweils im Beschreibungstext.",
+  "begriff_en": "Slow motion",
+  "erklaerung_en": "Slowed-down display of fast processes in the animations; the factor is always stated in the description."
+ },
+ {
+  "begriff": "Zener-Effekt",
+  "erklaerung": "Durchbruchmechanismus: das starke Feld reißt Elektronen direkt aus Bindungen (Tunneleffekt), bei Z-Dioden unter ≈ 5 V.",
+  "begriff_en": "Zener effect",
+  "erklaerung_en": "Breakdown mechanism: the strong field pulls electrons directly out of their bonds (tunnel effect), in Zener diodes below ≈ 5 V."
+ },
+ {
+  "begriff": "ZPD / BZX55 / BC547 / 1N4007 / 1N4148 / IRLZ44N / IRF540N / 2N7000 / 2N2222 / 2N3904 / BS170 / BC557 / BD139 / TIP120 / BC327 / BC557B / BD679 / MPSA13 / TIP127 / IRF9540 / FDS4435 / AO3401 / BF245 / J113 / TL071 / PC817 / SFH309 / BPW40 / ULN2003 / BTA16 / DB3 / LM358 / TL071 / LM317 / TL431",
+  "erklaerung": "Typbezeichnungen verbreiteter Bauteile: ZPD und BZX55 sind Z-Dioden-Reihen, BC547/2N2222/2N3904/BD139 NPN-Transistoren, BC557 PNP, TIP120 Darlington, 1N4007 Gleichrichter- und 1N4148 Signaldiode, IRLZ44N/IRF540N Leistungs-MOSFETs, 2N7000/BS170 Kleinsignal-MOSFETs.",
+  "auch": [
+   "ZPD",
+   "BZX55C5V1",
+   "BZX55",
+   "BC547B",
+   "IRLZ44N",
+   "IRF540N",
+   "BS170",
+   "BC557",
+   "BD139",
+   "TIP120",
+   "BC327",
+   "BC557B",
+   "BD679",
+   "MPSA13",
+   "TIP127",
+   "IRF9540",
+   "FDS4435",
+   "AO3401",
+   "BF245",
+   "J113",
+   "TL071",
+   "PC817",
+   "SFH309",
+   "BPW40",
+   "ULN2003",
+   "BTA16",
+   "DB3",
+   "LM358",
+   "LM393",
+   "LMC6482",
+   "TLC555",
+   "ICM7555",
+   "AMS1117",
+   "MCP1700",
+   "LM317",
+   "µA741",
+   "TL431",
+   "ADS1115",
+   "AS431",
+   "AZ431",
+   "BZX79",
+   "CD4000",
+   "CD4011",
+   "CD4011B",
+   "CD4013",
+   "CD4013B",
+   "CD4017",
+   "CD4017B",
+   "CD4027",
+   "CD4040",
+   "CD4094",
+   "CNY17",
+   "DRV8833",
+   "KA431",
+   "L298N",
+   "LM2596",
+   "LM386",
+   "LM386N",
+   "LM431",
+   "MCP4725",
+   "MOC3021",
+   "MP1584",
+   "RP2040",
+   "TB6612",
+   "TB6612FNG",
+   "TL431B",
+   "TLV431",
+   "TPIC6B595",
+   "TPS5430",
+   "LX6",
+   "M0",
+   "AVR",
+   "ATmega328P",
+   "ESP32",
+   "74HC00",
+   "74HC74",
+   "74HC595",
+   "74HC165",
+   "A4988",
+   "DRV8825",
+   "DM542",
+   "TB6600",
+   "TMC",
+   "TMC2209",
+   "SG90",
+   "MG90S",
+   "MG996R",
+   "SM58",
+   "CMA",
+   "CUI",
+   "PKM17EPP",
+   "A3144",
+   "ACS712",
+   "ADXL335",
+   "ADXL345",
+   "AM2302",
+   "AM312",
+   "AS5600",
+   "BISS0001",
+   "BME280",
+   "DHT11",
+   "DHT22",
+   "EC11",
+   "HEDS",
+   "HS1101",
+   "HX711",
+   "INA125",
+   "JSN",
+   "KY",
+   "LIS3DH",
+   "MAX232",
+   "MAX31855",
+   "MAX6675",
+   "MB1010",
+   "MPU",
+   "MQ",
+   "PEC11R",
+   "RE200B",
+   "SHT31",
+   "SR04",
+   "SR04T",
+   "SR501",
+   "SS49E",
+   "US1881",
+   "HC",
+   "GY",
+   "ESP",
+   "US",
+   "KY-040",
+   "HC-SR04",
+   "HC-SR501",
+   "MPU-6050",
+   "MQ-2",
+   "MQ-135",
+   "JSN-SR04T",
+   "AD9833",
+   "ICL8038",
+   "XR2206",
+   "TP4056",
+   "DW01A",
+   "FS8205A",
+   "PT4115",
+   "B80C1500",
+   "VB",
+   "NE",
+   "NE-2",
+   "AD620",
+   "AO3400",
+   "B57861S0103",
+   "BC550C",
+   "CD4008",
+   "CD40106",
+   "GBU4",
+   "IKW40N65",
+   "INA333",
+   "IRFB7430",
+   "IRLB8721",
+   "MCP6001",
+   "MPX2010",
+   "MPX5010",
+   "NE5532",
+   "NTCLE100E3103",
+   "SG3525",
+   "SS34",
+   "HP200A",
+   "HP200B",
+   "HS1101LF",
+   "J111",
+   "J112",
+   "LM358B",
+   "LM393B",
+   "MC14011B",
+   "MC14017B",
+   "P6KE6",
+   "P6KE6.8A",
+   "PKM17EPPH4001",
+   "B0",
+   "FA",
+   "FA-130"
+  ],
+  "begriff_en": "ZPD / BZX55 / BC547 / 1N4007 / 1N4148 / IRLZ44N / IRF540N / 2N7000 / 2N2222 / 2N3904 / BS170 / BC557 / BD139 / TIP120 / BC327 / BC557B / BD679 / MPSA13 / TIP127 / IRF9540 / FDS4435 / AO3401 / BF245 / J113 / TL071 / PC817 / SFH309 / BPW40 / ULN2003 / BTA16 / DB3 / LM358 / TL071 / LM317 / TL431",
+  "erklaerung_en": "Type numbers of common components: ZPD and BZX55 are Zener diode series, BC547/2N2222/2N3904/BD139 NPN transistors, BC557 PNP, TIP120 Darlington, 1N4007 rectifier and 1N4148 signal diode, IRLZ44N/IRF540N power MOSFETs, 2N7000/BS170 small-signal MOSFETs.",
+  "auch_en": [
+   "ZPD",
+   "BZX55C5V1",
+   "BZX55",
+   "BC547B",
+   "IRLZ44N",
+   "IRF540N",
+   "BS170",
+   "BC557",
+   "BD139",
+   "TIP120",
+   "BC327",
+   "BC557B",
+   "BD679",
+   "MPSA13",
+   "TIP127",
+   "IRF9540",
+   "FDS4435",
+   "AO3401",
+   "BF245",
+   "J113",
+   "TL071",
+   "PC817",
+   "SFH309",
+   "BPW40",
+   "ULN2003",
+   "BTA16",
+   "DB3",
+   "LM358",
+   "LM393",
+   "LMC6482",
+   "TLC555",
+   "ICM7555",
+   "AMS1117",
+   "MCP1700",
+   "LM317",
+   "µA741",
+   "TL431",
+   "ADS1115",
+   "AS431",
+   "AZ431",
+   "BZX79",
+   "CD4000",
+   "CD4011",
+   "CD4011B",
+   "CD4013",
+   "CD4013B",
+   "CD4017",
+   "CD4017B",
+   "CD4027",
+   "CD4040",
+   "CD4094",
+   "CNY17",
+   "DRV8833",
+   "KA431",
+   "L298N",
+   "LM2596",
+   "LM386",
+   "LM386N",
+   "LM431",
+   "MCP4725",
+   "MOC3021",
+   "MP1584",
+   "RP2040",
+   "TB6612",
+   "TB6612FNG",
+   "TL431B",
+   "TLV431",
+   "TPIC6B595",
+   "TPS5430",
+   "LX6",
+   "M0",
+   "AVR",
+   "ATmega328P",
+   "ESP32",
+   "74HC00",
+   "74HC74",
+   "74HC595",
+   "74HC165",
+   "A4988",
+   "DRV8825",
+   "DM542",
+   "TB6600",
+   "TMC",
+   "TMC2209",
+   "SG90",
+   "MG90S",
+   "MG996R",
+   "SM58",
+   "CMA",
+   "CUI",
+   "PKM17EPP",
+   "A3144",
+   "ACS712",
+   "ADXL335",
+   "ADXL345",
+   "AM2302",
+   "AM312",
+   "AS5600",
+   "BISS0001",
+   "BME280",
+   "DHT11",
+   "DHT22",
+   "EC11",
+   "HEDS",
+   "HS1101",
+   "HX711",
+   "INA125",
+   "JSN",
+   "KY",
+   "LIS3DH",
+   "MAX232",
+   "MAX31855",
+   "MAX6675",
+   "MB1010",
+   "MPU",
+   "MQ",
+   "PEC11R",
+   "RE200B",
+   "SHT31",
+   "SR04",
+   "SR04T",
+   "SR501",
+   "SS49E",
+   "US1881",
+   "HC",
+   "GY",
+   "ESP",
+   "US",
+   "KY-040",
+   "HC-SR04",
+   "HC-SR501",
+   "MPU-6050",
+   "MQ-2",
+   "MQ-135",
+   "JSN-SR04T",
+   "AD9833",
+   "ICL8038",
+   "XR2206",
+   "TP4056",
+   "DW01A",
+   "FS8205A",
+   "PT4115",
+   "B80C1500",
+   "VB",
+   "NE",
+   "NE-2",
+   "AD620",
+   "AO3400",
+   "B57861S0103",
+   "BC550C",
+   "CD4008",
+   "CD40106",
+   "GBU4",
+   "IKW40N65",
+   "INA333",
+   "IRFB7430",
+   "IRLB8721",
+   "MCP6001",
+   "MPX2010",
+   "MPX5010",
+   "NE5532",
+   "NTCLE100E3103",
+   "SG3525",
+   "SS34",
+   "HP200A",
+   "HP200B",
+   "HS1101LF",
+   "J111",
+   "J112",
+   "LM358B",
+   "LM393B",
+   "MC14011B",
+   "MC14017B",
+   "P6KE6",
+   "P6KE6.8A",
+   "PKM17EPPH4001",
+   "B0",
+   "FA",
+   "FA-130"
+  ]
+ },
+ {
+  "begriff": "Ω (Ohm)",
+  "erklaerung": "Einheit des elektrischen Widerstands. 1 kΩ = 1000 Ω, 1 MΩ = 1 000 000 Ω.",
+  "begriff_en": "Ω (ohm)",
+  "erklaerung_en": "Unit of electrical resistance. 1 kΩ = 1000 Ω, 1 MΩ = 1,000,000 Ω."
+ },
+ {
+  "begriff": "ε₀, µ₀",
+  "erklaerung": "Elektrische bzw. magnetische Feldkonstante (Naturkonstanten).",
+  "begriff_en": "ε₀, µ₀",
+  "erklaerung_en": "Electric and magnetic constant (natural constants)."
+ },
+ {
+  "begriff": "β / B (Stromverstärkung)",
+  "erklaerung": "Verhältnis von Kollektorstrom zu Basisstrom beim Bipolartransistor: B = I<sub>C</sub>/I<sub>B</sub>.",
+  "begriff_en": "β / B (current gain)",
+  "erklaerung_en": "Ratio of collector current to base current of a bipolar transistor: B = I<sub>C</sub>/I<sub>B</sub>."
+ },
+ {
+  "begriff": "Wellenlänge (λ)",
+  "erklaerung": "Abstand zweier Wellenberge; bestimmt bei Licht die Farbe (rot ≈ 630 nm, blau ≈ 470 nm).",
+  "begriff_en": "Wavelength (λ)",
+  "erklaerung_en": "Distance between two wave crests; determines the colour of light (red ≈ 630 nm, blue ≈ 470 nm)."
+ },
+ {
+  "begriff": "Zuse Z3",
+  "erklaerung": "Erster funktionsfähiger programmgesteuerter Rechner der Welt (Konrad Zuse, 1941), aufgebaut aus Relais.",
+  "begriff_en": "Zuse Z3",
+  "erklaerung_en": "The world’s first working program-controlled computer (Konrad Zuse, 1941), built from relays."
+ },
+ {
+  "begriff": "A4",
+  "erklaerung": "Genormtes Papierformat 210 × 297 mm; Seitenformat des PDF.",
+  "begriff_en": "A4",
+  "erklaerung_en": "Standard paper size 210 × 297 mm; page size of the PDF."
+ },
+ {
+  "begriff": "LTS",
+  "erklaerung": "<i>Long Term Support</i> – Ubuntu-Version mit langjähriger Versorgung mit Updates.",
+  "begriff_en": "LTS",
+  "erklaerung_en": "<i>Long-term support</i> – Ubuntu release with long-term updates."
+ },
+ {
+  "begriff": "TXT",
+  "erklaerung": "Dateiendung für reine Textdateien (ohne Formatierung).",
+  "begriff_en": "TXT",
+  "erklaerung_en": "File extension for plain text files (no formatting)."
+ },
+ {
+  "begriff": "Tooltip (Maus-Hilfe)",
+  "erklaerung": "Kleines Hinweisfenster, das erscheint, wenn man mit der Maus auf ein Element zeigt (englisch <i>hover</i> = schweben). In der App erklärt es das Schaltungsteil unter dem Mauszeiger, oft mit aktuellen Messwerten.",
+  "begriff_en": "Tooltip (mouse help)",
+  "erklaerung_en": "Small pop-up that appears when you point at an element with the mouse (hover). In the app it explains the circuit part under the mouse pointer, often with current values."
+ },
+ {
+  "begriff": "Version „Jung“",
+  "erklaerung": "Zweite, bunte Oberfläche der App (Ordner <code>app-jung/</code>) für junge Leute. Sie nutzt dieselben Bauteildaten, Texte, Animationen und Hilfetexte wie die klassische Version – nur Aussehen und Ansprache sind anders.",
+  "begriff_en": "“Young” edition",
+  "erklaerung_en": "Second, colourful interface of the app (folders <code>app-jung/</code> and <code>app-jung-en/</code>) for young people. It uses the same component data, texts, animations and help texts as the classic edition – only look and tone are different."
+ },
+ {
+  "begriff": "Emoji",
+  "erklaerung": "Bildzeichen wie ⚡ oder 💡; in der Version „Jung“ als Erkennungszeichen der Bauteile verwendet.",
+  "begriff_en": "Emoji",
+  "erklaerung_en": "Picture characters such as ⚡ or 💡; used as component icons in the “young” edition."
+ },
+ {
+  "begriff": "localStorage",
+  "erklaerung": "Kleiner Speicher im Browser für eine Website. Die App merkt sich dort Hell/Dunkel und (Version „Jung“) welche Bauteile schon angeschaut wurden – nur auf diesem Gerät.",
+  "begriff_en": "localStorage",
+  "erklaerung_en": "Small storage area in the browser for a website. The app keeps light/dark mode and (young edition) which components have been explored there – only on this device."
+ },
+ {
+  "begriff": "Touchgerät",
+  "erklaerung": "Gerät mit berührungsempfindlichem Bildschirm (Smartphone, Tablet). Dort wird die Maus-Hilfe durch Antippen angezeigt.",
+  "begriff_en": "Touch device",
+  "erklaerung_en": "Device with a touch screen (smartphone, tablet). There the mouse help is shown by tapping."
+ },
+ {
+  "begriff": "GitHub",
+  "erklaerung": "Online-Plattform zum Veröffentlichen von Git-Repositories; das Projekt soll später (englische Fassung) dort hochgeladen werden.",
+  "begriff_en": "GitHub",
+  "erklaerung_en": "Online platform for publishing Git repositories; the English edition of the project is intended to be uploaded there."
+ },
+ {
+  "begriff": "GitHub Desktop",
+  "erklaerung": "Programm mit grafischer Oberfläche zum Arbeiten mit Git und GitHub.",
+  "begriff_en": "GitHub Desktop",
+  "erklaerung_en": "Program with a graphical interface for working with Git and GitHub."
+ },
+ {
+  "begriff": "README",
+  "erklaerung": "Beschreibungsdatei im Hauptordner eines Repositories (README.md), die GitHub auf der Startseite des Projekts anzeigt.",
+  "begriff_en": "README",
+  "erklaerung_en": "Description file in the main folder of a repository (README.md) that GitHub shows on the project’s front page."
+ },
+ {
+  "begriff": "MIT-Lizenz",
+  "erklaerung": "Sehr kurze, freizügige Open-Source-Lizenz (ursprünglich vom Massachusetts Institute of Technology): Jeder darf den Code nutzen, ändern und weitergeben, solange der Lizenzhinweis erhalten bleibt.",
+  "auch": [
+   "MIT"
+  ],
+  "begriff_en": "MIT licence",
+  "erklaerung_en": "Very short, permissive open-source licence (originally from the Massachusetts Institute of Technology): anyone may use, change and share the code as long as the licence notice is kept.",
+  "auch_en": [
+   "MIT"
+  ]
+ },
+ {
+  "begriff": "Datenblatt",
+  "erklaerung": "Dokument des Herstellers mit allen garantierten Kennwerten eines Bauteils (Grenzwerte, Kennlinien, Gehäusemaße). Es ist die verbindliche Quelle für die Auslegung einer Schaltung.",
+  "begriff_en": "Datasheet",
+  "erklaerung_en": "Manufacturer document with all guaranteed ratings of a component (limits, characteristics, package dimensions). It is the authoritative source when designing a circuit."
+ },
+ {
+  "begriff": "Typbezeichnung",
+  "erklaerung": "Herstellerkennung eines konkreten Bauteils, z. B. 1N4007, BC547, IRLZ44N, WP7113ID (Kingbright-LED), NTCLE100E3 (Vishay-NTC), G5LE (Omron-Relais), 3296 (Bourns-Trimmer), LM317 (einstellbarer Spannungsregler). Danach sucht man das Datenblatt.",
+  "begriff_en": "Type number",
+  "erklaerung_en": "Manufacturer’s designation of a specific component, e.g. 1N4007, BC547, IRLZ44N, WP7113ID (Kingbright LED), NTCLE100E3 (Vishay NTC), G5LE (Omron relay), 3296 (Bourns trimmer), LM317 (adjustable voltage regulator). It is what you search the datasheet for.",
+  "auch": [
+   "B250C1500",
+   "BAT41",
+   "BAT54",
+   "BB105",
+   "BB212",
+   "BC546",
+   "BC550",
+   "BPW34",
+   "G5LE",
+   "HEXFET",
+   "LM317",
+   "LM340",
+   "LM7805",
+   "NTCLE100E3",
+   "P6KE",
+   "SB560",
+   "SMAJ",
+   "SMBJ",
+   "WP7113ID"
+  ],
+  "auch_en": [
+   "B250C1500",
+   "BAT41",
+   "BAT54",
+   "BB105",
+   "BB212",
+   "BC546",
+   "BC550",
+   "BPW34",
+   "G5LE",
+   "HEXFET",
+   "LM317",
+   "LM340",
+   "LM7805",
+   "NTCLE100E3",
+   "P6KE",
+   "SB560",
+   "SMAJ",
+   "SMBJ",
+   "WP7113ID"
+  ]
+ },
+ {
+  "begriff": "I_F(AV)",
+  "erklaerung": "Mittlerer Durchlassstrom einer Diode (<i>average</i>); der Dauerstrom, den sie im Gleichrichterbetrieb verträgt.",
+  "begriff_en": "I_F(AV)",
+  "erklaerung_en": "Average forward current of a diode; the continuous current it can carry when rectifying.",
+  "auch": [
+   "AV"
+  ],
+  "auch_en": [
+   "AV"
+  ]
+ },
+ {
+  "begriff": "E3-Reihe",
+  "erklaerung": "Gröbste genormte Wertereihe mit drei Werten je Zehnerstufe (1,0 – 2,2 – 4,7); üblich bei Trimmern und Elkos.",
+  "begriff_en": "E3 series",
+  "erklaerung_en": "Coarsest standard value series with three values per decade (1.0 – 2.2 – 4.7); common for trimmers and electrolytic capacitors.",
+  "auch": [
+   "E3"
+  ],
+  "auch_en": [
+   "E3"
+  ]
+ },
+ {
+  "begriff": "HTTPS",
+  "erklaerung": "Verschlüsselte Variante von HTTP; Adressen beginnen mit <code>https://</code>.",
+  "begriff_en": "HTTPS",
+  "erklaerung_en": "Encrypted variant of HTTP; addresses start with <code>https://</code>."
+ },
+ {
+  "begriff": "PCB",
+  "erklaerung": "<i>Printed Circuit Board</i> – Leiterplatte, die Platine, auf die die Bauteile gelötet werden.",
+  "begriff_en": "PCB",
+  "erklaerung_en": "<i>Printed circuit board</i> – the board the components are soldered onto."
+ },
+ {
+  "begriff": "EU",
+  "erklaerung": "Europäische Union; ihre RoHS-Richtlinie beschränkt Schadstoffe wie Cadmium in Elektrogeräten.",
+  "begriff_en": "EU",
+  "erklaerung_en": "European Union; its RoHS directive restricts hazardous substances such as cadmium in electrical equipment."
+ },
+ {
+  "begriff": "MOV",
+  "erklaerung": "<i>Metal Oxide Varistor</i> – englische Bezeichnung für den Varistor aus Zinkoxid.",
+  "begriff_en": "MOV",
+  "erklaerung_en": "<i>Metal oxide varistor</i> – the common English name for a zinc-oxide varistor."
+ },
+ {
+  "begriff": "VDR",
+  "erklaerung": "<i>Voltage Dependent Resistor</i> – spannungsabhängiger Widerstand, also der Varistor.",
+  "begriff_en": "VDR",
+  "erklaerung_en": "<i>Voltage dependent resistor</i> – another name for the varistor."
+ },
+ {
+  "begriff": "PPTC",
+  "erklaerung": "Rückstellende Sicherung aus leitfähigem Kunststoff (<i>Polymeric Positive Temperature Coefficient</i>); Handelsnamen Multifuse oder PolySwitch.",
+  "begriff_en": "PPTC",
+  "erklaerung_en": "Resettable fuse made of conductive polymer (<i>polymeric positive temperature coefficient</i>); trade names Multifuse or PolySwitch.",
+  "auch": [
+   "PolySwitch",
+   "Multifuse"
+  ],
+  "auch_en": [
+   "PolySwitch",
+   "Multifuse"
+  ]
+ },
+ {
+  "begriff": "TVS-Diode",
+  "erklaerung": "<i>Transient Voltage Suppressor</i> – Schutzdiode, die kurze Überspannungsspitzen sehr schnell ableitet.",
+  "begriff_en": "TVS diode",
+  "erklaerung_en": "<i>Transient voltage suppressor</i> – protection diode that clamps short overvoltage spikes very quickly.",
+  "auch": [
+   "TVS"
+  ],
+  "auch_en": [
+   "TVS"
+  ]
+ },
+ {
+  "begriff": "USB",
+  "erklaerung": "<i>Universal Serial Bus</i> – verbreiteter Anschluss für Daten und Stromversorgung (meist 5 V).",
+  "begriff_en": "USB",
+  "erklaerung_en": "<i>Universal serial bus</i> – common connector for data and power (usually 5 V)."
+ },
+ {
+  "begriff": "UKW / FM",
+  "erklaerung": "Ultrakurzwelle bzw. <i>frequency modulation</i> – der Rundfunkbereich um 88–108 MHz.",
+  "begriff_en": "FM / VHF",
+  "erklaerung_en": "Frequency modulation, the broadcast band around 88–108 MHz (German: UKW).",
+  "auch": [
+   "UKW",
+   "FM"
+  ],
+  "auch_en": [
+   "FM",
+   "VHF",
+   "UKW"
+  ]
+ },
+ {
+  "begriff": "U_SS",
+  "erklaerung": "Spannung von Spitze zu Spitze (englisch peak-peak), also der gesamte Hub einer Wechsel- oder Brummspannung.",
+  "begriff_en": "U_pp",
+  "erklaerung_en": "Peak-to-peak voltage, the full swing of an alternating or ripple voltage.",
+  "auch": [
+   "SS"
+  ],
+  "auch_en": [
+   "pp"
+  ]
+ },
+ {
+  "begriff": "Blink / Gecko / WebKit",
+  "erklaerung": "Die drei Browser-Engines: Blink (Chrome, Edge, Brave, Opera), Gecko (Firefox), WebKit (Safari). Sie bestimmen, wie eine Seite dargestellt wird.",
+  "begriff_en": "Blink / Gecko / WebKit",
+  "erklaerung_en": "The three browser engines: Blink (Chrome, Edge, Brave, Opera), Gecko (Firefox), WebKit (Safari). They determine how a page is rendered.",
+  "auch": [
+   "Blink",
+   "Gecko",
+   "WebKit"
+  ],
+  "auch_en": [
+   "Blink",
+   "Gecko",
+   "WebKit"
+  ]
+ },
+ {
+  "begriff": "Snap",
+  "erklaerung": "Paketformat von Ubuntu, bei dem ein Programm abgeschottet läuft und nur auf bestimmte Ordner zugreifen darf. Firefox, Brave und Opera sind auf diesem Rechner Snap-Pakete.",
+  "begriff_en": "Snap",
+  "erklaerung_en": "Ubuntu package format in which a program runs confined and may only access certain folders. Firefox, Brave and Opera are snap packages on this machine."
+ },
+ {
+  "begriff": "Favicon",
+  "erklaerung": "Kleines Symbol, das der Browser im Tab und in den Lesezeichen anzeigt.",
+  "begriff_en": "Favicon",
+  "erklaerung_en": "Small icon that the browser shows in the tab and in bookmarks."
+ },
+ {
+  "begriff": "ICO",
+  "erklaerung": "Windows-Dateiformat für Symbole; enthält mehrere Größen in einer Datei (hier 16, 32 und 48 Pixel).",
+  "begriff_en": "ICO",
+  "erklaerung_en": "Windows file format for icons; holds several sizes in one file (here 16, 32 and 48 pixels)."
+ },
+ {
+  "begriff": "Webmanifest",
+  "erklaerung": "Datei <code>site.webmanifest</code>, die Name, Farben und Symbole der Web-App beschreibt – damit lässt sie sich wie eine App zum Startbildschirm hinzufügen.",
+  "begriff_en": "Web manifest",
+  "erklaerung_en": "The file <code>site.webmanifest</code> describing name, colours and icons of the web app – it allows adding the app to the home screen."
+ },
+ {
+  "begriff": "Maskable Icon",
+  "erklaerung": "Symbolvariante mit zusätzlichem Rand, damit beim Zuschneiden auf runde oder eckige Formen nichts Wichtiges verloren geht.",
+  "begriff_en": "Maskable icon",
+  "erklaerung_en": "Icon variant with extra margin so that nothing important is lost when it is cropped to a round or square shape.",
+  "auch": [
+   "Maskable"
+  ],
+  "auch_en": [
+   "Maskable"
+  ]
+ },
+ {
+  "begriff": ".desktop-Datei",
+  "erklaerung": "Startereintrag unter Linux: beschreibt Name, Symbol und Befehl eines Programms für das Anwendungsmenü.",
+  "begriff_en": "Desktop entry",
+  "erklaerung_en": ".desktop file on Linux: describes name, icon and command of a program for the application menu.",
+  "auch": [
+   "desktop"
+  ],
+  "auch_en": [
+   "desktop"
+  ]
+ },
+ {
+  "begriff": "PNG",
+  "erklaerung": "<i>Portable Network Graphics</i> – verlustfreies Bildformat mit Transparenz; hier für die Symbole verwendet.",
+  "begriff_en": "PNG",
+  "erklaerung_en": "<i>Portable network graphics</i> – lossless image format with transparency; used here for the icons."
+ },
+ {
+  "begriff": "Piezoelektrizität",
+  "erklaerung": "Eigenschaft mancher Kristalle (z. B. Quarz): Druck erzeugt eine Spannung, und eine angelegte Spannung verformt den Kristall. Grundlage von Schwingquarz, Piezo-Summer und Gasanzünder.",
+  "begriff_en": "Piezoelectricity",
+  "erklaerung_en": "Property of some crystals (e.g. quartz): pressure creates a voltage, and an applied voltage deforms the crystal. The basis of quartz crystals, piezo buzzers and gas lighters."
+ },
+ {
+  "begriff": "Dezibel (dB)",
+  "erklaerung": "Logarithmisches Maß für Verhältnisse, hier für die Dämpfung eines Filters: 20 dB bedeutet ein Zehntel der Spannung, 40 dB ein Hundertstel.",
+  "begriff_en": "Decibel (dB)",
+  "erklaerung_en": "Logarithmic measure of ratios, here for the attenuation of a filter: 20 dB means one tenth of the voltage, 40 dB one hundredth.",
+  "auch": [
+   "dB"
+  ],
+  "auch_en": [
+   "dB"
+  ]
+ },
+ {
+  "begriff": "Gleichtakt / Gegentakt",
+  "erklaerung": "Gegentakt ist der normale Betriebsstrom (hin und zurück), Gleichtakt eine Störung, die auf allen Adern gleichzeitig läuft. Ferritringe und stromkompensierte Drosseln dämpfen nur den Gleichtakt.",
+  "begriff_en": "Common mode / differential mode",
+  "erklaerung_en": "Differential mode is the normal operating current (out and back), common mode an interference current running on all wires at once. Ferrite rings and common-mode chokes only damp the common mode.",
+  "auch": [
+   "Gleichtakt",
+   "Gegentakt"
+  ]
+ },
+ {
+  "begriff": "EMV",
+  "erklaerung": "Elektromagnetische Verträglichkeit: Ein Gerät darf andere nicht stören und muss selbst störfest sein. Deshalb Drosseln, Ferrite und Filter.",
+  "begriff_en": "EMC",
+  "erklaerung_en": "Electromagnetic compatibility: a device must not disturb others and must itself be immune. Hence chokes, ferrites and filters."
+ },
+ {
+  "begriff": "Wirbelstrom",
+  "erklaerung": "Kreisförmiger Strom, den ein wechselndes Magnetfeld in massivem Metall erzeugt. Er erzeugt Verluste – deshalb bestehen Trafokerne aus dünnen, isolierten Blechen.",
+  "begriff_en": "Eddy current",
+  "erklaerung_en": "Circular current induced by a changing magnetic field in solid metal. It causes losses – which is why transformer cores are made of thin, insulated laminations."
+ },
+ {
+  "begriff": "Lichtbogen",
+  "erklaerung": "Leuchtende, leitende Gasstrecke, die beim Trennen eines stromführenden Kontakts entsteht. Sicherungen und Schalter müssen ihn sicher löschen.",
+  "begriff_en": "Arc",
+  "erklaerung_en": "Glowing, conductive gas path that forms when a current-carrying contact is opened. Fuses and switches must extinguish it safely."
+ },
+ {
+  "begriff": "I²t",
+  "erklaerung": "Maß für die Energie, die eine Sicherung bis zum Abschalten durchlässt. Je kleiner, desto besser für empfindliche Halbleiter.",
+  "begriff_en": "I²t",
+  "erklaerung_en": "A measure of the energy a fuse lets through before it clears. The smaller, the better for sensitive semiconductors."
+ },
+ {
+  "begriff": "Doppelschicht",
+  "erklaerung": "Hauchdünne Schicht aus Ionen an der Elektrodenoberfläche eines Superkondensators. Ihre geringe Dicke und die riesige Fläche ergeben die große Kapazität.",
+  "begriff_en": "Double layer",
+  "erklaerung_en": "Extremely thin layer of ions on the electrode surface of a supercapacitor. Its small thickness and the huge area give the large capacitance."
+ },
+ {
+  "begriff": "RoHS",
+  "erklaerung": "EU-Richtlinie, die Schadstoffe wie Blei und Cadmium in Elektrogeräten beschränkt. Deshalb verschwinden CdS-Fotowiderstände aus neuen Geräten.",
+  "begriff_en": "RoHS",
+  "erklaerung_en": "EU directive restricting hazardous substances such as lead and cadmium in electrical equipment. That is why CdS photoresistors are disappearing from new products."
+ },
+ {
+  "begriff": "Lux (lx)",
+  "erklaerung": "Einheit der Beleuchtungsstärke. Vollmond ≈ 0,2 lx, Wohnzimmer ≈ 100 lx, bedeckter Himmel ≈ 5000 lx.",
+  "begriff_en": "Lux (lx)",
+  "erklaerung_en": "Unit of illuminance. Full moon ≈ 0.2 lx, living room ≈ 100 lx, overcast sky ≈ 5000 lx.",
+  "auch": [
+   "lx"
+  ],
+  "auch_en": [
+   "lx"
+  ]
+ },
+ {
+  "begriff": "Curie-Temperatur",
+  "erklaerung": "Temperatur, oberhalb derer ein Material seine magnetischen bzw. ferroelektrischen Eigenschaften verliert. Beim Keramik-PTC ist es die Sprungtemperatur.",
+  "begriff_en": "Curie temperature",
+  "erklaerung_en": "Temperature above which a material loses its magnetic or ferroelectric properties. For a ceramic PTC it is the switching temperature."
+ },
+ {
+  "begriff": "Sättigung (Kern)",
+  "erklaerung": "Zustand, in dem ein Eisen- oder Ferritkern magnetisch „voll“ ist: Die Induktivität bricht ein und der Strom steigt steil an.",
+  "begriff_en": "Saturation (core)",
+  "erklaerung_en": "State in which an iron or ferrite core is magnetically “full”: the inductance collapses and the current rises steeply."
+ },
+ {
+  "begriff": "Pierce-Schaltung",
+  "erklaerung": "Verbreitete Oszillatorschaltung aus Quarz, Verstärker und zwei Lastkondensatoren; steckt in fast jedem Mikrocontroller.",
+  "begriff_en": "Pierce circuit",
+  "erklaerung_en": "Common oscillator circuit of a crystal, an amplifier and two load capacitors; built into almost every microcontroller."
+ },
+ {
+  "begriff": "VA (Voltampere)",
+  "erklaerung": "Einheit der Scheinleistung; bei Transformatoren statt Watt angegeben, weil Strom und Spannung phasenverschoben sein können.",
+  "begriff_en": "VA (volt-ampere)",
+  "erklaerung_en": "Unit of apparent power; used for transformers instead of watts, because current and voltage can be out of phase.",
+  "auch": [
+   "VA"
+  ],
+  "auch_en": [
+   "VA"
+  ]
+ },
+ {
+  "begriff": "AT-Schnitt",
+  "erklaerung": "Verbreiteter Schnittwinkel eines Schwingquarzes; er macht die Frequenz über einen weiten Temperaturbereich sehr stabil.",
+  "auch": [
+   "AT"
+  ],
+  "begriff_en": "AT cut",
+  "erklaerung_en": "Common cutting angle of a quartz crystal; it makes the frequency very stable over a wide temperature range.",
+  "auch_en": [
+   "AT"
+  ]
+ },
+ {
+  "begriff": "EI-Kern",
+  "erklaerung": "Trafokern aus abwechselnd geschichteten Blechen in E- und I-Form.",
+  "auch": [
+   "EI"
+  ],
+  "begriff_en": "EI core",
+  "erklaerung_en": "Transformer core made of alternating laminations shaped like the letters E and I.",
+  "auch_en": [
+   "EI"
+  ]
+ },
+ {
+  "begriff": "FF, F, M, T, TT",
+  "erklaerung": "Charakteristik von Feinsicherungen nach IEC 60127: FF sehr flink, F flink, M mittelträge, T träge, TT sehr träge.",
+  "auch": [
+   "FF",
+   "TT"
+  ],
+  "begriff_en": "FF, F, M, T, TT",
+  "erklaerung_en": "Characteristics of cartridge fuses to IEC 60127: FF very fast, F fast, M medium, T time lag, TT long time lag.",
+  "auch_en": [
+   "FF",
+   "TT"
+  ]
+ },
+ {
+  "begriff": "TCXO / OCXO / VCXO",
+  "erklaerung": "Genauere Quarzoszillatoren: TCXO temperaturkompensiert, OCXO im beheizten Ofen, VCXO über eine Spannung nachstimmbar.",
+  "auch": [
+   "TCXO",
+   "OCXO",
+   "VCXO"
+  ],
+  "begriff_en": "TCXO / OCXO / VCXO",
+  "erklaerung_en": "More accurate crystal oscillators: TCXO temperature-compensated, OCXO in a heated oven, VCXO tunable by a voltage.",
+  "auch_en": [
+   "TCXO",
+   "OCXO",
+   "VCXO"
+  ]
+ },
+ {
+  "begriff": "Schottky-Barriere",
+  "erklaerung": "Sperrschicht an einem Metall-Halbleiter-Übergang. Sie wirkt wie eine Diode, kommt aber ohne Löcher aus – daher kleine Durchlassspannung und sehr kurze Schaltzeit.",
+  "begriff_en": "Schottky barrier",
+  "erklaerung_en": "Barrier at a metal-semiconductor junction. It acts like a diode but works without holes – hence the low forward voltage and very short switching time."
+ },
+ {
+  "begriff": "Graetz-Brücke",
+  "erklaerung": "Andere Bezeichnung für den Brückengleichrichter aus vier Dioden, benannt nach Leo Graetz.",
+  "begriff_en": "Graetz bridge",
+  "erklaerung_en": "Another name for the bridge rectifier made of four diodes, named after Leo Graetz.",
+  "auch": [
+   "Graetz"
+  ],
+  "auch_en": [
+   "Graetz"
+  ]
+ },
+ {
+  "begriff": "PIN-Diode",
+  "erklaerung": "Diode mit einer undotierten (intrinsischen) Schicht zwischen P und N. Die breite, feldstarke Zone macht sie als Fotodiode empfindlich und schnell.",
+  "begriff_en": "PIN diode",
+  "erklaerung_en": "Diode with an undoped (intrinsic) layer between P and N. The wide, high-field zone makes it sensitive and fast as a photodiode.",
+  "auch": [
+   "PIN"
+  ],
+  "auch_en": [
+   "PIN"
+  ]
+ },
+ {
+  "begriff": "Transimpedanzverstärker",
+  "erklaerung": "Schaltung mit Operationsverstärker, die einen kleinen Strom (z. B. den Fotostrom) in eine messbare Spannung umsetzt.",
+  "begriff_en": "Transimpedance amplifier",
+  "erklaerung_en": "Circuit with an operational amplifier that converts a small current (e.g. a photocurrent) into a measurable voltage."
+ },
+ {
+  "begriff": "MPP",
+  "erklaerung": "<i>Maximum Power Point</i> – der Punkt auf der Solarzellen-Kennlinie mit der größten Leistung. Ein MPP-Tracker stellt ihn laufend ein.",
+  "begriff_en": "MPP",
+  "erklaerung_en": "<i>Maximum power point</i> – the point on a solar cell characteristic with the greatest power. An MPP tracker keeps adjusting to it.",
+  "auch": [
+   "MPPT"
+  ],
+  "auch_en": [
+   "MPPT"
+  ]
+ },
+ {
+  "begriff": "Füllfaktor",
+  "erklaerung": "Maß für die Güte einer Solarzelle: Verhältnis der Leistung im MPP zum Produkt aus Leerlaufspannung und Kurzschlussstrom.",
+  "begriff_en": "Fill factor",
+  "erklaerung_en": "Measure of the quality of a solar cell: the ratio of the power at the MPP to the product of open-circuit voltage and short-circuit current."
+ },
+ {
+  "begriff": "STC",
+  "erklaerung": "<i>Standard Test Conditions</i> – genormte Prüfbedingungen für Solarmodule: 1000 W/m², 25 °C, Spektrum AM 1,5.",
+  "begriff_en": "STC",
+  "erklaerung_en": "<i>Standard test conditions</i> for solar modules: 1000 W/m², 25 °C, AM 1.5 spectrum.",
+  "auch": [
+   "AM"
+  ],
+  "auch_en": [
+   "AM"
+  ]
+ },
+ {
+  "begriff": "Bypass-Diode",
+  "erklaerung": "Diode, die eine verschattete Zellgruppe eines Solarmoduls überbrückt, damit sie den Strom nicht begrenzt und nicht überhitzt.",
+  "begriff_en": "Bypass diode",
+  "erklaerung_en": "Diode that bridges a shaded group of cells in a solar module so that it neither limits the current nor overheats."
+ },
+ {
+  "begriff": "Varaktor",
+  "erklaerung": "Andere Bezeichnung für die Kapazitätsdiode (Varicap).",
+  "begriff_en": "Varactor",
+  "erklaerung_en": "Another name for the varicap diode.",
+  "auch": [
+   "Varicap"
+  ],
+  "auch_en": [
+   "Varicap"
+  ]
+ },
+ {
+  "begriff": "PLL",
+  "erklaerung": "<i>Phase Locked Loop</i>, Phasenregelschleife: Regelt einen Oszillator so, dass seine Frequenz exakt einem Vielfachen einer Referenz entspricht.",
+  "begriff_en": "PLL",
+  "erklaerung_en": "<i>Phase-locked loop</i>: controls an oscillator so that its frequency is an exact multiple of a reference."
+ },
+ {
+  "begriff": "VCO",
+  "erklaerung": "<i>Voltage Controlled Oscillator</i> – Oszillator, dessen Frequenz über eine Spannung eingestellt wird, meist mit einer Kapazitätsdiode.",
+  "begriff_en": "VCO",
+  "erklaerung_en": "<i>Voltage-controlled oscillator</i> – an oscillator whose frequency is set by a voltage, usually with a varicap diode."
+ },
+ {
+  "begriff": "Stimulierte Emission",
+  "erklaerung": "Ein Photon löst in einem angeregten Atom ein zweites, völlig gleiches Photon aus. Grundlage jedes Lasers.",
+  "begriff_en": "Stimulated emission",
+  "erklaerung_en": "A photon triggers a second, identical photon in an excited atom. The basis of every laser."
+ },
+ {
+  "begriff": "Schwellstrom",
+  "erklaerung": "Strom, ab dem eine Laserdiode lasert. Darunter arbeitet sie wie eine LED.",
+  "begriff_en": "Threshold current",
+  "erklaerung_en": "Current above which a laser diode lases. Below it, it behaves like an LED."
+ },
+ {
+  "begriff": "VCSEL",
+  "erklaerung": "<i>Vertical Cavity Surface Emitting Laser</i> – Laserdiode, die senkrecht zur Chipoberfläche abstrahlt; in Maussensoren und Gesichtserkennung verbreitet.",
+  "begriff_en": "VCSEL",
+  "erklaerung_en": "<i>Vertical-cavity surface-emitting laser</i> – a laser diode emitting perpendicular to the chip surface; common in mouse sensors and face recognition."
+ },
+ {
+  "begriff": "ESD",
+  "erklaerung": "<i>Electrostatic Discharge</i> – elektrostatische Entladung, etwa beim Berühren eines Steckers. Sie kann Halbleiter zerstören; dagegen helfen TVS-Dioden.",
+  "begriff_en": "ESD",
+  "erklaerung_en": "<i>Electrostatic discharge</i>, for example when touching a connector. It can destroy semiconductors; TVS diodes protect against it."
+ },
+ {
+  "begriff": "Klemmspannung",
+  "erklaerung": "Spannung, auf die ein Schutzbauteil (TVS-Diode, Varistor) eine Spitze begrenzt.",
+  "begriff_en": "Clamping voltage",
+  "erklaerung_en": "Voltage to which a protective component (TVS diode, varistor) limits a spike."
+ },
+ {
+  "begriff": "Lastabwurf",
+  "erklaerung": "Plötzliches Abtrennen eines großen Verbrauchers im Kfz-Bordnetz; dabei entstehen Spannungsspitzen bis über 100 V.",
+  "begriff_en": "Load dump",
+  "erklaerung_en": "Sudden disconnection of a large load in a vehicle electrical system, producing voltage spikes of over 100 V."
+ },
+ {
+  "begriff": "Lidar",
+  "erklaerung": "Abstandsmessung mit Laserlicht (<i>light detection and ranging</i>), etwa in Fahrassistenzsystemen.",
+  "begriff_en": "Lidar",
+  "erklaerung_en": "Distance measurement with laser light (<i>light detection and ranging</i>), e.g. in driver assistance systems."
+ },
+ {
+  "begriff": "HDMI",
+  "erklaerung": "<i>High Definition Multimedia Interface</i> – verbreitete Schnittstelle für Bild und Ton; ihre schnellen Leitungen brauchen ESD-Schutz mit sehr kleiner Kapazität.",
+  "begriff_en": "HDMI",
+  "erklaerung_en": "<i>High-definition multimedia interface</i> – common interface for video and audio; its fast lines need ESD protection with very low capacitance."
+ },
+ {
+  "begriff": "CAN / RS-485",
+  "erklaerung": "Robuste Datenbusse für Fahrzeuge und Industrieanlagen; wegen langer Leitungen stets mit TVS-Dioden geschützt.",
+  "begriff_en": "CAN / RS-485",
+  "erklaerung_en": "Robust data buses for vehicles and industrial plants; because of their long cables they are always protected with TVS diodes.",
+  "auch": [
+   "CAN"
+  ],
+  "auch_en": [
+   "CAN"
+  ]
+ },
+ {
+  "begriff": "CD / DVD / Blu-ray",
+  "erklaerung": "Optische Datenträger; sie werden mit Laserdioden von 780 nm (CD), 650 nm (DVD) und 405 nm (Blu-ray) gelesen.",
+  "auch": [
+   "CD",
+   "DVD"
+  ],
+  "begriff_en": "CD / DVD / Blu-ray",
+  "erklaerung_en": "Optical discs; they are read with laser diodes of 780 nm (CD), 650 nm (DVD) and 405 nm (Blu-ray).",
+  "auch_en": [
+   "CD",
+   "DVD"
+  ]
+ },
+ {
+  "begriff": "CdTe / CIGS",
+  "erklaerung": "Dünnschicht-Halbleiter für Solarzellen: Cadmiumtellurid bzw. Kupfer-Indium-Gallium-Selenid.",
+  "auch": [
+   "CIGS",
+   "CdTe"
+  ],
+  "begriff_en": "CdTe / CIGS",
+  "erklaerung_en": "Thin-film semiconductors for solar cells: cadmium telluride and copper indium gallium selenide.",
+  "auch_en": [
+   "CIGS",
+   "CdTe"
+  ]
+ },
+ {
+  "begriff": "TO-Gehäuse",
+  "erklaerung": "Genormte Bauformen für Halbleiter (<i>transistor outline</i>), z. B. TO-18 für Laserdioden, TO-92 für kleine Transistoren, TO-220 für Leistungsbauteile.",
+  "auch": [
+   "TO",
+   "SOT",
+   "SOT23",
+   "DIP",
+   "SO"
+  ],
+  "begriff_en": "TO package",
+  "erklaerung_en": "Standard semiconductor packages (<i>transistor outline</i>), e.g. TO-18 for laser diodes, TO-92 for small transistors, TO-220 for power devices.",
+  "auch_en": [
+   "TO",
+   "SOT",
+   "SOT23",
+   "DIP",
+   "SO"
+  ]
+ },
+ {
+  "begriff": "AFC",
+  "erklaerung": "<i>Automatic Frequency Control</i> – automatische Scharfabstimmung, die einen Empfänger auf der Sendefrequenz hält.",
+  "begriff_en": "AFC",
+  "erklaerung_en": "<i>Automatic frequency control</i> – keeps a receiver tuned exactly to the transmitter frequency."
+ },
+ {
+  "begriff": "Sziklai-Paar",
+  "erklaerung": "Zwei Transistoren unterschiedlichen Typs (NPN und PNP), die zusammengeschaltet wie ein einziger Transistor mit sehr hoher Stromverstärkung wirken. Im Gegensatz zum Darlington braucht die Basis nur etwa 0,7 V statt 1,4 V.",
+  "auch": [
+   "Komplementär-Darlington"
+  ],
+  "begriff_en": "Sziklai pair",
+  "erklaerung_en": "Two transistors of opposite type (NPN and PNP) connected so that together they behave like a single transistor with very high current gain. Unlike a Darlington, the base needs only about 0.7 V instead of 1.4 V.",
+  "auch_en": [
+   "complementary Darlington"
+  ]
+ },
+ {
+  "begriff": "Abschnürspannung (U_P)",
+  "erklaerung": "Die Gate-Spannung, bei der sich der Kanal eines Sperrschicht-Feldeffekttransistors vollständig schließt und kein Strom mehr fließt. Englisch „pinch-off voltage“; typisch −1 V bis −6 V.",
+  "auch": [
+   "Pinch-off",
+   "U_GS(off)"
+  ],
+  "begriff_en": "Pinch-off voltage (U_P)",
+  "erklaerung_en": "The gate voltage at which the channel of a junction field-effect transistor closes completely and no current flows any more. Typically −1 V to −6 V.",
+  "auch_en": [
+   "pinch-off",
+   "U_GS(off)"
+  ]
+ },
+ {
+  "begriff": "Verarmungstyp / Anreicherungstyp",
+  "erklaerung": "Zwei Bauarten von Feldeffekttransistoren. Der Verarmungstyp (selbstleitend) führt ohne Steuerspannung bereits Strom und wird durch die Steuerspannung zugeschnürt – so arbeitet der JFET. Der Anreicherungstyp (selbstsperrend) sperrt ohne Steuerspannung und muss erst aufgesteuert werden – so arbeiten die üblichen MOSFETs.",
+  "auch": [
+   "selbstleitend",
+   "selbstsperrend",
+   "depletion",
+   "enhancement"
+  ],
+  "begriff_en": "Depletion type / enhancement type",
+  "erklaerung_en": "Two kinds of field-effect transistor. The depletion type (normally on) already conducts without a control voltage and is pinched off by it – this is how the JFET works. The enhancement type (normally off) blocks without a control voltage and must be turned on – this is how ordinary MOSFETs work.",
+  "auch_en": [
+   "normally on",
+   "normally off"
+  ]
+ },
+ {
+  "begriff": "IGBT",
+  "erklaerung": "Insulated Gate Bipolar Transistor, deutsch „Bipolartransistor mit isoliertem Gate“. Ein Leistungsschalter, der am Eingang wie ein MOSFET spannungsgesteuert ist und am Ausgang wie ein Bipolartransistor schaltet. Dadurch lassen sich hohe Spannungen (600 V bis über 6 kV) mit geringem Steueraufwand schalten.",
+  "auch": [
+   "Bipolartransistor mit isoliertem Gate"
+  ],
+  "begriff_en": "IGBT",
+  "erklaerung_en": "Insulated-gate bipolar transistor. A power switch whose input is voltage-controlled like a MOSFET while its output switches like a bipolar transistor. This allows high voltages (600 V to over 6 kV) to be switched with very little drive effort.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Tailstrom",
+  "erklaerung": "Der kleine Reststrom, der beim Abschalten eines IGBT noch kurz weiterfließt, weil die Ladungsträger in der Mittelschicht erst abgebaut werden müssen. Er erzeugt zusätzliche Abschaltverluste und begrenzt die mögliche Schaltfrequenz.",
+  "auch": [
+   "Schweifstrom",
+   "tail current"
+  ],
+  "begriff_en": "Tail current",
+  "erklaerung_en": "The small residual current that keeps flowing briefly when an IGBT turns off, because the charge carriers in the middle layer have to recombine first. It causes extra turn-off losses and limits the usable switching frequency.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Fototransistor",
+  "erklaerung": "Ein Transistor, dessen Basis-Kollektor-Sperrschicht als Fotodiode dient: Licht erzeugt den Basisstrom, der Transistor verstärkt ihn um das 100- bis 1000-fache. Dadurch liefert er deutlich mehr Strom als eine Fotodiode, reagiert aber langsamer.",
+  "auch": [
+   "Phototransistor"
+  ],
+  "begriff_en": "Phototransistor",
+  "erklaerung_en": "A transistor whose base–collector junction acts as a photodiode: light generates the base current, which the transistor amplifies 100- to 1000-fold. It therefore delivers much more current than a photodiode, but reacts more slowly.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Dunkelstrom",
+  "erklaerung": "Der kleine Strom, der in einem lichtempfindlichen Bauteil auch ohne Licht fließt – bei Fotodioden im Nanoampere-Bereich, bei Fototransistoren bis zu einigen hundert Nanoampere. Er begrenzt, wie schwache Lichtsignale noch erkannt werden können, und steigt mit der Temperatur.",
+  "auch": [
+   "I_D",
+   "dark current"
+  ],
+  "begriff_en": "Dark current",
+  "erklaerung_en": "The small current that flows in a light-sensitive component even without light – nanoamperes in photodiodes, up to a few hundred nanoamperes in phototransistors. It limits how weak a light signal can still be detected, and it rises with temperature.",
+  "auch_en": []
+ },
+ {
+  "begriff": "High-Side / Low-Side",
+  "erklaerung": "Zwei Einbaulagen eines Schalttransistors. Low-Side heißt: der Schalter sitzt zwischen Verbraucher und Minuspol – einfach anzusteuern. High-Side heißt: der Schalter sitzt zwischen Pluspol und Verbraucher, sodass der Verbraucher im ausgeschalteten Zustand spannungsfrei ist; dafür braucht die Ansteuerung einen P-Kanal-Typ oder eine höhere Steuerspannung.",
+  "auch": [
+   "Lastschalter",
+   "Load-Switch"
+  ],
+  "begriff_en": "High side / low side",
+  "erklaerung_en": "Two ways of placing a switching transistor. Low side means the switch sits between load and the negative rail – easy to drive. High side means it sits between the positive rail and the load, so the load is fully de-energised when off; this needs a P-channel type or a raised drive voltage.",
+  "auch_en": [
+   "load switch"
+  ]
+ },
+ {
+  "begriff": "P-Kanal / N-Kanal",
+  "erklaerung": "Die beiden Grundtypen des Feldeffekttransistors. Im N-Kanal-Typ tragen Elektronen den Strom, er schaltet mit positiver Gate-Spannung und leitet besser. Im P-Kanal-Typ tragen Löcher den Strom, er schaltet mit negativer Gate-Spannung und eignet sich dadurch als High-Side-Schalter, hat aber bei gleicher Größe etwa den zwei- bis dreifachen Einschaltwiderstand.",
+  "auch": [
+   "P-MOSFET",
+   "N-MOSFET"
+  ],
+  "begriff_en": "P-channel / N-channel",
+  "erklaerung_en": "The two basic types of field-effect transistor. In the N-channel type electrons carry the current; it switches with a positive gate voltage and conducts better. In the P-channel type holes carry the current; it switches with a negative gate voltage, which suits it to high-side switching, but for the same chip size its on-resistance is about two to three times higher.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Lichtschranke",
+  "erklaerung": "Eine Anordnung aus Lichtquelle (meist Infrarot-LED) und lichtempfindlichem Bauteil (meist Fototransistor). Wird der Lichtweg unterbrochen, bricht der Strom ein – so werden Gegenstände, Drehzahlen oder Endlagen berührungslos erkannt.",
+  "auch": [
+   "Gabellichtschranke",
+   "Reflexkoppler"
+  ],
+  "begriff_en": "Light barrier",
+  "erklaerung_en": "An arrangement of a light source (usually an infrared LED) and a light-sensitive component (usually a phototransistor). When the light path is interrupted the current collapses – this detects objects, rotation speeds or end positions without contact.",
+  "auch_en": [
+   "slotted optical switch",
+   "reflective sensor"
+  ]
+ },
+ {
+  "begriff": "JFET",
+  "erklaerung": "Junction Field-Effect Transistor, deutsch „Sperrschicht-Feldeffekttransistor“. Ein Feldeffekttransistor, dessen Gate nicht isoliert, sondern als gesperrte PN-Sperrschicht ausgeführt ist. Er leitet ohne Steuerspannung und wird durch eine negative Gate-Spannung zugeschnürt.",
+  "auch": [
+   "Sperrschicht-Feldeffekttransistor"
+  ],
+  "begriff_en": "JFET",
+  "erklaerung_en": "Junction field-effect transistor. A field-effect transistor whose gate is not insulated but formed by a reverse-biased PN junction. It conducts without a control voltage and is pinched off by a negative gate voltage.",
+  "auch_en": [
+   "junction field-effect transistor"
+  ]
+ },
+ {
+  "begriff": "MESFET / HEMT",
+  "erklaerung": "Zwei Hochfrequenz-Verwandte des JFET. Beim MESFET bildet ein Metall-Halbleiter-Übergang (Schottky-Kontakt) das Gate, beim HEMT („High Electron Mobility Transistor“) leiten Elektronen in einer besonders beweglichen dünnen Schicht. Beide arbeiten bis in den Gigahertz-Bereich, etwa in Satelliten- und Mobilfunkempfängern.",
+  "auch": [
+   "MESFET",
+   "HEMT"
+  ],
+  "begriff_en": "MESFET / HEMT",
+  "erklaerung_en": "Two high-frequency relatives of the JFET. In the MESFET a metal–semiconductor (Schottky) junction forms the gate; in the HEMT (high electron mobility transistor) electrons conduct in an especially mobile thin layer. Both work into the gigahertz range, for example in satellite and mobile-radio receivers.",
+  "auch_en": []
+ },
+ {
+  "begriff": "OP / OPV (Operationsverstärker)",
+  "erklaerung": "Ein Verstärker-Baustein mit zwei Eingängen und sehr hoher Verstärkung, dessen Verhalten erst durch die äußere Beschaltung festgelegt wird. Typen mit JFET-Eingang (z. B. TL071) haben einen besonders hohen Eingangswiderstand.",
+  "auch": [
+   "OP",
+   "OPV",
+   "OPs"
+  ],
+  "begriff_en": "Op-amp (operational amplifier)",
+  "erklaerung_en": "An amplifier block with two inputs and very high gain, whose behaviour is set by the external circuitry around it. Types with JFET inputs (e.g. TL071) offer a particularly high input resistance.",
+  "auch_en": [
+   "OP",
+   "op-amp",
+   "op-amps",
+   "OPs"
+  ]
+ },
+ {
+  "begriff": "DE / EN",
+  "erklaerung": "Die zweibuchstabigen Sprachkennungen nach ISO 639-1: „de“ für Deutsch, „en“ für Englisch. Sie stehen im Projekt in den Ordnernamen (app, app-en), in den Dateinamen der Doku und im Attribut lang jeder HTML-Seite.",
+  "auch": [
+   "de",
+   "en"
+  ],
+  "begriff_en": "DE / EN",
+  "erklaerung_en": "The two-letter language codes from ISO 639-1: “de” for German, “en” for English. In this project they appear in folder names (app, app-en), in the documentation file names and in the lang attribute of every HTML page.",
+  "auch_en": [
+   "de",
+   "en"
+  ]
+ },
+ {
+  "begriff": "Diac",
+  "erklaerung": "Ein symmetrisches Dreischichtbauelement ohne Steueranschluss, das bis zur Kippspannung (meist 32 V) sperrt und dann in beide Richtungen schlagartig durchbricht. Es liefert den Zündimpuls für Thyristor und Triac.",
+  "auch": [
+   "DB3",
+   "Zünddiode",
+   "Triggerdiode"
+  ],
+  "begriff_en": "Diac",
+  "erklaerung_en": "A symmetrical three-layer device without a control terminal. It blocks up to its breakover voltage (usually 32 V) and then breaks down abruptly in both directions, supplying the firing pulse for a thyristor or triac.",
+  "auch_en": [
+   "DB3",
+   "trigger diode"
+  ]
+ },
+ {
+  "begriff": "Phasenanschnittsteuerung",
+  "erklaerung": "Verfahren, die Leistung im Wechselstromnetz zu stellen: In jeder Halbwelle wird ein einstellbarer Winkel abgewartet und erst dann gezündet. Je später die Zündung, desto kleiner das genutzte Stück der Sinuskurve. Prinzip jedes Dimmers.",
+  "auch": [
+   "Anschnittsteuerung",
+   "Zündwinkel",
+   "Phasenanschnitt"
+  ],
+  "begriff_en": "Phase-angle control",
+  "erklaerung_en": "A way of setting power on the AC mains: in each half-wave an adjustable angle is awaited before firing. The later the firing, the smaller the piece of the sine wave that is used. The principle behind every dimmer.",
+  "auch_en": [
+   "firing angle",
+   "phase control"
+  ]
+ },
+ {
+  "begriff": "Haltestrom (I_H)",
+  "erklaerung": "Der kleinste Strom, bei dem ein gezündeter Thyristor oder Triac noch leitend bleibt. Fällt der Strom darunter – im Wechselstromnetz bei jedem Nulldurchgang –, löscht das Bauteil von selbst.",
+  "auch": [
+   "IH",
+   "Löschen"
+  ],
+  "begriff_en": "Holding current (I_H)",
+  "erklaerung_en": "The smallest current at which a fired thyristor or triac stays on. If the current falls below it – in the AC mains at every zero crossing – the device turns off by itself.",
+  "auch_en": [
+   "IH"
+  ]
+ },
+ {
+  "begriff": "Kippspannung (U_BO)",
+  "erklaerung": "Die Spannung, bei der ein Diac oder Thyristor von selbst in den leitenden Zustand kippt (englisch breakover voltage). Beim Diac bricht die Spannung dabei um einige Volt ein – dieser „Rückschlag“ erzeugt den kräftigen Zündimpuls.",
+  "auch": [
+   "UBO",
+   "Breakover",
+   "Rückschlag",
+   "Breakback"
+  ],
+  "begriff_en": "Breakover voltage (U_BO)",
+  "erklaerung_en": "The voltage at which a diac or thyristor tips into the conducting state by itself. In a diac the voltage then collapses by a few volts – this “breakback” produces the strong firing pulse.",
+  "auch_en": [
+   "UBO",
+   "breakback"
+  ]
+ },
+ {
+  "begriff": "Snubber",
+  "erklaerung": "Ein RC-Glied (typisch 100 Ω mit 100 nF) parallel zu einem Thyristor oder Triac. Es begrenzt die Spannungssteilheit du/dt und verhindert, dass das Bauteil durch eine steile Flanke ungewollt zündet – vor allem bei induktiven Lasten.",
+  "auch": [
+   "Beschaltung",
+   "dudt",
+   "du/dt"
+  ],
+  "begriff_en": "Snubber",
+  "erklaerung_en": "An RC network (typically 100 Ω with 100 nF) in parallel with a thyristor or triac. It limits the rate of voltage rise du/dt and prevents the device from firing unintentionally on a steep edge – above all with inductive loads.",
+  "auch_en": [
+   "du/dt"
+  ]
+ },
+ {
+  "begriff": "Kommutieren",
+  "erklaerung": "Der Übergang des Stroms von einem Zweig auf einen anderen, zum Beispiel beim Nulldurchgang im Triac. Bei induktiver Last sind Strom und Spannung gegeneinander verschoben; dann liegt beim Stromnulldurchgang schon wieder Spannung an – deshalb der Snubber.",
+  "auch": [
+   "Stromübergabe"
+  ],
+  "begriff_en": "Commutation",
+  "erklaerung_en": "The handover of current from one branch to another, for example at the zero crossing in a triac. With an inductive load, current and voltage are shifted against each other, so voltage is already present again at the current zero – hence the snubber.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Zündquadrant",
+  "erklaerung": "Einer der vier Fälle aus den Polaritäten von MT2 und Gate beim Triac. In den Quadranten I und III (Gate wie MT2 gepolt) ist der nötige Zündstrom am kleinsten, in Quadrant IV am größten.",
+  "auch": [
+   "Quadrant",
+   "MT1",
+   "MT2",
+   "A1",
+   "A2",
+   "IV",
+   "I",
+   "III"
+  ],
+  "begriff_en": "Firing quadrant",
+  "erklaerung_en": "One of the four cases formed by the polarities of MT2 and the gate in a triac. In quadrants I and III (gate with the same polarity as MT2) the required trigger current is smallest, in quadrant IV the largest.",
+  "auch_en": [
+   "quadrant",
+   "MT1",
+   "MT2",
+   "A1",
+   "A2",
+   "IV",
+   "I",
+   "III"
+  ]
+ },
+ {
+  "begriff": "Freiwerdezeit (t_q)",
+  "erklaerung": "Die Zeit, die ein Thyristor nach dem Löschen braucht, bis er wieder Spannung sperren kann. Wird sie unterschritten, zündet er ungewollt erneut. Typisch 15 bis 400 Mikrosekunden.",
+  "auch": [
+   "tq"
+  ],
+  "begriff_en": "Turn-off time (t_q)",
+  "erklaerung_en": "The time a thyristor needs after turning off before it can block voltage again. If it is not respected, the device fires again unintentionally. Typically 15 to 400 microseconds.",
+  "auch_en": [
+   "tq"
+  ]
+ },
+ {
+  "begriff": "Scheibenzelle",
+  "erklaerung": "Bauform großer Leistungshalbleiter: Der Siliziumchip wird zwischen zwei Kupferscheiben gepresst statt gelötet (englisch press pack). So lassen sich Ströme von mehreren Kiloampere und beidseitige Kühlung erreichen.",
+  "auch": [
+   "Press-Pack",
+   "press pack"
+  ],
+  "begriff_en": "Press-pack",
+  "erklaerung_en": "A package style for large power semiconductors: the silicon wafer is clamped between two copper discs instead of being soldered. This allows currents of several kiloamps and cooling from both sides.",
+  "auch_en": [
+   "disc cell"
+  ]
+ },
+ {
+  "begriff": "Crowbar",
+  "erklaerung": "Eine Schutzschaltung, die bei Überspannung einen Thyristor zündet und die Versorgung damit absichtlich kurzschließt, bis die Sicherung auslöst. Der Name kommt vom Brecheisen, das man früher über die Klemmen legte.",
+  "auch": [
+   "Überspannungsschutz"
+  ],
+  "begriff_en": "Crowbar",
+  "erklaerung_en": "A protection circuit that fires a thyristor on overvoltage and thus deliberately shorts the supply until the fuse blows. The name comes from the crowbar that used to be laid across the terminals.",
+  "auch_en": []
+ },
+ {
+  "begriff": "HGÜ",
+  "erklaerung": "Hochspannungs-Gleichstromübertragung: Strom wird für lange Strecken in Gleichstrom umgewandelt, weil dort weniger Verluste entstehen. Die Umrichter arbeiten mit vielen in Reihe geschalteten Thyristor-Scheibenzellen.",
+  "auch": [
+   "Hochspannungs-Gleichstromübertragung"
+  ],
+  "begriff_en": "HVDC",
+  "erklaerung_en": "High-voltage direct current transmission: for long distances the power is converted to direct current, where losses are lower. The converters use many thyristor press-packs in series.",
+  "auch_en": [
+   "high-voltage direct current"
+  ]
+ },
+ {
+  "begriff": "Quadrac",
+  "erklaerung": "Ein Triac und ein Diac in einem gemeinsamen Gehäuse – ein kompletter Wechselstromschalter für Dimmer, der nur noch ein RC-Glied braucht.",
+  "auch": [],
+  "begriff_en": "Quadrac",
+  "erklaerung_en": "A triac and a diac in one package – a complete AC switch for dimmers that needs only an RC network around it.",
+  "auch_en": []
+ },
+ {
+  "begriff": "SCR",
+  "erklaerung": "Silicon Controlled Rectifier – die englische Bezeichnung für den Thyristor, wörtlich „gesteuerter Silizium-Gleichrichter“.",
+  "auch": [],
+  "begriff_en": "SCR",
+  "erklaerung_en": "Silicon controlled rectifier – the common English name for the thyristor.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Effektivwert (RMS)",
+  "erklaerung": "Der Wert einer Wechselspannung, der an einem Widerstand dieselbe Wärme erzeugt wie eine gleich große Gleichspannung. Beim Sinus ist er der Scheitelwert geteilt durch √2 – aus 325 V Scheitelwert werden so die bekannten 230 V. Englisch „root mean square“, abgekürzt RMS.",
+  "auch": [
+   "RMS",
+   "eff",
+   "Scheitelwert"
+  ],
+  "begriff_en": "RMS value",
+  "erklaerung_en": "The value of an alternating voltage that produces the same heat in a resistor as an equal direct voltage. For a sine it is the peak value divided by √2 – a peak of 325 V gives the familiar 230 V. RMS stands for root mean square.",
+  "auch_en": [
+   "RMS",
+   "peak value"
+  ]
+ },
+ {
+  "begriff": "Komparator",
+  "erklaerung": "Eine Schaltung, die zwei Spannungen vergleicht und am Ausgang nur „größer“ oder „kleiner“ meldet – also voll ein oder voll aus. Im Timer NE555 stecken zwei davon.",
+  "auch": [
+   "Vergleicher"
+  ],
+  "begriff_en": "Comparator",
+  "erklaerung_en": "A circuit that compares two voltages and reports only “greater” or “smaller” at its output – fully on or fully off. The NE555 timer contains two of them.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Flipflop",
+  "erklaerung": "Eine Schaltung mit zwei stabilen Zuständen, die sich merkt, welcher zuletzt gesetzt wurde – der kleinste Speicher der Digitaltechnik.",
+  "auch": [
+   "Kippstufe"
+  ],
+  "begriff_en": "Flip-flop",
+  "erklaerung_en": "A circuit with two stable states that remembers which was set last – the smallest memory element in digital electronics.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Astabile Kippstufe / Monoflop",
+  "erklaerung": "Zwei Grundschaltungen mit Kippverhalten: Die astabile Kippstufe (Multivibrator) wechselt dauernd selbsttätig zwischen beiden Zuständen und erzeugt so einen Takt. Das Monoflop kippt auf einen Anstoß hin für eine festgelegte Zeit und fällt dann von selbst zurück.",
+  "auch": [
+   "Multivibrator",
+   "astabil",
+   "monostabil",
+   "Monoflop"
+  ],
+  "begriff_en": "Astable / monostable multivibrator",
+  "erklaerung_en": "Two basic switching circuits: the astable multivibrator keeps flipping between its two states by itself and so produces a clock. The monostable (one-shot) flips for a set time when triggered and then falls back on its own.",
+  "auch_en": [
+   "astable",
+   "monostable",
+   "one-shot"
+  ]
+ },
+ {
+  "begriff": "Tastverhältnis",
+  "erklaerung": "Der Anteil der Zeit, in der ein Rechtecksignal auf „high“ liegt, bezogen auf eine ganze Periode. 50 % bedeutet gleich lange Ein- und Auszeiten. Englisch „duty cycle“.",
+  "auch": [
+   "Duty",
+   "cycle"
+  ],
+  "begriff_en": "Duty cycle",
+  "erklaerung_en": "The share of a period during which a square-wave signal is high. 50 % means equally long on and off times.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Bandgap-Referenz",
+  "erklaerung": "Eine Schaltung, die aus den Eigenschaften des Siliziums selbst eine sehr stabile Spannung von etwa 1,25 V erzeugt – sie ändert sich kaum mit Temperatur und Betriebsspannung. Sie ist das Maß, gegen das Spannungsregler regeln.",
+  "auch": [
+   "Bandgap",
+   "Referenzspannung"
+  ],
+  "begriff_en": "Bandgap reference",
+  "erklaerung_en": "A circuit that derives a very stable voltage of about 1.25 V from the properties of silicon itself – it barely changes with temperature or supply voltage. It is the yardstick a voltage regulator regulates against.",
+  "auch_en": [
+   "bandgap",
+   "reference voltage"
+  ]
+ },
+ {
+  "begriff": "LDO",
+  "erklaerung": "Low Dropout: ein Linearregler, der schon bei wenigen Zehntelvolt Unterschied zwischen Eingang und Ausgang arbeitet, statt der üblichen zwei Volt. Wichtig bei Batteriebetrieb.",
+  "auch": [
+   "Low Dropout"
+  ],
+  "begriff_en": "LDO",
+  "erklaerung_en": "Low dropout: a linear regulator that works with only a few tenths of a volt between input and output instead of the usual two volts. Important in battery-powered equipment.",
+  "auch_en": [
+   "low dropout"
+  ]
+ },
+ {
+  "begriff": "Dropout-Spannung",
+  "erklaerung": "Der kleinste Unterschied zwischen Eingangs- und Ausgangsspannung, den ein Spannungsregler zum Regeln braucht. Darunter bricht die Ausgangsspannung ein und folgt dem Eingang.",
+  "auch": [
+   "Dropout"
+  ],
+  "begriff_en": "Dropout voltage",
+  "erklaerung_en": "The smallest difference between input and output voltage that a regulator needs in order to regulate. Below it the output collapses and follows the input.",
+  "auch_en": [
+   "dropout"
+  ]
+ },
+ {
+  "begriff": "Anstiegsrate (Slew Rate)",
+  "erklaerung": "Wie schnell sich der Ausgang eines Verstärkers höchstens ändern kann, angegeben in Volt je Mikrosekunde. Eine kleine Anstiegsrate verzerrt schnelle Signale.",
+  "auch": [
+   "Slew",
+   "Rate",
+   "SR"
+  ],
+  "begriff_en": "Slew rate",
+  "erklaerung_en": "How fast the output of an amplifier can change at most, given in volts per microsecond. A low slew rate distorts fast signals.",
+  "auch_en": [
+   "SR"
+  ]
+ },
+ {
+  "begriff": "Verstärkungs-Bandbreite-Produkt (GBP)",
+  "erklaerung": "Verstärkung mal Bandbreite ist bei einem Operationsverstärker konstant. Ein Baustein mit 1 MHz schafft bei zehnfacher Verstärkung nur noch 100 kHz.",
+  "auch": [
+   "GBP",
+   "Bandbreite"
+  ],
+  "begriff_en": "Gain-bandwidth product (GBP)",
+  "erklaerung_en": "For an operational amplifier, gain times bandwidth is constant. A device rated 1 MHz manages only 100 kHz at a gain of ten.",
+  "auch_en": [
+   "GBP",
+   "bandwidth"
+  ]
+ },
+ {
+  "begriff": "Rail-to-Rail",
+  "erklaerung": "Eigenschaft eines Verstärkers, dessen Ausgang (und oft auch Eingang) fast bis an beide Versorgungsspannungen heranreicht. Übliche Typen lassen ein bis zwei Volt Abstand.",
+  "auch": [],
+  "begriff_en": "Rail-to-rail",
+  "erklaerung_en": "A property of an amplifier whose output (and often input) reaches almost to both supply rails. Ordinary types leave one to two volts of margin.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Gegenkopplung",
+  "erklaerung": "Ein Teil des Ausgangssignals wird dem Eingang entgegengesetzt zugeführt. Dadurch bestimmt nicht mehr die riesige Leerlaufverstärkung das Verhalten, sondern die äußere Beschaltung – die Grundlage fast jeder Verstärkerschaltung.",
+  "auch": [
+   "Rückkopplung",
+   "Mitkopplung"
+  ],
+  "begriff_en": "Negative feedback",
+  "erklaerung_en": "Part of the output is fed back to the input in opposition. The behaviour is then set by the external circuitry instead of the huge open-loop gain – the basis of almost every amplifier circuit.",
+  "auch_en": [
+   "feedback"
+  ]
+ },
+ {
+  "begriff": "Offsetspannung",
+  "erklaerung": "Die kleine Spannung, die an den Eingängen eines Operationsverstärkers nötig ist, damit sein Ausgang wirklich null wird – Folge unvermeidlicher Fertigungsunterschiede. Typisch einige Millivolt.",
+  "auch": [
+   "Offset",
+   "Uos"
+  ],
+  "begriff_en": "Offset voltage",
+  "erklaerung_en": "The small voltage needed at the inputs of an op-amp to make its output truly zero – a consequence of unavoidable manufacturing differences. Typically a few millivolts.",
+  "auch_en": [
+   "offset"
+  ]
+ },
+ {
+  "begriff": "Wirkungsgrad",
+  "erklaerung": "Das Verhältnis von nutzbar abgegebener zu aufgenommener Leistung. Ein Linearregler erreicht nur U_aus/U_ein, ein Schaltregler 85 bis 95 %.",
+  "auch": [
+   "η",
+   "Eta"
+  ],
+  "begriff_en": "Efficiency",
+  "erklaerung_en": "The ratio of usable output power to input power. A linear regulator only reaches U_out/U_in, a switching regulator 85 to 95 %.",
+  "auch_en": [
+   "η"
+  ]
+ },
+ {
+  "begriff": "Schmitt-Trigger",
+  "erklaerung": "Eine Schaltschwelle mit Hysterese: Der Umschaltpunkt beim Steigen liegt höher als beim Fallen. Dadurch kippt der Ausgang auch bei verrauschten Signalen sauber einmal statt mehrfach.",
+  "auch": [
+   "Hysterese"
+  ],
+  "begriff_en": "Schmitt trigger",
+  "erklaerung_en": "A switching threshold with hysteresis: the trip point going up is higher than coming down. The output therefore switches once cleanly even with a noisy signal.",
+  "auch_en": [
+   "hysteresis"
+  ]
+ },
+ {
+  "begriff": "IN / GND / OUT",
+  "erklaerung": "Die englischen Beschriftungen der drei Anschlüsse eines Festspannungsreglers: Eingang (in), Masse (ground) und Ausgang (out).",
+  "auch": [
+   "IN",
+   "GND",
+   "OUT"
+  ],
+  "begriff_en": "IN / GND / OUT",
+  "erklaerung_en": "The labels of the three pins of a fixed voltage regulator: input, ground and output.",
+  "auch_en": [
+   "IN",
+   "GND",
+   "OUT"
+  ]
+ },
+ {
+  "begriff": "AD-/DA-Wandler (ADC/DAC)",
+  "erklaerung": "Analog-Digital-Wandler (AD) übersetzen eine Spannung in eine Zahl, Digital-Analog-Wandler (DA) eine Zahl zurück in eine Spannung. Die Auflösung in Bit gibt an, in wie viele Stufen der Bereich geteilt wird: 10 Bit sind 1024 Stufen.",
+  "auch": [
+   "AD",
+   "DA",
+   "ADC",
+   "DAC",
+   "A/D",
+   "D/A"
+  ],
+  "begriff_en": "A/D and D/A converter (ADC/DAC)",
+  "erklaerung_en": "An analogue-to-digital converter turns a voltage into a number, a digital-to-analogue converter turns a number back into a voltage. The resolution in bits says into how many steps the range is divided: 10 bits are 1024 steps.",
+  "auch_en": [
+   "ADC",
+   "DAC",
+   "A/D",
+   "D/A",
+   "AD",
+   "DA"
+  ]
+ },
+ {
+  "begriff": "Tiefsetzsteller (Buck-Wandler)",
+  "erklaerung": "Ein Schaltregler, der eine Gleichspannung verlustarm herabsetzt: Ein Transistor schaltet die Eingangsspannung schnell ein und aus, Drossel und Kondensator glätten das Ergebnis. Die Ausgangsspannung ist ungefähr Tastverhältnis mal Eingangsspannung.",
+  "auch": [
+   "Buck",
+   "Step-down",
+   "Abwärtswandler",
+   "Schaltregler"
+  ],
+  "begriff_en": "Buck converter (step-down)",
+  "erklaerung_en": "A switching regulator that lowers a DC voltage with little loss: a transistor switches the input on and off quickly, an inductor and a capacitor smooth the result. The output is roughly duty cycle times input voltage.",
+  "auch_en": [
+   "buck",
+   "step-down",
+   "switching regulator"
+  ]
+ },
+ {
+  "begriff": "Querstrom (Shoot-through)",
+  "erklaerung": "Ein Kurzschluss in einer Brückenschaltung, wenn der obere und der untere Schalter derselben Seite gleichzeitig leiten. Er zerstört die Transistoren in Mikrosekunden; Treiber halten deshalb eine kurze Totzeit ein.",
+  "auch": [
+   "Shoot-through",
+   "Totzeit",
+   "Brückenkurzschluss"
+  ],
+  "begriff_en": "Shoot-through",
+  "erklaerung_en": "A short circuit in a bridge when the upper and lower switch of the same side conduct at once. It destroys the transistors within microseconds, so drivers keep a short dead time.",
+  "auch_en": [
+   "dead time"
+  ]
+ },
+ {
+  "begriff": "Quantisierung",
+  "erklaerung": "Das Runden einer stufenlosen Spannung auf die nächste der festen Stufen eines AD-Wandlers. Der dabei entstehende Fehler beträgt höchstens eine halbe Stufe und wird mit mehr Bits kleiner.",
+  "auch": [
+   "Quantisierungsfehler",
+   "Auflösung"
+  ],
+  "begriff_en": "Quantisation",
+  "erklaerung_en": "Rounding a continuous voltage to the nearest of the fixed steps of an A/D converter. The resulting error is at most half a step and gets smaller with more bits.",
+  "auch_en": [
+   "quantisation error",
+   "resolution"
+  ]
+ },
+ {
+  "begriff": "Abtastrate",
+  "erklaerung": "Wie oft ein AD-Wandler je Sekunde einen Messwert nimmt. Nach dem Abtasttheorem muss sie mehr als doppelt so hoch sein wie die höchste Frequenz im Signal – CD-Audio tastet deshalb mit 44,1 kHz ab.",
+  "auch": [
+   "Abtastfrequenz",
+   "Samplerate",
+   "Abtasttheorem",
+   "Nyquist"
+  ],
+  "begriff_en": "Sampling rate",
+  "erklaerung_en": "How many readings per second an A/D converter takes. By the sampling theorem it has to be more than twice the highest frequency in the signal – which is why CD audio samples at 44.1 kHz.",
+  "auch_en": [
+   "sample rate",
+   "Nyquist"
+  ]
+ },
+ {
+  "begriff": "Bit / LSB / MSB",
+  "erklaerung": "Ein Bit ist die kleinste Informationseinheit, 0 oder 1. Das LSB (least significant bit) ist das niederwertigste, das MSB (most significant bit) das höchstwertige Bit einer Zahl. Bei einem Wandler entspricht ein LSB der kleinsten Spannungsstufe.",
+  "auch": [
+   "Bit",
+   "LSB",
+   "MSB",
+   "Byte"
+  ],
+  "begriff_en": "Bit / LSB / MSB",
+  "erklaerung_en": "A bit is the smallest unit of information, 0 or 1. The LSB (least significant bit) is the lowest-value bit and the MSB the highest-value bit of a number. In a converter one LSB corresponds to the smallest voltage step.",
+  "auch_en": [
+   "bit",
+   "LSB",
+   "MSB",
+   "byte"
+  ]
+ },
+ {
+  "begriff": "R-2R-Netzwerk",
+  "erklaerung": "Ein Digital-Analog-Wandler aus nur zwei Widerstandswerten (R und 2R) als Leiter. Jedes Bit schaltet einen Zweig zu; die Ausgangsspannung ist genau proportional zur eingestellten Zahl.",
+  "auch": [
+   "R2R"
+  ],
+  "begriff_en": "R-2R ladder",
+  "erklaerung_en": "A digital-to-analogue converter made from just two resistor values (R and 2R) arranged as a ladder. Each bit switches a branch in; the output voltage is exactly proportional to the number set.",
+  "auch_en": [
+   "R2R"
+  ]
+ },
+ {
+  "begriff": "Zobel-Glied",
+  "erklaerung": "Ein RC-Glied (oft 10 Ω mit 47 nF) parallel zum Lautsprecherausgang eines Verstärkers. Es hält die Last bei hohen Frequenzen ohmsch und verhindert, dass der Verstärker schwingt.",
+  "auch": [
+   "Boucherot-Glied",
+   "Zobel"
+  ],
+  "begriff_en": "Zobel network",
+  "erklaerung_en": "An RC network (often 10 Ω with 47 nF) across the loudspeaker output of an amplifier. It keeps the load resistive at high frequencies and stops the amplifier from oscillating.",
+  "auch_en": [
+   "Boucherot cell",
+   "Zobel"
+  ]
+ },
+ {
+  "begriff": "Übersteuerung (Clipping)",
+  "erklaerung": "Wird ein Verstärker stärker ausgesteuert, als seine Versorgung zulässt, schneidet er die Spitzen der Welle ab. Das klingt verzerrt und kann Hochtöner beschädigen.",
+  "auch": [
+   "Clipping",
+   "Begrenzung",
+   "Verzerrung"
+  ],
+  "begriff_en": "Clipping",
+  "erklaerung_en": "If an amplifier is driven harder than its supply allows, it cuts off the peaks of the wave. That sounds distorted and can damage tweeters.",
+  "auch_en": [
+   "overdrive",
+   "distortion"
+  ]
+ },
+ {
+  "begriff": "Wahrheitstabelle",
+  "erklaerung": "Eine Tabelle, die für jede Kombination der Eingänge einer Logikschaltung angibt, welcher Ausgang entsteht. Sie beschreibt ein Gatter vollständig.",
+  "auch": [
+   "Funktionstabelle"
+  ],
+  "begriff_en": "Truth table",
+  "erklaerung_en": "A table that lists the output of a logic circuit for every combination of its inputs. It describes a gate completely.",
+  "auch_en": [
+   "function table"
+  ]
+ },
+ {
+  "begriff": "TTL / CMOS-Pegel",
+  "erklaerung": "Die Spannungsbereiche, die eine Logikschaltung als 0 (low) oder 1 (high) erkennt. Bei 5-V-TTL gilt unter 0,8 V als low und über 2 V als high; CMOS-Bausteine arbeiten mit Anteilen ihrer Betriebsspannung, etwa unter 30 % low und über 70 % high.",
+  "auch": [
+   "TTL",
+   "Logikpegel",
+   "High",
+   "Low"
+  ],
+  "begriff_en": "TTL / CMOS levels",
+  "erklaerung_en": "The voltage ranges a logic circuit recognises as 0 (low) or 1 (high). For 5 V TTL, below 0.8 V is low and above 2 V is high; CMOS devices work with fractions of their supply, for example below 30 % low and above 70 % high.",
+  "auch_en": [
+   "TTL",
+   "logic level",
+   "high",
+   "low"
+  ]
+ },
+ {
+  "begriff": "Schieberegister",
+  "erklaerung": "Eine Kette von Flipflops, in der jeder Takt alle gespeicherten Bits um eine Stelle weiterschiebt. So lassen sich mit wenigen Leitungen viele Ausgänge ansteuern oder serielle Daten in parallele wandeln.",
+  "auch": [
+   "Shift-Register",
+   "74HC595",
+   "seriell",
+   "parallel"
+  ],
+  "begriff_en": "Shift register",
+  "erklaerung_en": "A chain of flip-flops in which every clock pulse moves all stored bits on by one place. It drives many outputs from a few wires or turns serial data into parallel data.",
+  "auch_en": [
+   "74HC595",
+   "serial",
+   "parallel"
+  ]
+ },
+ {
+  "begriff": "Takt",
+  "erklaerung": "Ein regelmäßiges Rechtecksignal, das digitale Schaltungen im Gleichschritt arbeiten lässt: Bei jeder Taktflanke übernehmen Flipflops, Zähler und Prozessoren ihren nächsten Zustand.",
+  "auch": [
+   "Taktsignal",
+   "Clock",
+   "Taktflanke",
+   "Flanke"
+  ],
+  "begriff_en": "Clock",
+  "erklaerung_en": "A regular square-wave signal that keeps digital circuits in step: on every clock edge, flip-flops, counters and processors take on their next state.",
+  "auch_en": [
+   "clock signal",
+   "clock edge",
+   "edge"
+  ]
+ },
+ {
+  "begriff": "GPIO",
+  "erklaerung": "General Purpose Input/Output: ein Pin eines Mikrocontrollers, den das Programm wahlweise als Eingang (lesen) oder Ausgang (schalten) benutzt. Jeder Pin verträgt nur wenige Milliampere, typisch 20 mA.",
+  "auch": [
+   "Pin",
+   "Ein-/Ausgang",
+   "Port"
+  ],
+  "begriff_en": "GPIO",
+  "erklaerung_en": "General purpose input/output: a microcontroller pin that the program uses either as an input (read) or an output (switch). Each pin only tolerates a few milliamps, typically 20 mA.",
+  "auch_en": [
+   "pin",
+   "port"
+  ]
+ },
+ {
+  "begriff": "Flash-Speicher",
+  "erklaerung": "Ein nichtflüchtiger Speicher, der seinen Inhalt ohne Strom behält. Im Mikrocontroller steht dort das Programm; er lässt sich elektrisch löschen und neu beschreiben.",
+  "auch": [
+   "Flash",
+   "EEPROM",
+   "Programmspeicher"
+  ],
+  "begriff_en": "Flash memory",
+  "erklaerung_en": "Non-volatile memory that keeps its contents without power. In a microcontroller it holds the program; it can be erased and rewritten electrically.",
+  "auch_en": [
+   "flash",
+   "EEPROM",
+   "program memory"
+  ]
+ },
+ {
+  "begriff": "Anschlussbezeichnungen digitaler Bausteine",
+  "erklaerung": "Kurznamen der Pins in Datenblättern: CLK/CP Takteingang, MR Master Reset (Rücksetzen), CO Carry Out (Übertrag), Q0…Q9 Ausgänge, SER serieller Dateneingang, SRCLK/SHCP Schiebetakt, RCLK/STCP Speichertakt, SRCLR Löschen, OE Output Enable (Ausgänge freigeben), C1/1D Takt- und Dateneingang nach DIN, IN1/IN2 und DIR Steuereingänge eines Motortreibers, SW Schaltknoten eines Schaltreglers, REF Referenzeingang, K/A (KA) Kathode und Anode, U_OH/U_OL Ausgangsspannung bei High bzw. Low. Bei Schrittmotortreibern: STEP Schrittimpuls, MS1…MS3 Mikroschritt-Wahl, VMOT Motorversorgung; H1…H3 sind die Hall-Sensoren eines BLDC-Motors. Bei Sensormodulen: VCC Versorgung, AOUT bzw. DOUT analoger bzw. digitaler Ausgang, DT Datenleitung (beim Drehgeber das Signal B); B_RP ist beim Hall-Schalter der Abfallpunkt (release point).",
+  "auch": [
+   "CLK",
+   "CP",
+   "MR",
+   "CO",
+   "Q0",
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7",
+   "Q8",
+   "Q9",
+   "SER",
+   "SRCLK",
+   "SHCP",
+   "RCLK",
+   "STCP",
+   "SRCLR",
+   "OE",
+   "C1",
+   "IN1",
+   "IN2",
+   "DIR",
+   "SW",
+   "REF",
+   "KA",
+   "OH",
+   "OL",
+   "STEP",
+   "MS1",
+   "MS2",
+   "MS3",
+   "VMOT",
+   "MOT",
+   "H1",
+   "H2",
+   "H3",
+   "AOUT",
+   "DOUT",
+   "DT",
+   "VCC",
+   "RP",
+   "ENC",
+   "C2",
+   "C3"
+  ],
+  "begriff_en": "Pin names of digital devices",
+  "erklaerung_en": "Short pin names in datasheets: CLK/CP clock input, MR master reset, CO carry out, Q0…Q9 outputs, SER serial data input, SRCLK/SHCP shift clock, RCLK/STCP storage (latch) clock, SRCLR clear, OE output enable, C1/1D clock and data input in IEC notation, IN1/IN2 and DIR control inputs of a motor driver, SW switching node of a switching regulator, REF reference input, K/A (KA) cathode and anode, U_OH/U_OL output voltage at high and low. For stepper drivers: STEP step pulse, MS1…MS3 microstep selection, VMOT motor supply; H1…H3 are the Hall sensors of a BLDC motor. On sensor modules: VCC supply, AOUT/DOUT analogue/digital output, DT data line (signal B on a rotary encoder); B_RP is the release point of a Hall switch.",
+  "auch_en": [
+   "CLK",
+   "CP",
+   "MR",
+   "CO",
+   "Q0",
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7",
+   "Q8",
+   "Q9",
+   "SER",
+   "SRCLK",
+   "SHCP",
+   "RCLK",
+   "STCP",
+   "SRCLR",
+   "OE",
+   "C1",
+   "IN1",
+   "IN2",
+   "DIR",
+   "SW",
+   "REF",
+   "KA",
+   "OH",
+   "OL",
+   "STEP",
+   "MS1",
+   "MS2",
+   "MS3",
+   "VMOT",
+   "MOT",
+   "H1",
+   "H2",
+   "H3",
+   "AOUT",
+   "DOUT",
+   "DT",
+   "VCC",
+   "RP",
+   "ENC",
+   "C2",
+   "C3"
+  ]
+ },
+ {
+  "begriff": "Logikfunktionen (UND, ODER, NICHT …)",
+  "erklaerung": "Die Grundverknüpfungen der Digitaltechnik: UND (AND) ist nur 1, wenn alle Eingänge 1 sind; ODER (OR), wenn mindestens einer 1 ist; NICHT (NOT) kehrt um; NAND und NOR sind UND bzw. ODER mit umgekehrtem Ausgang; XOR (exklusives ODER) ist 1, wenn die Eingänge verschieden sind. HIGH und LOW sind die beiden Pegel 1 und 0.",
+  "auch": [
+   "UND",
+   "ODER",
+   "NICHT",
+   "AND",
+   "OR",
+   "NOT",
+   "NAND",
+   "NOR",
+   "XOR",
+   "HIGH",
+   "LOW"
+  ],
+  "begriff_en": "Logic functions (AND, OR, NOT …)",
+  "erklaerung_en": "The basic operations of digital electronics: AND is 1 only if all inputs are 1; OR if at least one is 1; NOT inverts; NAND and NOR are AND and OR with an inverted output; XOR (exclusive OR) is 1 if the inputs differ. HIGH and LOW are the two levels 1 and 0.",
+  "auch_en": [
+   "AND",
+   "OR",
+   "NOT",
+   "NAND",
+   "NOR",
+   "XOR",
+   "HIGH",
+   "LOW"
+  ]
+ },
+ {
+  "begriff": "JK-Flipflop",
+  "erklaerung": "Ein getaktetes Flipflop mit zwei Eingängen J (setzen) und K (rücksetzen); sind beide 1, kippt der Ausgang bei jedem Takt um. Grundbaustein vieler Zähler.",
+  "auch": [
+   "JK"
+  ],
+  "begriff_en": "JK flip-flop",
+  "erklaerung_en": "A clocked flip-flop with two inputs, J (set) and K (reset); if both are 1, the output toggles on every clock. A basic building block of many counters.",
+  "auch_en": [
+   "JK"
+  ]
+ },
+ {
+  "begriff": "CPU / MCU",
+  "erklaerung": "Central Processing Unit: das Rechenwerk, das Befehle ausführt. Eine MCU (Microcontroller Unit) vereint CPU, Speicher und Ein-/Ausgänge auf einem Chip.",
+  "auch": [
+   "CPU",
+   "MCU",
+   "Prozessor"
+  ],
+  "begriff_en": "CPU / MCU",
+  "erklaerung_en": "Central processing unit: the part that executes instructions. An MCU (microcontroller unit) combines a CPU, memory and inputs/outputs on one chip.",
+  "auch_en": [
+   "CPU",
+   "MCU",
+   "processor"
+  ]
+ },
+ {
+  "begriff": "RAM / SRAM",
+  "erklaerung": "Random Access Memory: Arbeitsspeicher, der seinen Inhalt ohne Strom verliert. SRAM (statisches RAM) speichert jedes Bit in einem Flipflop und braucht keine Auffrischung – so ist er in Mikrocontrollern gebaut. Größen werden in KB oder MB angegeben.",
+  "auch": [
+   "RAM",
+   "SRAM",
+   "KB",
+   "MB",
+   "Arbeitsspeicher"
+  ],
+  "begriff_en": "RAM / SRAM",
+  "erklaerung_en": "Random access memory: working memory that loses its contents without power. SRAM (static RAM) stores each bit in a flip-flop and needs no refresh – that is how it is built in microcontrollers. Sizes are given in KB or MB.",
+  "auch_en": [
+   "RAM",
+   "SRAM",
+   "KB",
+   "MB"
+  ]
+ },
+ {
+  "begriff": "SPI / UART",
+  "erklaerung": "Zwei serielle Schnittstellen: SPI (Serial Peripheral Interface) überträgt mit Takt (SCK), Datenleitung (MOSI) und Auswahlleitung, schnell und einfach – ideal für Schieberegister und Wandler. UART (Universal Asynchronous Receiver/Transmitter) überträgt ohne Taktleitung mit vereinbarter Geschwindigkeit, etwa zum PC.",
+  "auch": [
+   "SPI",
+   "UART",
+   "SCK",
+   "MOSI",
+   "seriell"
+  ],
+  "begriff_en": "SPI / UART",
+  "erklaerung_en": "Two serial interfaces: SPI (serial peripheral interface) sends with a clock (SCK), a data line (MOSI) and a select line, fast and simple – ideal for shift registers and converters. UART (universal asynchronous receiver/transmitter) sends without a clock line at an agreed speed, for example to a PC.",
+  "auch_en": [
+   "SPI",
+   "UART",
+   "SCK",
+   "MOSI",
+   "serial"
+  ]
+ },
+ {
+  "begriff": "SAR-Wandler",
+  "erklaerung": "Successive Approximation Register: ein AD-Wandler, der den Messwert Bit für Bit eingrenzt – erst das höchste Bit, dann das nächste. Die häufigste Bauart in Mikrocontrollern.",
+  "auch": [
+   "SAR",
+   "sukzessive Approximation"
+  ],
+  "begriff_en": "SAR converter",
+  "erklaerung_en": "Successive approximation register: an A/D converter that narrows down the reading bit by bit – first the highest bit, then the next. The most common type in microcontrollers.",
+  "auch_en": [
+   "SAR",
+   "successive approximation"
+  ]
+ },
+ {
+  "begriff": "Lückender Betrieb (DCM)",
+  "erklaerung": "Betriebsart eines Schaltreglers bei kleiner Last: Der Drosselstrom fällt in jeder Periode auf null und bleibt dort kurz liegen. Englisch discontinuous conduction mode.",
+  "auch": [
+   "DCM",
+   "lückend",
+   "CCM"
+  ],
+  "begriff_en": "Discontinuous conduction mode (DCM)",
+  "erklaerung_en": "Operating mode of a switching regulator at light load: the inductor current falls to zero in every period and stays there briefly.",
+  "auch_en": [
+   "DCM",
+   "CCM"
+  ]
+ },
+ {
+  "begriff": "Klirrfaktor (THD)",
+  "erklaerung": "Total Harmonic Distortion: Anteil der Oberwellen, die ein Verstärker einem reinen Sinus hinzufügt, in Prozent. Unter 0,1 % ist kaum hörbar; bei Übersteuerung steigt er stark.",
+  "auch": [
+   "THD",
+   "Verzerrung"
+  ],
+  "begriff_en": "Total harmonic distortion (THD)",
+  "erklaerung_en": "The share of harmonics an amplifier adds to a pure sine, in per cent. Below 0.1 % is barely audible; with clipping it rises sharply.",
+  "auch_en": [
+   "THD",
+   "distortion"
+  ]
+ },
+ {
+  "begriff": "Gegen-EMK",
+  "erklaerung": "Die Spannung, die ein drehender Motor selbst erzeugt wie ein Generator; sie wirkt der angelegten Spannung entgegen und wächst mit der Drehzahl. Englisch back EMF.",
+  "auch": [
+   "Gegenspannung",
+   "EMK",
+   "EMF"
+  ],
+  "begriff_en": "Back EMF",
+  "erklaerung_en": "The voltage a spinning motor generates itself, like a generator; it opposes the applied voltage and grows with speed.",
+  "auch_en": [
+   "EMF",
+   "back EMF"
+  ]
+ },
+ {
+  "begriff": "Normen und Gremien (ANSI, IEEE)",
+  "erklaerung": "ANSI (American National Standards Institute) und IEEE (Institute of Electrical and Electronics Engineers) geben in den USA Normen heraus – etwa die amerikanischen Schaltzeichen für Logikgatter (IEEE 91). In Europa gilt DIN EN 60617.",
+  "auch": [
+   "ANSI",
+   "IEEE",
+   "USA"
+  ],
+  "begriff_en": "Standards bodies (ANSI, IEEE)",
+  "erklaerung_en": "ANSI (American National Standards Institute) and IEEE (Institute of Electrical and Electronics Engineers) publish standards in the USA – for example the American logic gate symbols (IEEE 91). Europe uses IEC 60617.",
+  "auch_en": [
+   "ANSI",
+   "IEEE",
+   "USA"
+  ]
+ },
+ {
+  "begriff": "Gehäuseformen (DIL, SOIC)",
+  "erklaerung": "DIL (Dual In-Line, auch DIP) ist das klassische Gehäuse mit zwei Reihen Steckbeinen im 2,54-mm-Raster; SOIC (Small Outline IC) die kleinere Bauform zum Auflöten auf die Oberfläche.",
+  "auch": [
+   "DIL",
+   "DIP",
+   "SOIC",
+   "SMD"
+  ],
+  "begriff_en": "Packages (DIL, SOIC)",
+  "erklaerung_en": "DIL (dual in-line, also DIP) is the classic package with two rows of pins on a 2.54 mm pitch; SOIC (small outline IC) is the smaller surface-mount version.",
+  "auch_en": [
+   "DIL",
+   "DIP",
+   "SOIC",
+   "SMD"
+  ]
+ },
+ {
+  "begriff": "PIO / FPGA",
+  "erklaerung": "PIO (Programmable Input/Output) sind kleine Zustandsmaschinen im RP2040, die Pins sehr schnell und genau taktgesteuert bedienen. Ein FPGA (Field Programmable Gate Array) ist ein Chip, dessen Logikschaltung selbst frei programmierbar ist.",
+  "auch": [
+   "PIO",
+   "FPGA",
+   "FPGAs"
+  ],
+  "begriff_en": "PIO / FPGA",
+  "erklaerung_en": "PIO (programmable input/output) are small state machines in the RP2040 that drive pins very fast and with exact timing. An FPGA (field programmable gate array) is a chip whose logic circuit itself can be freely programmed.",
+  "auch_en": [
+   "PIO",
+   "FPGA",
+   "FPGAs"
+  ]
+ },
+ {
+  "begriff": "MIDI / WLAN",
+  "erklaerung": "MIDI ist eine Schnittstelle für Musikinstrumente, deren Eingänge über Optokoppler getrennt sind; WLAN ist ein drahtloses Netzwerk, wie es der ESP32 eingebaut hat.",
+  "auch": [
+   "MIDI",
+   "WLAN",
+   "WiFi"
+  ],
+  "begriff_en": "MIDI / Wi-Fi",
+  "erklaerung_en": "MIDI is an interface for musical instruments whose inputs are isolated by optocouplers; Wi-Fi is a wireless network, built into the ESP32.",
+  "auch_en": [
+   "MIDI",
+   "WLAN",
+   "WiFi"
+  ]
+ },
+ {
+  "begriff": "PC",
+  "erklaerung": "Personal Computer – ein Arbeitsplatzrechner. In der Elektronik oft das Gegenüber eines Mikrocontrollers, etwa über USB oder UART.",
+  "auch": [
+   "PCs"
+  ],
+  "begriff_en": "PC",
+  "erklaerung_en": "Personal computer. In electronics often the counterpart of a microcontroller, for example via USB or UART.",
+  "auch_en": [
+   "PCs"
+  ]
+ },
+ {
+  "begriff": "Stromübertragungsverhältnis (CTR)",
+  "erklaerung": "Current Transfer Ratio: Verhältnis von Ausgangsstrom zu LED-Strom eines Optokopplers, z. B. 100 % beim PC817. Es streut stark und sinkt mit dem Alter der LED.",
+  "auch": [
+   "CTR"
+  ],
+  "begriff_en": "Current transfer ratio (CTR)",
+  "erklaerung_en": "The ratio of output current to LED current of an optocoupler, e.g. 100 % for the PC817. It varies widely and falls as the LED ages.",
+  "auch_en": [
+   "CTR"
+  ]
+ },
+ {
+  "begriff": "BLDC / EC-Motor",
+  "erklaerung": "Brushless DC: bürstenloser Gleichstrommotor, bei dem eine Elektronik statt eines Kommutators die Spulen umschaltet; auch EC-Motor (elektronisch kommutiert). Der KV-Wert gibt an, wie viele Umdrehungen pro Minute er je Volt Leerlaufspannung macht.",
+  "auch": [
+   "BLDC",
+   "EC",
+   "KV",
+   "bürstenlos"
+  ],
+  "begriff_en": "BLDC / EC motor",
+  "erklaerung_en": "Brushless DC: a DC motor in which electronics rather than a commutator switch the coils; also called EC motor (electronically commutated). The KV rating says how many revolutions per minute it makes per volt with no load.",
+  "auch_en": [
+   "BLDC",
+   "EC",
+   "KV",
+   "brushless"
+  ]
+ },
+ {
+  "begriff": "ESC / FOC",
+  "erklaerung": "Electronic Speed Controller: die Steuerelektronik eines BLDC-Motors, etwa in Drohnen. FOC (feldorientierte Regelung) ist ein Verfahren, das die Spulenströme sinusförmig und besonders leise und effizient führt.",
+  "auch": [
+   "ESC",
+   "FOC"
+  ],
+  "begriff_en": "ESC / FOC",
+  "erklaerung_en": "Electronic speed controller: the control electronics of a BLDC motor, for example in drones. FOC (field-oriented control) is a method that drives the coil currents sinusoidally, particularly quietly and efficiently.",
+  "auch_en": [
+   "ESC",
+   "FOC"
+  ]
+ },
+ {
+  "begriff": "NEMA-Baugröße",
+  "erklaerung": "Amerikanische Norm für die Flanschmaße von Motoren; NEMA 17 bedeutet 1,7 Zoll (42 mm) Kantenlänge – der übliche Schrittmotor in 3D-Druckern.",
+  "auch": [
+   "NEMA"
+  ],
+  "begriff_en": "NEMA frame size",
+  "erklaerung_en": "An American standard for motor flange dimensions; NEMA 17 means 1.7 inch (42 mm) across – the usual stepper motor in 3D printers.",
+  "auch_en": [
+   "NEMA"
+  ]
+ },
+ {
+  "begriff": "CNC",
+  "erklaerung": "Computerized Numerical Control: computergesteuerte Werkzeugmaschine, etwa Fräse oder Laserschneider. Ihre Achsen werden meist von Schrittmotoren bewegt.",
+  "auch": [
+   "CNC-Fräse"
+  ],
+  "begriff_en": "CNC",
+  "erklaerung_en": "Computerised numerical control: a computer-controlled machine tool such as a milling machine or laser cutter. Its axes are usually driven by stepper motors.",
+  "auch_en": [
+   "CNC"
+  ]
+ },
+ {
+  "begriff": "Schaltertypen (SPST, SPDT, DPDT)",
+  "erklaerung": "Englische Kurzbezeichnungen: SPST (single pole single throw) ist ein einfacher Ein/Aus-Kontakt, SPDT (single pole double throw) ein Umschalter, DPDT ein doppelter Umschalter mit zwei gemeinsam betätigten Kontakten.",
+  "auch": [
+   "SPST",
+   "SPDT",
+   "DPDT",
+   "Schließer",
+   "Öffner",
+   "Wechsler"
+  ],
+  "begriff_en": "Switch types (SPST, SPDT, DPDT)",
+  "erklaerung_en": "SPST (single pole single throw) is a simple on/off contact, SPDT (single pole double throw) a changeover switch, DPDT a double changeover switch with two contacts operated together.",
+  "auch_en": [
+   "SPST",
+   "SPDT",
+   "DPDT"
+  ]
+ },
+ {
+  "begriff": "Amperewindungen (AW)",
+  "erklaerung": "Einheit der magnetischen Durchflutung Θ = N·I: Windungszahl mal Strom. Ein Reedkontakt mit 10 AW zieht zum Beispiel schon bei 100 Windungen und 0,1 A an.",
+  "auch": [
+   "AW",
+   "Durchflutung",
+   "Θ"
+  ],
+  "begriff_en": "Ampere-turns (AT)",
+  "erklaerung_en": "Unit of magnetomotive force Θ = N·I: number of turns times current. A reed switch rated 10 AT, for example, closes at 100 turns and 0.1 A.",
+  "auch_en": [
+   "AT",
+   "AW",
+   "magnetomotive force"
+  ]
+ },
+ {
+  "begriff": "MEMS",
+  "erklaerung": "Micro-Electro-Mechanical Systems: winzige mechanische Strukturen auf einem Siliziumchip, etwa Mikrofone in Handys oder Beschleunigungssensoren.",
+  "auch": [
+   "Mikromechanik"
+  ],
+  "begriff_en": "MEMS",
+  "erklaerung_en": "Micro-electro-mechanical systems: tiny mechanical structures on a silicon chip, such as the microphones in phones or accelerometers.",
+  "auch_en": [
+   "micromechanics"
+  ]
+ },
+ {
+  "begriff": "PZT",
+  "erklaerung": "Blei-Zirkonat-Titanat: die häufigste Piezokeramik, aus der Summer, Ultraschallwandler und Klopfsensoren bestehen.",
+  "auch": [
+   "Piezokeramik"
+  ],
+  "begriff_en": "PZT",
+  "erklaerung_en": "Lead zirconate titanate: the most common piezo ceramic, from which buzzers, ultrasonic transducers and knock sensors are made.",
+  "auch_en": [
+   "piezo ceramic"
+  ]
+ },
+ {
+  "begriff": "Schalldruckpegel (SPL)",
+  "erklaerung": "Der Schalldruck in Dezibel bezogen auf 20 µPa, die Hörschwelle. 94 dB entsprechen 1 Pa, 120 dB sind schmerzhaft laut.",
+  "auch": [
+   "SPL",
+   "dB SPL",
+   "Schalldruck",
+   "Pa"
+  ],
+  "begriff_en": "Sound pressure level (SPL)",
+  "erklaerung_en": "Sound pressure in decibels relative to 20 µPa, the threshold of hearing. 94 dB corresponds to 1 Pa, 120 dB is painfully loud.",
+  "auch_en": [
+   "SPL",
+   "dB SPL",
+   "sound pressure",
+   "Pa",
+   "PA"
+  ]
+ },
+ {
+  "begriff": "XLR",
+  "erklaerung": "Ein dreipoliger, verriegelbarer Steckverbinder für Mikrofone und Bühnentechnik; er führt das Signal symmetrisch, also störarm.",
+  "auch": [
+   "XLR-Stecker"
+  ],
+  "begriff_en": "XLR",
+  "erklaerung_en": "A three-pin locking connector for microphones and stage equipment; it carries the signal balanced, and therefore resistant to interference.",
+  "auch_en": [
+   "XLR"
+  ]
+ },
+ {
+  "begriff": "FEP",
+  "erklaerung": "Fluoriertes Ethylen-Propylen, ein teflonähnlicher Kunststoff, der elektrische Ladung über Jahrzehnte hält – der Stoff, aus dem Elektret-Membranen bestehen.",
+  "auch": [
+   "Elektret",
+   "Teflon"
+  ],
+  "begriff_en": "FEP",
+  "erklaerung_en": "Fluorinated ethylene propylene, a Teflon-like plastic that holds electric charge for decades – the material electret membranes are made of.",
+  "auch_en": [
+   "electret",
+   "Teflon"
+  ]
+ },
+ {
+  "begriff": "MRT",
+  "erklaerung": "Magnetresonanztomographie: medizinisches Bildverfahren, das mit sehr starken, meist supraleitenden Elektromagneten arbeitet. Englisch MRI.",
+  "auch": [
+   "MRI",
+   "Kernspintomographie"
+  ],
+  "begriff_en": "MRI",
+  "erklaerung_en": "Magnetic resonance imaging: a medical imaging method that works with very strong, usually superconducting electromagnets.",
+  "auch_en": [
+   "MRI",
+   "MRT"
+  ]
+ },
+ {
+  "begriff": "DMS",
+  "erklaerung": "Abkürzung für Dehnungsmessstreifen: ein Folienwiderstand, dessen Widerstand sich bei Dehnung ändert. Englisch strain gauge (SG).",
+  "auch": [
+   "Dehnungsmessstreifen",
+   "SG"
+  ],
+  "begriff_en": "Strain gauge (SG)",
+  "erklaerung_en": "A foil resistor whose resistance changes when it is stretched. German abbreviation DMS.",
+  "auch_en": [
+   "SG",
+   "DMS"
+  ]
+ },
+ {
+  "begriff": "PIR",
+  "erklaerung": "Passiver Infrarotsensor: er sendet selbst nichts aus, sondern misst Änderungen der Wärmestrahlung – der Bewegungsmelder.",
+  "auch": [
+   "Bewegungsmelder",
+   "pyroelektrisch"
+  ],
+  "begriff_en": "PIR",
+  "erklaerung_en": "Passive infrared sensor: it emits nothing itself but measures changes in heat radiation – the motion detector.",
+  "auch_en": [
+   "motion detector",
+   "pyroelectric"
+  ]
+ },
+ {
+  "begriff": "IMU",
+  "erklaerung": "Inertial Measurement Unit: Baustein, der Beschleunigungssensor und Drehratensensor (Gyroskop) vereint, etwa der MPU-6050.",
+  "auch": [
+   "Gyroskop",
+   "Drehratensensor"
+  ],
+  "begriff_en": "IMU",
+  "erklaerung_en": "Inertial measurement unit: a device combining an accelerometer and a rate sensor (gyroscope), such as the MPU-6050.",
+  "auch_en": [
+   "gyroscope"
+  ]
+ },
+ {
+  "begriff": "ASIC",
+  "erklaerung": "Application-Specific Integrated Circuit: ein für eine bestimmte Aufgabe entworfener Chip, etwa die Auswerteelektronik direkt neben einer MEMS-Struktur.",
+  "auch": [
+   "anwendungsspezifisch"
+  ],
+  "begriff_en": "ASIC",
+  "erklaerung_en": "Application-specific integrated circuit: a chip designed for one particular job, such as the read-out electronics right next to a MEMS structure.",
+  "auch_en": []
+ },
+ {
+  "begriff": "AMR / GMR",
+  "erklaerung": "Magnetoresistive Effekte: Der Widerstand bestimmter Schichten ändert sich im Magnetfeld (anisotrop – AMR, oder riesengroß – GMR). Damit arbeiten Kompasse, Festplatten-Leseköpfe und präzise Winkelsensoren.",
+  "auch": [
+   "AMR",
+   "GMR",
+   "Magnetoresistiv"
+  ],
+  "begriff_en": "AMR / GMR",
+  "erklaerung_en": "Magnetoresistive effects: the resistance of certain layers changes in a magnetic field (anisotropic – AMR, or giant – GMR). Compasses, hard-disk read heads and precise angle sensors work this way.",
+  "auch_en": [
+   "AMR",
+   "GMR",
+   "magnetoresistive"
+  ]
+ },
+ {
+  "begriff": "MOX-Sensor",
+  "erklaerung": "Metalloxid-Gassensor: eine beheizte Schicht aus Zinndioxid, deren Widerstand in brennbaren oder reduzierenden Gasen sinkt (MQ-Reihe).",
+  "auch": [
+   "MOX",
+   "Metalloxid"
+  ],
+  "begriff_en": "MOX sensor",
+  "erklaerung_en": "Metal-oxide gas sensor: a heated tin-dioxide layer whose resistance falls in flammable or reducing gases (MQ series).",
+  "auch_en": [
+   "MOX",
+   "metal oxide"
+  ]
+ },
+ {
+  "begriff": "ABS (Antiblockiersystem)",
+  "erklaerung": "Bremsregelung im Auto, die das Blockieren der Räder verhindert; sie misst die Raddrehzahlen mit Hall- oder Induktivsensoren.",
+  "auch": [
+   "Antiblockiersystem"
+  ],
+  "begriff_en": "ABS (anti-lock braking system)",
+  "erklaerung_en": "Braking control in a car that stops the wheels locking; it measures the wheel speeds with Hall or inductive sensors.",
+  "auch_en": [
+   "anti-lock brakes"
+  ]
+ },
+ {
+  "begriff": "Relative Luftfeuchte (rF)",
+  "erklaerung": "Wie viel Wasserdampf die Luft enthält, bezogen auf die Höchstmenge bei dieser Temperatur, in Prozent. Bei 100 % ist der Taupunkt erreicht. Englisch RH (relative humidity).",
+  "auch": [
+   "rF",
+   "RH",
+   "Taupunkt",
+   "Luftfeuchte"
+  ],
+  "begriff_en": "Relative humidity (RH)",
+  "erklaerung_en": "How much water vapour the air holds compared with the maximum at that temperature, in per cent. At 100 % the dew point is reached.",
+  "auch_en": [
+   "RH",
+   "dew point",
+   "humidity"
+  ]
+ },
+ {
+  "begriff": "GPa",
+  "erklaerung": "Gigapascal: Einheit für den Elastizitätsmodul. Aluminium hat etwa 70 GPa, Stahl etwa 210 GPa – je größer, desto steifer.",
+  "auch": [
+   "Elastizitätsmodul",
+   "E-Modul"
+  ],
+  "begriff_en": "GPa",
+  "erklaerung_en": "Gigapascal: unit of Young’s modulus. Aluminium has about 70 GPa, steel about 210 GPa – the larger, the stiffer.",
+  "auch_en": [
+   "Young's modulus"
+  ]
+ },
+ {
+  "begriff": "PTFE",
+  "erklaerung": "Polytetrafluorethylen, besser bekannt als Teflon: ein sehr gut isolierender, chemisch beständiger Kunststoff, etwa als Mantel von Thermodrähten.",
+  "auch": [
+   "Teflon"
+  ],
+  "begriff_en": "PTFE",
+  "erklaerung_en": "Polytetrafluoroethylene, better known as Teflon: a highly insulating, chemically resistant plastic, used for example to sheath thermocouple wires.",
+  "auch_en": [
+   "Teflon"
+  ]
+ },
+ {
+  "begriff": "Batteriegrößen (AA, AAA, LR6, HR6, CR2032)",
+  "erklaerung": "Genormte Bezeichnungen für Rundzellen: AA (Mignon) und AAA (Micro) sind die Größen; LR6 heißt „Alkali-Zelle in Größe AA“, HR6 „Nickel-Metallhydrid-Akku in Größe AA“. CR2032 ist eine Lithium-Knopfzelle mit 20 mm Durchmesser und 3,2 mm Höhe.",
+  "auch": [
+   "AA",
+   "AAA",
+   "LR6",
+   "HR6",
+   "CR2032",
+   "Mignon",
+   "Micro",
+   "Knopfzelle"
+  ],
+  "begriff_en": "Battery sizes (AA, AAA, LR6, HR6, CR2032)",
+  "erklaerung_en": "Standard names for round cells: AA and AAA are the sizes; LR6 means “alkaline cell, size AA”, HR6 “nickel–metal hydride rechargeable, size AA”. CR2032 is a lithium coin cell, 20 mm in diameter and 3.2 mm thick.",
+  "auch_en": [
+   "AA",
+   "AAA",
+   "LR6",
+   "HR6",
+   "CR2032",
+   "coin cell"
+  ]
+ },
+ {
+  "begriff": "BMS",
+  "erklaerung": "Batteriemanagementsystem: Elektronik, die jede Zelle eines Akkupacks überwacht, vor Über- und Tiefentladung, Überstrom und Übertemperatur schützt und die Zellen ausgleicht.",
+  "auch": [
+   "Batteriemanagementsystem"
+  ],
+  "begriff_en": "BMS",
+  "erklaerung_en": "Battery management system: electronics that monitor every cell of a battery pack, protect against overcharge, deep discharge, overcurrent and overtemperature, and balance the cells.",
+  "auch_en": [
+   "battery management system"
+  ]
+ },
+ {
+  "begriff": "PCM",
+  "erklaerung": "Protection Circuit Module: kleine Schutzplatine an einer Lithium-Zelle (z. B. mit DW01A und FS8205A), die bei Überspannung, Tiefentladung oder Kurzschluss die Zelle abtrennt.",
+  "auch": [
+   "Schutzschaltung"
+  ],
+  "begriff_en": "PCM",
+  "erklaerung_en": "Protection circuit module: a small protection board on a lithium cell (e.g. with DW01A and FS8205A) that disconnects the cell on overvoltage, deep discharge or short circuit.",
+  "auch_en": [
+   "protection circuit"
+  ]
+ },
+ {
+  "begriff": "CC-CV-Ladeverfahren",
+  "erklaerung": "Ladeverfahren für Lithium-Akkus: zuerst mit konstantem Strom (CC, constant current), bis die Ladeschlussspannung erreicht ist, dann mit konstanter Spannung (CV, constant voltage), während der Strom langsam sinkt.",
+  "auch": [
+   "CC",
+   "CV",
+   "CC-CV",
+   "Konstantstrom",
+   "Konstantspannung"
+  ],
+  "begriff_en": "CC-CV charging",
+  "erklaerung_en": "Charging method for lithium cells: first at constant current (CC) until the end-of-charge voltage is reached, then at constant voltage (CV) while the current slowly falls.",
+  "auch_en": [
+   "CC",
+   "CV",
+   "CC-CV",
+   "constant current",
+   "constant voltage"
+  ]
+ },
+ {
+  "begriff": "NMC",
+  "erklaerung": "Nickel-Mangan-Kobalt: verbreitetes Kathodenmaterial in Lithium-Ionen-Akkus (Elektroauto, Werkzeug-Akkus) mit hoher Energiedichte; Nennspannung etwa 3,6 V.",
+  "auch": [
+   "Nickel-Mangan-Kobalt"
+  ],
+  "begriff_en": "NMC",
+  "erklaerung_en": "Nickel manganese cobalt: a common cathode material in lithium-ion cells (electric cars, power tools) with high energy density; nominal voltage about 3.6 V.",
+  "auch_en": [
+   "nickel manganese cobalt"
+  ]
+ },
+ {
+  "begriff": "HV-Zelle",
+  "erklaerung": "„High Voltage“-Lithium-Zelle, die bis 4,35 V statt 4,20 V geladen werden darf und dadurch etwas mehr Energie speichert. Ein normales Ladegerät lädt sie nur bis 4,20 V.",
+  "auch": [
+   "HV"
+  ],
+  "begriff_en": "HV cell",
+  "erklaerung_en": "“High voltage” lithium cell that may be charged to 4.35 V instead of 4.20 V and so stores a little more energy. A normal charger only takes it to 4.20 V.",
+  "auch_en": [
+   "HV"
+  ]
+ },
+ {
+  "begriff": "PEM-Brennstoffzelle (PEMFC)",
+  "erklaerung": "Proton Exchange Membrane Fuel Cell: Brennstoffzelle mit einer Kunststoffmembran, die nur Protonen (H⁺) durchlässt. Arbeitet bei 60–80 °C mit Wasserstoff und Luft – Bauart in Brennstoffzellenautos.",
+  "auch": [
+   "PEM",
+   "PEMFC",
+   "Protonenaustauschmembran"
+  ],
+  "begriff_en": "PEM fuel cell (PEMFC)",
+  "erklaerung_en": "Proton exchange membrane fuel cell: a fuel cell with a polymer membrane that lets only protons (H⁺) through. Works at 60–80 °C on hydrogen and air – the type used in fuel-cell cars.",
+  "auch_en": [
+   "PEM",
+   "PEMFC",
+   "proton exchange membrane"
+  ]
+ },
+ {
+  "begriff": "MEA",
+  "erklaerung": "Membran-Elektroden-Einheit (Membrane Electrode Assembly): das Herz einer PEM-Brennstoffzelle – Membran mit beidseitig aufgebrachten Katalysator- und Gasdiffusionsschichten.",
+  "auch": [
+   "Membran-Elektroden-Einheit"
+  ],
+  "begriff_en": "MEA",
+  "erklaerung_en": "Membrane electrode assembly: the heart of a PEM fuel cell – the membrane with catalyst and gas diffusion layers on both sides.",
+  "auch_en": [
+   "membrane electrode assembly"
+  ]
+ },
+ {
+  "begriff": "DMFC / SOFC",
+  "erklaerung": "Weitere Brennstoffzellentypen: DMFC (Direktmethanol-Brennstoffzelle) nutzt flüssiges Methanol, etwa für Camping-Stromerzeuger; SOFC (Festoxid-Brennstoffzelle) arbeitet bei 600–1000 °C mit Keramik-Elektrolyt, etwa in Heizungsanlagen.",
+  "auch": [
+   "DMFC",
+   "SOFC",
+   "Direktmethanol",
+   "Festoxid"
+  ],
+  "begriff_en": "DMFC / SOFC",
+  "erklaerung_en": "Further fuel-cell types: DMFC (direct methanol fuel cell) uses liquid methanol, e.g. in camping generators; SOFC (solid oxide fuel cell) works at 600–1000 °C with a ceramic electrolyte, e.g. in home heating systems.",
+  "auch_en": [
+   "DMFC",
+   "SOFC",
+   "direct methanol",
+   "solid oxide"
+  ]
+ },
+ {
+  "begriff": "BNC",
+  "erklaerung": "Bajonett-Steckverbinder für Koaxialkabel, Standard an Oszilloskopen und Funktionsgeneratoren (meist 50 Ω).",
+  "auch": [
+   "BNC-Buchse"
+  ],
+  "begriff_en": "BNC",
+  "erklaerung_en": "Bayonet connector for coaxial cable, standard on oscilloscopes and function generators (usually 50 Ω).",
+  "auch_en": [
+   "BNC socket"
+  ]
+ },
+ {
+  "begriff": "DDS",
+  "erklaerung": "Direkte digitale Synthese: Ein Zähler läuft mit fester Taktfrequenz durch eine Sinustabelle, ein DA-Wandler gibt die Werte aus. Die Frequenz ist sehr fein und quarzgenau einstellbar (z. B. AD9833).",
+  "auch": [
+   "direkte digitale Synthese"
+  ],
+  "begriff_en": "DDS",
+  "erklaerung_en": "Direct digital synthesis: a counter steps through a sine table at a fixed clock rate and a DA converter outputs the values. The frequency can be set very finely and with crystal accuracy (e.g. AD9833).",
+  "auch_en": [
+   "direct digital synthesis"
+  ]
+ },
+ {
+  "begriff": "HF",
+  "erklaerung": "Hochfrequenz: Frequenzen von etwa 100 kHz bis in den Gigahertz-Bereich, etwa für Funk und Radio. Englisch RF (radio frequency).",
+  "auch": [
+   "Hochfrequenz",
+   "RF"
+  ],
+  "begriff_en": "RF",
+  "erklaerung_en": "Radio frequency: frequencies from roughly 100 kHz up into the gigahertz range, used for radio and wireless links. German HF (Hochfrequenz).",
+  "auch_en": [
+   "radio frequency",
+   "HF"
+  ]
+ },
+ {
+  "begriff": "USV",
+  "erklaerung": "Unterbrechungsfreie Stromversorgung: Gerät mit Akku, das Computer oder Anlagen bei einem Netzausfall ohne Unterbrechung weiter versorgt. Englisch UPS.",
+  "auch": [
+   "UPS",
+   "unterbrechungsfreie Stromversorgung"
+  ],
+  "begriff_en": "UPS",
+  "erklaerung_en": "Uninterruptible power supply: a device with a battery that keeps computers or systems running without interruption during a mains failure. German USV.",
+  "auch_en": [
+   "USV",
+   "uninterruptible power supply"
+  ]
+ },
+ {
+  "begriff": "Netzteil (PSU)",
+  "erklaerung": "Gerät, das aus der Netzspannung eine kleine, stabile Gleichspannung macht. Englisch power supply unit (PSU).",
+  "auch": [
+   "PSU"
+  ],
+  "begriff_en": "Power supply (PSU)",
+  "erklaerung_en": "Device that turns mains voltage into a small, stable DC voltage. Power supply unit (PSU).",
+  "auch_en": [
+   "PSU",
+   "power supply unit"
+  ]
+ },
+ {
+  "begriff": "Lampensockel (E27, E14, E10, BA15s, G4, P21W)",
+  "erklaerung": "Genormte Sockel: E27, E14 und E10 sind Edison-Schraubsockel mit 27, 14 und 10 mm Gewindedurchmesser; BA15s ist ein Bajonettsockel (15 mm, ein Kontakt) für Autolampen; G4 ein Stiftsockel mit 4 mm Stiftabstand für Halogen-Kleinlampen. P21W ist eine 21-W-Autolampe (Blinker, Bremslicht) mit BA15s-Sockel.",
+  "auch": [
+   "E27",
+   "E14",
+   "E10",
+   "BA15s",
+   "G4",
+   "P21W",
+   "Sockel"
+  ],
+  "begriff_en": "Lamp bases (E27, E14, E10, BA15s, G4, P21W)",
+  "erklaerung_en": "Standard bases: E27, E14 and E10 are Edison screw bases with 27, 14 and 10 mm thread diameter; BA15s is a bayonet base (15 mm, one contact) for car lamps; G4 is a bi-pin base with 4 mm pin spacing for small halogen lamps. P21W is a 21 W car lamp (indicator, brake light) with BA15s base.",
+  "auch_en": [
+   "E27",
+   "E14",
+   "E10",
+   "BA15s",
+   "G4",
+   "P21W",
+   "lamp base"
+  ]
+ },
+ {
+  "begriff": "Röhrenbezeichnungen (ECC81, ECC82, ECC83, EL84)",
+  "erklaerung": "Europäisches Schema: Der erste Buchstabe nennt die Heizung (E = 6,3 V), die folgenden das System (C = Triode, L = Endpentode). ECC83 ist also eine Doppeltriode mit 6,3-V-Heizung, EL84 eine Endpentode für Gitarrenverstärker.",
+  "auch": [
+   "ECC81",
+   "ECC82",
+   "ECC83",
+   "EL84",
+   "12AT7",
+   "12AU7",
+   "12AX7"
+  ],
+  "begriff_en": "Valve designations (ECC81, ECC82, ECC83, EL84)",
+  "erklaerung_en": "European scheme: the first letter gives the heater (E = 6.3 V), the following ones the system (C = triode, L = output pentode). ECC83 is thus a double triode with 6.3 V heater, EL84 an output pentode for guitar amplifiers.",
+  "auch_en": [
+   "ECC81",
+   "ECC82",
+   "ECC83",
+   "EL84",
+   "12AT7",
+   "12AU7",
+   "12AX7"
+  ]
+ },
+ {
+  "begriff": "ENIAC",
+  "erklaerung": "Electronic Numerical Integrator and Computer: einer der ersten elektronischen Universalrechner (USA, 1945) mit rund 18 000 Elektronenröhren und etwa 150 kW Leistungsaufnahme.",
+  "auch": [],
+  "begriff_en": "ENIAC",
+  "erklaerung_en": "Electronic Numerical Integrator and Computer: one of the first general-purpose electronic computers (USA, 1945), with about 18,000 valves and around 150 kW power consumption.",
+  "auch_en": []
+ },
+ {
+  "begriff": "Bildröhre",
+  "erklaerung": "Elektronenröhre, in der ein gebündelter Elektronenstrahl einen Leuchtschirm abtastet – früher in Fernsehern (TV), Monitoren und Oszilloskopen. Englisch CRT (cathode-ray tube).",
+  "auch": [
+   "CRT",
+   "TV",
+   "Kathodenstrahlröhre"
+  ],
+  "begriff_en": "Picture tube (CRT)",
+  "erklaerung_en": "Valve in which a focused electron beam scans a phosphor screen – formerly in televisions (TV), monitors and oscilloscopes. Cathode-ray tube (CRT).",
+  "auch_en": [
+   "CRT",
+   "TV",
+   "cathode-ray tube"
+  ]
+ },
+ {
+  "begriff": "Anschlussnamen (ADJ, CHRG, STDBY, PROG)",
+  "erklaerung": "Bezeichnungen von IC-Anschlüssen aus Datenblättern: ADJ (adjust) ist der Einstellanschluss eines Reglers wie LM317; beim Lade-IC TP4056 zeigen CHRG („lädt“) und STDBY („fertig“) den Zustand, an PROG bestimmt ein Widerstand den Ladestrom.",
+  "auch": [
+   "ADJ",
+   "CHRG",
+   "STDBY",
+   "PROG"
+  ],
+  "begriff_en": "Pin names (ADJ, CHRG, STDBY, PROG)",
+  "erklaerung_en": "Names of IC pins from datasheets: ADJ (adjust) is the setting pin of a regulator such as LM317; on the TP4056 charger IC, CHRG (“charging”) and STDBY (“done”) show the state, and a resistor on PROG sets the charge current.",
+  "auch_en": [
+   "ADJ",
+   "CHRG",
+   "STDBY",
+   "PROG"
+  ]
+ },
+ {
+  "begriff": "IEC-60617-Symbolnummern (S00123, S00555, S00688)",
+  "erklaerung": "Jedes Schaltzeichen der Norm IEC 60617 hat eine Nummer: S00555 ist der Widerstand, S00123 das Kreuz für „magnetfeldabhängig“, S00688 der Hall-Generator. Quelle für die Zuordnung: Ohkubo, Bericht zur IEC-IEEE-Normung, IWSSD 2016 (internationale Fachtagung).",
+  "auch": [
+   "S00123",
+   "S00555",
+   "S00688",
+   "IWSSD"
+  ],
+  "begriff_en": "IEC 60617 symbol numbers (S00123, S00555, S00688)",
+  "erklaerung_en": "Every graphical symbol in IEC 60617 has a number: S00555 is the resistor, S00123 the cross for “magnetic-field dependent”, S00688 the Hall generator. Source for the mapping: Ohkubo, report on IEC-IEEE joint standardisation, IWSSD 2016 (international workshop).",
+  "auch_en": [
+   "S00123",
+   "S00555",
+   "S00688",
+   "IWSSD"
+  ]
+ },
+ {
+  "begriff": "ALU",
+  "erklaerung": "Arithmetic Logic Unit: das Rechenwerk eines Prozessors. Es besteht im Kern aus Addierern und Logikgattern und führt Rechen- und Vergleichsbefehle aus.",
+  "auch": [
+   "Rechenwerk"
+  ],
+  "begriff_en": "ALU",
+  "erklaerung_en": "Arithmetic logic unit: the calculating part of a processor. At its core it consists of adders and logic gates and carries out arithmetic and comparison instructions.",
+  "auch_en": [
+   "arithmetic logic unit"
+  ]
+ },
+ {
+  "begriff": "Keramik-Dielektrika (C0G, X7R)",
+  "erklaerung": "Kennbuchstaben keramischer Vielschichtkondensatoren: C0G (auch NP0) ist sehr stabil, die Kapazität ändert sich kaum mit Temperatur und Spannung – gut für Filter und Oszillatoren. X7R speichert auf gleichem Raum mehr, schwankt aber um ±15 % zwischen −55 und +125 °C.",
+  "auch": [
+   "C0G",
+   "NP0",
+   "X7R"
+  ],
+  "begriff_en": "Ceramic dielectrics (C0G, X7R)",
+  "erklaerung_en": "Codes for multilayer ceramic capacitors: C0G (also NP0) is very stable, its capacitance hardly changes with temperature and voltage – good for filters and oscillators. X7R stores more in the same space but varies by ±15 % between −55 and +125 °C.",
+  "auch_en": [
+   "C0G",
+   "NP0",
+   "X7R"
+  ]
+ },
+ {
+  "begriff": "X2-Kondensator",
+  "erklaerung": "Funkentstörkondensator, der direkt zwischen die Netzleiter geschaltet werden darf. Er ist so gebaut, dass er bei Überspannung nicht in Brand gerät und nicht dauerhaft kurzschließt.",
+  "auch": [
+   "X2",
+   "X-Kondensator"
+  ],
+  "begriff_en": "X2 capacitor",
+  "erklaerung_en": "Suppression capacitor that may be connected directly across the mains conductors. It is built so that it does not catch fire on overvoltage and does not fail as a permanent short circuit.",
+  "auch_en": [
+   "X2",
+   "X capacitor"
+  ]
+ },
+ {
+  "begriff": "LFO",
+  "erklaerung": "Low Frequency Oscillator: Oszillator für sehr tiefe Frequenzen (etwa 0,1 bis 20 Hz), der in Synthesizern und Effektgeräten Lautstärke, Tonhöhe oder Filter langsam moduliert (Tremolo, Vibrato).",
+  "auch": [
+   "Niederfrequenz-Oszillator"
+  ],
+  "begriff_en": "LFO",
+  "erklaerung_en": "Low-frequency oscillator: an oscillator for very low frequencies (about 0.1 to 20 Hz) that slowly modulates volume, pitch or filters in synthesisers and effects units (tremolo, vibrato).",
+  "auch_en": [
+   "low-frequency oscillator"
+  ]
+ },
+ {
+  "begriff": "CIE",
+  "erklaerung": "Commission Internationale de l’Éclairage, die Internationale Beleuchtungskommission. Sie normt Lichtgrößen und Farbräume, etwa die Helligkeitsskala L*, die dem Empfinden des Auges folgt.",
+  "auch": [
+   "L*",
+   "Beleuchtungskommission"
+  ],
+  "begriff_en": "CIE",
+  "erklaerung_en": "Commission Internationale de l’Éclairage, the International Commission on Illumination. It standardises photometric quantities and colour spaces, such as the lightness scale L*, which follows the response of the eye.",
+  "auch_en": [
+   "L*"
+  ]
+ },
+ {
+  "begriff": "RGB",
+  "erklaerung": "Rot, Grün, Blau: die drei Grundfarben, aus denen LEDs und Bildschirme alle Farben mischen. Ein RGB-LED-Streifen hat für jede Farbe einen eigenen PWM-Kanal.",
+  "auch": [
+   "Rot-Grün-Blau"
+  ],
+  "begriff_en": "RGB",
+  "erklaerung_en": "Red, green, blue: the three primary colours from which LEDs and screens mix all colours. An RGB LED strip has its own PWM channel for each colour.",
+  "auch_en": [
+   "red-green-blue"
+  ]
+ },
+ {
+  "begriff": "MV",
+  "erklaerung": "Megavolt: eine Million Volt. Solche Spannungen erreichen große Hochspannungs-Kaskaden in Prüflaboren und Teilchenbeschleunigern.",
+  "auch": [
+   "Megavolt"
+  ],
+  "begriff_en": "MV",
+  "erklaerung_en": "Megavolt: one million volts. Large high-voltage cascades in test laboratories and particle accelerators reach such voltages.",
+  "auch_en": [
+   "megavolt"
+  ]
+ },
+ {
+  "begriff": "DMA",
+  "erklaerung": "Direct Memory Access: Ein Mikrocontroller schiebt Daten (z. B. Messwerte eines AD-Wandlers) ohne Mitwirkung des Prozessors in den Speicher. So sind sehr hohe Abtastraten möglich.",
+  "auch": [
+   "Direktzugriff"
+  ],
+  "begriff_en": "DMA",
+  "erklaerung_en": "Direct memory access: a microcontroller moves data (e.g. readings of an AD converter) into memory without involving the processor, which allows very high sampling rates.",
+  "auch_en": [
+   "direct memory access"
+  ]
+ },
+ {
+  "begriff": "Hersteller (TI, NXP, TE)",
+  "erklaerung": "Abkürzungen von Herstellern, deren Datenblätter zitiert werden: TI = Texas Instruments (USA), NXP = NXP Semiconductors (Niederlande, früher Philips Halbleiter), TE = TE Connectivity (Schweiz, Sensoren und Steckverbinder).",
+  "auch": [
+   "TI",
+   "NXP",
+   "Texas Instruments",
+   "TE",
+   "TE Connectivity"
+  ],
+  "begriff_en": "Manufacturers (TI, NXP, TE)",
+  "erklaerung_en": "Abbreviations of manufacturers whose datasheets are cited: TI = Texas Instruments (USA), NXP = NXP Semiconductors (Netherlands, formerly Philips Semiconductors), TE = TE Connectivity (Switzerland, sensors and connectors).",
+  "auch_en": [
+   "TI",
+   "NXP",
+   "Texas Instruments",
+   "TE",
+   "TE Connectivity"
+  ]
+ }
+]

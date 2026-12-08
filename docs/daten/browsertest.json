@@ -1,0 +1,37 @@
+{
+ "zeit": "2026-12-08T07:08:21+01:00",
+ "browser": [
+  {
+   "name": "Google Chrome",
+   "engine": "Blink",
+   "version": "Google Chrome 158.0.8127.107",
+   "gemeldet": "Google Chrome 158.0.0.0",
+   "ok": true,
+   "fehler": null
+  },
+  {
+   "name": "Mozilla Firefox",
+   "engine": "Gecko",
+   "version": "Mozilla Firefox 161.0",
+   "gemeldet": "Firefox 161.0",
+   "ok": true,
+   "fehler": null
+  },
+  {
+   "name": "Brave",
+   "engine": "Blink",
+   "version": "Brave Browser 158.1.100.62",
+   "gemeldet": "Brave 158.0.0.0",
+   "ok": true,
+   "fehler": null
+  },
+  {
+   "name": "Opera",
+   "engine": "Blink",
+   "version": "142.0.6098.9",
+   "gemeldet": "Opera 142.0.0.0",
+   "ok": true,
+   "fehler": null
+  }
+ ]
+}

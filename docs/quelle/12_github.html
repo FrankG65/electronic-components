@@ -1,0 +1,29 @@
+<h2 id="github">GitHub-Export und Veröffentlichung</h2>
+<p>Für die Veröffentlichung gibt es einen <b>eigenen, sauberen Export</b> in einen Unterordner mit <b>frischer Git-Historie</b>. Der Originalordner bleibt unverändert und wird nicht hochgeladen – so bleiben die alten Commits mit dem persönlichen Pfad privat.</p>
+<h3 id="github-export">Export erzeugen</h3>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./tools/github_export.sh</code></pre>
+<p>Das Skript läuft in sechs Schritten: Selbsttest, Dateien kopieren, Vorgaben-Datei anonymisieren und Verweise umhängen, Dokumentation im Export neu bauen (mit neutralem Pfad), strenge Prüfung auf persönliche Daten, frische Git-Historie mit einem Commit anlegen. Es wird <b>nichts gepusht</b>.</p>
+<p>Ein anderes Zielverzeichnis lässt sich angeben:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./tools/github_export.sh ~/Projekte/bauteil-simulator</code></pre>
+<h3 id="github-inhalt">Was im Export steckt</h3>
+<table>
+  <tr><th>Thema</th><th>Im Export</th></tr>
+  <tr><td>Standardsprache</td><td><b>Englisch</b>: <code>index.html</code> ist die englische Startseite, die deutsche liegt unter <code>index-de.html</code> und ist über den Sprachumschalter erreichbar</td></tr>
+  <tr><td>Sprachen</td><td>beide – alle vier App-Fassungen, beide Doku-Websites und beide PDFs</td></tr>
+  <tr><td>Pfade</td><td>in allen Aufrufen steht <code>/path/to/project</code> statt des persönlichen Ordners; die Vorgabe „cd-Befehl bei jedem Aufruf“ bleibt erhalten</td></tr>
+  <tr><td>Persönliche Daten</td><td>keine: kein Home-Pfad, kein Benutzername, keine E-Mail-Adresse, keine Protokollpfade; im zitierten Vorgabentext stehen Platzhalter</td></tr>
+  <tr><td>Lizenz</td><td><code>LICENSE</code> mit der MIT-Lizenz, „Copyright (c) 2026 FrankG65“ (Jahr und Name stehen oben in <code>tools/github_export.sh</code>)</td></tr>
+  <tr><td>README</td><td>englische Projektbeschreibung mit Bildern, Schnellstart und Projektstruktur</td></tr>
+  <tr><td>Git</td><td>neues Repository mit genau einem Commit; der Originalordner und dessen Historie bleiben außen vor</td></tr>
+</table>
+<h3 id="github-upload">Hochladen mit GitHub Desktop</h3>
+<ol>
+  <li>In GitHub Desktop <b>File → Add Local Repository…</b> wählen und den Ordner <code>github-export</code> auswählen.</li>
+  <li>Oben auf <b>Publish repository</b> klicken, Namen vergeben (z.&nbsp;B. <code>electronic-components-simulator</code>) und entscheiden, ob das Repository öffentlich oder privat sein soll. Den Haken „Keep this code private“ entfernen, wenn es öffentlich sein soll.</li>
+  <li>Nach jedem neuen Paket den Export erneut erzeugen. Weil dabei eine frische Historie entsteht, in GitHub Desktop anschließend wieder <b>Publish</b> bzw. <b>Push</b> verwenden; bei bereits veröffentlichtem Repository ist ein <i>force push</i> nötig, oder man kopiert die Dateien in den vorhandenen Klon und committet dort.</li>
+</ol>
+<p class="merke">Vor jedem Hochladen prüft das Exportskript automatisch auf persönliche Daten. Die Prüfung allein kann man auch einzeln starten:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}/github-export"
+python3 tools/veroeffentlichung_pruefen.py --alle --erlaubt FrankG65</code></pre>

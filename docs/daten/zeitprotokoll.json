@@ -1,0 +1,268 @@
+{
+ "hinweis_tokens": "",
+ "aufgaben": [
+  {
+   "nr": 1,
+   "aufgabe": "Vorgaben lesen und zurückmelden",
+   "details": "Datei mit den Vorgaben des Auftraggebers gelesen, Inhalt und Ordnerliste gemeldet",
+   "start": "2026-12-07T07:04:27+01:00",
+   "ende": "2026-12-07T07:05:15+01:00",
+   "aufgabe_en": "Read the requirements and report back",
+   "details_en": "Read the file with the owner’s requirements, reported its content and the folder listing"
+  },
+  {
+   "nr": 2,
+   "aufgabe": "Werkzeuge prüfen, Projektstruktur, Git",
+   "details": "Installierte Programme ermittelt (Python, Git, Chrome), Ordner angelegt, git init",
+   "start": "2026-12-07T07:05:15+01:00",
+   "ende": "2026-12-07T07:07:00+01:00",
+   "aufgabe_en": "Check tools, project structure, Git",
+   "details_en": "Determined the installed programs (Python, Git, Chrome), created the folders, git init"
+  },
+  {
+   "nr": 3,
+   "aufgabe": "App-Kern entwickeln",
+   "details": "core.js (Zeichenhilfen, Teilchenfluss, Diagramme, Regler, Animationsschleife), index.html, style.css",
+   "start": "2026-12-07T07:07:00+01:00",
+   "ende": "2026-12-07T07:09:00+01:00",
+   "aufgabe_en": "Develop the app core",
+   "details_en": "core.js (drawing helpers, particle flow, diagrams, controls, animation loop), index.html, style.css"
+  },
+  {
+   "nr": 4,
+   "aufgabe": "Bauteil Widerstand + Selbsttest-Werkzeug",
+   "details": "2 Animationen; tools/selbsttest.py; erste Sichtprüfung",
+   "start": "2026-12-07T07:09:00+01:00",
+   "ende": "2026-12-07T07:11:00+01:00",
+   "aufgabe_en": "Component: resistor + self-test tool",
+   "details_en": "2 animations; tools/selbsttest.py; first visual check"
+  },
+  {
+   "nr": 5,
+   "aufgabe": "Bauteile Kondensator, Spule, Diode, LED, Z-Diode",
+   "details": "RC-, RL-Glied, LC-Schwingkreis, PN-Übergang, LED-Arbeitspunkt, Stabilisierung; Sichtprüfung und Korrekturen",
+   "start": "2026-12-07T07:11:00+01:00",
+   "ende": "2026-12-07T07:17:00+01:00",
+   "aufgabe_en": "Components: capacitor, inductor, diode, LED, Zener diode",
+   "details_en": "RC and RL circuit, LC resonant circuit, PN junction, LED operating point, regulation; visual check and fixes"
+  },
+  {
+   "nr": 6,
+   "aufgabe": "Bauteile Transistor, MOSFET, Potentiometer, Relais",
+   "details": "Schalter- und Innenansicht, MOSFET-Querschnitt, Spannungsteiler, Relais mit Freilaufdiode; Sichtprüfung und Korrekturen",
+   "start": "2026-12-07T07:17:00+01:00",
+   "ende": "2026-12-07T07:24:00+01:00",
+   "aufgabe_en": "Components: transistor, MOSFET, potentiometer, relay",
+   "details_en": "Switch and inside view, MOSFET cross-section, voltage divider, relay with flyback diode; visual check and fixes"
+  },
+  {
+   "nr": 7,
+   "aufgabe": "Dokumentation aufbauen",
+   "details": "build_docs.py, Seitenvorlage, Druck-CSS, Kapitel, Glossar (176 Einträge), Start-/Test-Skripte",
+   "start": "2026-12-07T07:24:00+01:00",
+   "ende": "2026-12-07T07:29:00+01:00",
+   "aufgabe_en": "Build the documentation",
+   "details_en": "build_docs.py, page template, print CSS, chapters, glossary, start/test scripts"
+  },
+  {
+   "nr": 8,
+   "aufgabe": "Token-Auswertung (Zusatzauftrag)",
+   "details": "tools/token_report.py liest Tokenwerte aus den Sitzungsprotokollen und bindet sie in den Build ein",
+   "start": "2026-12-07T07:29:00+01:00",
+   "ende": "2026-12-07T07:30:49+01:00",
+   "aufgabe_en": "Token report (additional task)",
+   "details_en": "tools/token_report.py reads the token counts from the session logs and adds them to the build"
+  },
+  {
+   "nr": 9,
+   "aufgabe": "Tests, Startskript prüfen, Commits, Bericht",
+   "details": "Selbsttest, Start über start.sh geprüft, PDF-Sichtprüfung, Git-Commits, Abschlussbericht",
+   "start": "2026-12-07T07:30:49+01:00",
+   "ende": "2026-12-07T07:33:00+01:00",
+   "aufgabe_en": "Tests, check start script, commits, report",
+   "details_en": "Self-test, start via start.sh checked, visual check of the PDF, Git commits, final report"
+  },
+  {
+   "nr": 10,
+   "aufgabe": "Tokens in der Statuszeile, Browser-Autostart",
+   "details": "Tokenstand in der Fortschrittsanzeige im Chat; start.sh öffnet die App automatisch (Option --ohne-browser)",
+   "start": "2026-12-07T07:31:05+01:00",
+   "ende": "2026-12-07T07:37:00+01:00",
+   "aufgabe_en": "Tokens in the status line, browser auto-start",
+   "details_en": "Token count in the chat progress display; start.sh opens the app automatically (option --ohne-browser)"
+  },
+  {
+   "nr": 11,
+   "aufgabe": "Version „Jung“ und Maus-Hilfe",
+   "details": "Hover-Hilfe (Maus, Tab-Taste, Antippen) mit gemeinsamen Hilfetexten für alle Schaltungsteile; zweite, bunte Oberfläche app-jung/ auf gleicher Inhaltsbasis; Tests, Doku",
+   "start": "2026-12-07T07:42:16+01:00",
+   "ende": "2026-12-07T07:52:00+01:00",
+   "aufgabe_en": "“Young” edition and mouse help",
+   "details_en": "Hover help (mouse, Tab key, tap) with shared help texts for all circuit parts; second, colourful interface app-jung/ on the same content; tests, docs"
+  },
+  {
+   "nr": 12,
+   "aufgabe": "Startseite mit Versionsauswahl",
+   "details": "Startseite neu gestaltet (Karten mit Vorschau für Klassisch / Jung); start.sh öffnet sie automatisch; Tests und Doku angepasst",
+   "start": "2026-12-07T07:52:43+01:00",
+   "ende": "2026-12-07T07:55:00+01:00",
+   "aufgabe_en": "Start page with edition chooser",
+   "details_en": "Redesigned start page (cards with preview for Classic / Young); start.sh opens it automatically; tests and docs adapted"
+  },
+  {
+   "nr": 13,
+   "aufgabe": "Englische Fassungen (Apps, Doku, README)",
+   "details": "Zweisprachige Grundlage (de/en) im gemeinsamen Kern, englische Texte für alle Bauteile und Hilfen, app-en/ und app-jung-en/, englische Startseite, englische Doku (Website + PDF), README, Veröffentlichungs-Check",
+   "aufgabe_en": "English editions (apps, docs, README)",
+   "details_en": "Bilingual basis (de/en) in the shared core, English texts for all components and help texts, app-en/ and app-jung-en/, English start page, English documentation (website + PDF), README, publication check",
+   "start": "2026-12-07T07:56:47+01:00",
+   "ende": "2026-12-07T08:21:00+01:00"
+  },
+  {
+   "nr": 14,
+   "aufgabe": "Gruppen, Suche und GitHub-Export",
+   "details": "Navigation und Startseite nach Gruppen, Suchfeld, zentraler Lader für Bauteildateien; Exportskript mit frischer Git-Historie, MIT-Lizenz, strenge Prüfung auf persönliche Daten; Doku-Kapitel zum Export",
+   "aufgabe_en": "Groups, search and GitHub export",
+   "details_en": "Navigation and start page grouped, search box, central loader for component files; export script with fresh Git history, MIT licence, strict personal-data check; documentation chapter about the export",
+   "start": "2026-12-07T08:21:42+01:00",
+   "ende": "2026-12-07T08:33:00+01:00"
+  },
+  {
+   "nr": 15,
+   "aufgabe": "Projekt-Symbol, Desktop-Starter und Browser-Kompatibilität",
+   "details": "Eigenes Icon (SVG, PNG 16–512, ICO, maskable, Variante für „Jung“), Webmanifest, Einbindung in alle Seiten und die Doku; Desktop-Starter für Ubuntu; Prüfung und Anpassung für Chrome, Firefox, Brave, Opera samt Testseite test.html und automatischem Browser-Test",
+   "aufgabe_en": "Project icon, desktop launcher and browser compatibility",
+   "details_en": "Own icon (SVG, PNG 16–512, ICO, maskable, variant for the “young” edition), web manifest, embedded in all pages and the documentation; desktop launcher for Ubuntu; checks and fixes for Chrome, Firefox, Brave, Opera including the test page test.html and an automatic browser test",
+   "start": "2026-12-07T08:55:14+01:00",
+   "ende": "2026-12-07T09:42:00+01:00"
+  },
+  {
+   "nr": "P",
+   "aufgabe": "Planung im Projekt-Thread (Schätzung)",
+   "details": "Abstimmung mit dem Projekt-Assistenten in der Claude-App; diese Tokens werden nicht lokal protokolliert und sind deshalb geschätzt",
+   "start": "2026-12-07T07:03:00+01:00",
+   "ende": "2026-12-07T07:30:00+01:00",
+   "schaetzung": true,
+   "tokens": 15000,
+   "aufgabe_en": "Planning in the project thread (estimate)",
+   "details_en": "Coordination with the project assistant in the Claude app; these tokens are not logged locally and are therefore estimated"
+  },
+  {
+   "nr": 16,
+   "aufgabe": "Paket 1: Passive Bauteile (12 Stück)",
+   "details": "Trimmer, NTC-Heißleiter, PTC-Kaltleiter, LDR, Varistor, Elektrolytkondensator, Drehkondensator, Superkondensator, Transformator, Drossel und Ferrit, Schwingquarz, Sicherung – je mit Texten, Formeln, Schaltzeichen, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch",
+   "aufgabe_en": "Package 1: passive components (12)",
+   "details_en": "Trimmer, NTC thermistor, PTC thermistor, LDR, varistor, electrolytic capacitor, variable capacitor, supercapacitor, transformer, choke and ferrite, quartz crystal, fuse – each with texts, formulas, circuit symbol, an interactive animation and mouse help, in German and English",
+   "start": "2026-12-07T08:30:00+01:00",
+   "ende": "2026-12-07T10:23:00+01:00"
+  },
+  {
+   "nr": 17,
+   "aufgabe": "Paket 2: Dioden (7 Stück)",
+   "details": "Schottky-Diode, Brückengleichrichter, Fotodiode, Solarzelle, Kapazitätsdiode, Laserdiode, TVS-Diode – je mit Texten, Formeln, Schaltzeichen, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch",
+   "aufgabe_en": "Package 2: diodes (7)",
+   "details_en": "Schottky diode, bridge rectifier, photodiode, solar cell, varicap diode, laser diode, TVS diode – each with texts, formulas, circuit symbol, an interactive animation and mouse help, in German and English",
+   "start": "2026-12-07T10:35:00+01:00",
+   "ende": "2026-12-07T12:03:00+01:00"
+  },
+  {
+   "nr": 18,
+   "aufgabe": "Paket 3: Transistoren (6 Stück)",
+   "details": "PNP-Transistor, Darlington-Transistor, P-Kanal-MOSFET, JFET, IGBT, Fototransistor – je mit Texten, Formeln, Schaltzeichen, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch; zusätzlich zehn neue Glossareinträge",
+   "aufgabe_en": "Package 3: transistors (6)",
+   "details_en": "PNP transistor, Darlington transistor, P-channel MOSFET, JFET, IGBT, phototransistor – each with texts, formulas, circuit symbol, an interactive animation and mouse help, in German and English; plus ten new glossary entries",
+   "start": "2026-12-07T12:10:00+01:00",
+   "ende": "2026-12-07T13:14:00+01:00"
+  },
+  {
+   "nr": 19,
+   "aufgabe": "Bauteilzahl prüfbar machen und Paket 4: Thyristoren (3 Stück)",
+   "details": "Bauteil- und Animationszahl werden aus der Bauteilliste erzeugt statt von Hand gepflegt, mit Prüfung im Selbsttest; Thyristor, Triac und Diac je mit Texten, Formeln, Schaltzeichen, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch; Bildschirmfotos zeigen die Animation jetzt im eingeschwungenen Zustand",
+   "aufgabe_en": "Making the component count checkable, and package 4: thyristors (3)",
+   "details_en": "The number of components and animations is generated from the component list instead of being maintained by hand, with a check in the self-test; thyristor, triac and diac, each with texts, formulas, circuit symbol, an interactive animation and mouse help, in German and English; screenshots now show the animation in its settled state",
+   "start": "2026-12-07T13:20:00+01:00",
+   "ende": "2026-12-07T14:25:00+01:00"
+  },
+  {
+   "nr": 20,
+   "aufgabe": "Navigationsfehler, Paket 5 begonnen und vollständige Zeichnungsrevision",
+   "details": "Vom Projektinhaber gemeldeter Scroll-/Überdeckungsfehler der Navigation behoben und der Selbsttest um Scroll-, Überdeckungs- und Randprüfung erweitert; erste drei integrierte Schaltungen (NE555, Operationsverstärker, Spannungsregler); vollständige Revision aller Zeichnungen: Symbolbibliothek mit festen Anschlusspunkten, automatische Geometrieprüfung, jedes Bauteil einzeln gerendert und angesehen",
+   "aufgabe_en": "Navigation fault, start of package 5 and a complete drawing review",
+   "details_en": "Fixed the scrolling/overlap fault of the navigation reported by the owner and extended the self-test with checks for scrolling, overlap and window edges; first three integrated circuits (NE555, operational amplifier, voltage regulator); complete review of all drawings: symbol library with fixed terminals, automatic geometry check, every component rendered and looked at one by one",
+   "start": "2026-12-07T14:30:00+01:00",
+   "ende": "2026-12-07T18:42:00+01:00"
+  },
+  {
+   "nr": 21,
+   "aufgabe": "Paket 5: Integrierte Schaltungen (10 Stück)",
+   "details": "Schaltregler, Logikgatter, Flipflop, Zähler und Schieberegister, Optokoppler, Mikrocontroller, AD-/DA-Wandler, Motortreiber (H-Brücke), Audioverstärker, Spannungsreferenz TL431 – je mit Texten, Formeln, Schaltzeichen aus der Symbolbibliothek, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch; Geometrieprüfung und Sichtprüfung je Bauteil",
+   "aufgabe_en": "Package 5: integrated circuits (10)",
+   "details_en": "Switching regulator, logic gates, flip-flop, counter and shift register, optocoupler, microcontroller, A/D and D/A converter, motor driver (H-bridge), audio amplifier, voltage reference TL431 – each with texts, formulas, circuit symbols from the symbol library, an interactive animation and mouse help, in German and English; geometry check and visual check for every component",
+   "start": "2026-12-07T19:25:00+01:00",
+   "ende": "2026-12-07T20:03:00+01:00"
+  },
+  {
+   "nr": 22,
+   "aufgabe": "Paket 6: Elektromechanik und Wandler (11 Stück)",
+   "details": "Schalter und Taster, Reedkontakt, Elektromagnet, Gleichstrommotor, Schrittmotor, Servomotor, bürstenloser Motor, Generator, Lautsprecher, Mikrofon, Piezo-Summer – je mit Texten, Formeln, Schaltzeichen, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch; neue Bibliothekssymbole (Motor, Generator, Lautsprecher, Masse, Elko) und Verbesserungen im Kern",
+   "aufgabe_en": "Package 6: electromechanics and transducers (11)",
+   "details_en": "Switches and push buttons, reed switch, electromagnet, DC motor, stepper motor, servo motor, brushless motor, generator, loudspeaker, microphone, piezo buzzer – each with texts, formulas, circuit symbols, an interactive animation and mouse help, in German and English; new library symbols (motor, generator, loudspeaker, ground, electrolytic capacitor) and core improvements",
+   "start": "2026-12-07T20:03:00+01:00",
+   "ende": "2026-12-07T21:46:00+01:00"
+  },
+  {
+   "nr": 23,
+   "aufgabe": "Paket 7: Sensoren (9 Stück)",
+   "details": "Hall-Sensor, Thermoelement, Dehnungsmessstreifen, Feuchtesensor, Drehgeber, Beschleunigungssensor, Ultraschallsensor, Bewegungsmelder (PIR), Gassensor – je mit Texten, Formeln, Schaltzeichen, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch; Messgerät und Stromquelle in der Symbolbibliothek",
+   "aufgabe_en": "Package 7: sensors (9)",
+   "details_en": "Hall sensor, thermocouple, strain gauge, humidity sensor, rotary encoder, accelerometer, ultrasonic sensor, motion detector (PIR), gas sensor – each with texts, formulas, circuit symbols, an interactive animation and mouse help, in German and English; meter and current source added to the symbol library",
+   "start": "2026-12-07T21:46:00+01:00",
+   "ende": "2026-12-07T22:46:00+01:00"
+  },
+  {
+   "nr": 24,
+   "aufgabe": "Paket 8: Quellen und Leuchtmittel (9 Stück)",
+   "details": "Batterie und Akku, Lithium-Akku mit Ladeschaltung, Brennstoffzelle, Netzteil, Konstantstromquelle, Funktionsgenerator, Glühlampe, Glimmlampe, Elektronenröhre (Triode) – je mit Texten, Formeln, Schaltzeichen, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch; MOSFET-Schaltzeichen der Bibliothek auf Anreicherungstyp (unterbrochener Kanal) korrigiert; 21 neue Glossareinträge",
+   "aufgabe_en": "Package 8: sources and lamps (9)",
+   "details_en": "Battery and rechargeable cell, lithium cell with charging circuit, fuel cell, power supply, constant current source, function generator, incandescent lamp, glow lamp, vacuum tube (triode) – each with texts, formulas, circuit symbols, an interactive animation and mouse help, in German and English; library MOSFET symbol corrected to the enhancement type (broken channel); 21 new glossary entries",
+   "start": "2026-12-07T23:12:00+01:00",
+   "ende": "2026-12-07T23:58:00+01:00"
+  },
+  {
+   "nr": 25,
+   "aufgabe": "Paket 9: Schaltungen (13 Stück)",
+   "details": "RC-Tief- und Hochpass, Gleichrichter mit Glättung, Spannungsverdoppler, Emitterschaltung, astabile Kippstufe, Schmitt-Trigger, Wheatstone-Brücke, Phasenschieber-Oszillator, Wien-Brücken-Oszillator, aktives Filter (Sallen-Key), PWM-Dimmer, Halbaddierer, Wechselrichter – je mit Texten, Formeln, Schaltzeichen, interaktiver Animation und Maus-Hilfe, in Deutsch und Englisch; 14 neue Glossareinträge; damit 93 Einträge; Browsertest fand seitliches Scrollen bei 390 px (offene Navigation „Jung“, ein sehr langes Wort in der Doku) – behoben",
+   "aufgabe_en": "Package 9: circuits (13)",
+   "details_en": "RC low-pass and high-pass, rectifier with smoothing, voltage doubler, common-emitter stage, astable multivibrator, Schmitt trigger, Wheatstone bridge, phase-shift oscillator, Wien bridge oscillator, active filter (Sallen-Key), PWM dimmer, half adder, inverter – each with texts, formulas, circuit symbols, an interactive animation and mouse help, in German and English; 14 new glossary entries; 93 entries in total; browser test found horizontal scrolling at 390 px (open navigation in the young edition, one very long word in the docs) – fixed",
+   "start": "2026-12-08T00:28:00+01:00",
+   "ende": "2026-12-08T02:05:00+01:00"
+  },
+  {
+   "nr": 26,
+   "aufgabe": "Datenblattprüfung aller Bauteile",
+   "details": "Kennwerte aller 93 Einträge gegen Hersteller-Datenblätter geprüft (PDF direkt abgerufen, Text mit pdftotext ausgewertet, gesperrte Server nicht umgangen): 166 Quellen, 594 Werte geprüft, 41 Richtwerte; 72 Korrekturen in deutschen und englischen Texten (u. a. TVS-Klemmspannung im Modell 10,5 V); Datenblatt-Tabellen mit tiefgestellten Formelzeichen; Kapitel „Quellen“ um die Gesamtprüfung ergänzt",
+   "aufgabe_en": "Datasheet check of all components",
+   "details_en": "Ratings of all 93 entries checked against manufacturers’ datasheets (PDFs fetched directly, text evaluated with pdftotext, blocked servers not circumvented): 166 sources, 594 values verified, 41 typical values; 72 corrections in German and English texts (including the TVS clamping voltage of 10.5 V in the model); datasheet tables with subscripted symbols; chapter “Sources” extended by the full check",
+   "start": "2026-12-08T02:23:00+01:00",
+   "ende": "2026-12-08T03:05:00+01:00"
+  },
+  {
+   "nr": 27,
+   "aufgabe": "Feuchtesensor auf HS1101LF umgestellt",
+   "details": "Kennlinie (Polynom), Temperaturkoeffizient −0,01 pF/K und Texte nach dem aktuellen TE-Datenblatt, HS1101 nur noch als Vorgänger; Werte als geprüft belegt; Taupunkt-Beschriftung so verlegt, dass keine Linie sie kreuzt; Extremstellungen angesehen",
+   "aufgabe_en": "Humidity sensor switched to HS1101LF",
+   "details_en": "Curve (polynomial), temperature coefficient −0.01 pF/K and texts after the current TE datasheet, HS1101 only mentioned as predecessor; values verified; dew point label moved so that no line crosses it; extreme positions checked",
+   "start": "2026-12-08T03:22:00+01:00",
+   "ende": "2026-12-08T04:15:00+01:00"
+  },
+  {
+   "nr": 28,
+   "aufgabe": "Body-Dioden der MOSFETs eingezeichnet",
+   "details": "Symbolbibliothek: MOSFET-Option body (N-Kanal Anode an der Source, P-Kanal Anode am Drain) mit Maus-Hilfe; Li-Akku-Schutzschaltung auf gemeinsamen Drain wie im FS8205A korrigiert, beide Body-Dioden mit Maus-Hilfe, neuer Betriebsfall „Nach Tiefentladung“ (Vorladung über die leuchtende Body-Diode bis zur Freigabe bei 3,0 V, V_ODR aus dem DW01A-Datenblatt); Wechselrichter mit Body-Dioden",
+   "aufgabe_en": "Body diodes of the MOSFETs drawn",
+   "details_en": "Symbol library: MOSFET option body (N-channel anode at the source, P-channel anode at the drain) with mouse help; Li-ion protection circuit corrected to a common drain as in the FS8205A, both body diodes with mouse help, new operating case “after deep discharge” (pre-charge through the glowing body diode until release at 3.0 V, V_ODR from the DW01A datasheet); inverter with body diodes",
+   "start": "2026-12-08T05:27:00+01:00",
+   "ende": "2026-12-08T06:20:00+01:00"
+  }
+ ]
+}

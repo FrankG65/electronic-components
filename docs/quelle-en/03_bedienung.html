@@ -1,0 +1,116 @@
+<h2 id="bedienung">Quick start and usage</h2>
+<p>All commands are entered in a terminal. Every block starts with changing into the project folder, so it works no matter where the terminal currently is. <b>Replace <code>/path/to/project</code> with the folder that contains <code>start.sh</code></b> (for example the folder GitHub Desktop cloned the repository into). The only requirement is <b>Python&nbsp;3</b>; the documentation build and the tests also need <b>Google Chrome</b> or Chromium. The scripts are written for Linux/macOS (Bash); on Windows the app can be opened directly from the file system.</p>
+
+<h3 id="bedienung-start">Start the app and documentation</h3>
+<p>Starts the local web server on port 8000 and <b>opens the start page with the edition chooser (Classic / Young) in the default browser</b>. The language follows the system language (<code>$LANG</code>):</p>
+<pre class="befehl"><code>cd /path/to/project
+./start.sh</code></pre>
+<p>Force English (or German with <code>--de</code>):</p>
+<pre class="befehl"><code>cd /path/to/project
+./start.sh --en</code></pre>
+<p>Further addresses (while the server is running):</p>
+<table>
+  <tr><th>What</th><th>Address</th></tr>
+  <tr><td>English start page with edition chooser</td><td><code>http://localhost:8000/index-en.html</code></td></tr>
+  <tr><td>App (classic)</td><td><code>http://localhost:8000/app-en/</code></td></tr>
+  <tr><td>App “young” (colourful, same content)</td><td><code>http://localhost:8000/app-jung-en/</code></td></tr>
+  <tr><td>A specific component, e.g. LED</td><td><code>http://localhost:8000/app-en/#led</code> (others: <code>#widerstand</code>, <code>#kondensator</code>, <code>#spule</code>, <code>#diode</code>, <code>#zdiode</code>, <code>#transistor</code>, <code>#mosfet</code>, <code>#potentiometer</code>, <code>#relais</code>)</td></tr>
+  <tr><td>German editions</td><td><code>http://localhost:8000/</code>, <code>/app/</code>, <code>/app-jung/</code></td></tr>
+  <tr><td>Documentation website</td><td><code>http://localhost:8000/docs/site-en/</code> (German: <code>/docs/site/</code>)</td></tr>
+  <tr><td>PDF</td><td><code>http://localhost:8000/docs/Documentation_Simulation_of_Electronic_Components.pdf</code></td></tr>
+</table>
+<p>Stop: press <b>Ctrl + C</b> in the terminal. If port 8000 is in use, give another port:</p>
+<pre class="befehl"><code>cd /path/to/project
+./start.sh 8080</code></pre>
+<p>Start only the server without opening a browser:</p>
+<pre class="befehl"><code>cd /path/to/project
+./start.sh --no-browser</code></pre>
+<p>Equivalent without the start script (does not open a browser):</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 -m http.server 8000 --bind 127.0.0.1</code></pre>
+
+<h3 id="bedienung-ohne-server">Open without a server</h3>
+<p>The app uses no modules and no network access – it also works directly from the file system:</p>
+<pre class="befehl"><code>cd /path/to/project
+xdg-open index-en.html</code></pre>
+<pre class="befehl"><code>cd /path/to/project
+xdg-open app-en/index.html</code></pre>
+<pre class="befehl"><code>cd /path/to/project
+xdg-open app-jung-en/index.html</code></pre>
+<pre class="befehl"><code>cd /path/to/project
+xdg-open docs/site-en/index.html</code></pre>
+<pre class="befehl"><code>cd /path/to/project
+xdg-open docs/Documentation_Simulation_of_Electronic_Components.pdf</code></pre>
+<p>(<code>xdg-open</code> is the Linux command; on macOS use <code>open</code>.)</p>
+
+<h3 id="bedienung-app">Using the app</h3>
+<ul>
+  <li><b>Navigation:</b> the list of components on the left, arranged in groups; it scrolls on its own so that it never pushes the page content aside. “Overview” shows all components as tiles with circuit symbols.</li>
+  <li><b>Search field:</b> at the very top of the navigation. It also finds components by keyword (such as “dimmer” or “power supply”); Esc clears it, Enter jumps to the first hit.</li>
+  <li><b>Folding the component list:</b> in the “young” edition and on narrow screens there is a button “▾ Components (<span>number</span>)” below the search field. It opens the list above the content and closes it again after a choice – so the page stays clear even with many components.</li>
+  <li><b>Animations:</b> every animation has <b>controls</b> on the right (sliders, switches, drop-down lists) and below them <b>meters</b> with the calculated values. Meters with an orange outline point out special states (overload, saturation, voltage spike).</li>
+  <li><b>Pause / Resume</b> stops the animation, <b>Speed</b> (¼ to 2×) slows it down or speeds it up, <b>Restart</b> resets it.</li>
+  <li><b>Mouse help:</b> point at a part of the circuit – it lights up and a pop-up explains it (touch: tap, keyboard: Tab key, Esc closes). Details in the chapter “Two interfaces and mouse help”.</li>
+  <li><b>Switch edition:</b> top right “✨ Young edition” or “Classic edition”.</li>
+  <li><b>Switch language:</b> top right “🇩🇪 Deutsch” or “🇬🇧 English” – the current component stays selected.</li>
+  <li><b>Light/Dark</b> (top right) switches the colour scheme; the choice is stored in the browser.</li>
+  <li><b>Colours in the animations:</b> blue dots = electrons, red dots = holes; green dashed lines = magnetic field, violet lines = electric field.</li>
+  <li>Below the animations follow the explanations: construction, how it works, formulas and ratings, applications, interactions.</li>
+</ul>
+
+<h3 id="bedienung-starter">Launcher in the application menu (Ubuntu)</h3>
+<p>To make the simulator appear like a normal program in the application menu, this script creates a launcher with an icon. It writes to <code>~/.local/share/applications</code> and <code>~/.local/share/icons</code>, that is outside the project folder, and needs no <code>sudo</code>:</p>
+<pre class="befehl"><code>cd /path/to/project
+./tools/desktop_starter_installieren.sh</code></pre>
+<p>Then look for “Component Simulator” in the application menu. The launcher calls <code>start.sh</code>, so it opens the server and the start page. To remove it again:</p>
+<pre class="befehl"><code>cd /path/to/project
+./tools/desktop_starter_installieren.sh --entfernen</code></pre>
+<p class="klein">The path to the project folder is not stored in the template that ships with the project; it is inserted during installation – so the published project contains no personal paths.</p>
+
+<h3 id="bedienung-icons">Rebuilding the icons</h3>
+<p>All icons are generated from the SVG sources in <code>assets/icon/</code>. The documentation build creates missing files automatically; by hand it works like this:</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 tools/icons_bauen.py</code></pre>
+
+<h3 id="bedienung-doku">Rebuild the documentation</h3>
+<p>Runs the self-test first and then regenerates website <i>and</i> PDF – in English and German (takes about two minutes because the screenshots are taken again):</p>
+<pre class="befehl"><code>cd /path/to/project
+./build_docs.sh</code></pre>
+<p>Faster if nothing changed in the animations (existing screenshots are reused):</p>
+<pre class="befehl"><code>cd /path/to/project
+./build_docs.sh --ohne-bilder</code></pre>
+<p>Build only one language:</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 tools/build_docs.py --sprache en</code></pre>
+<p>Website only, without PDF:</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 tools/build_docs.py --ohne-pdf</code></pre>
+<p class="merke">The documentation is edited only in <code>docs/quelle-en/</code> and <code>docs/quelle/</code>, <code>docs/daten/</code> and <code>docs/vorlage/</code>. The files in <code>docs/site-en/</code>, <code>docs/site/</code> and the PDFs are overwritten on every build.</p>
+
+<h3 id="bedienung-tests">Run the tests</h3>
+<pre class="befehl"><code>cd /path/to/project
+./test.sh</code></pre>
+<p>Output: one line per check with <code>OK</code> or <code>FEHLER</code> (error), at the end <code>ALLE TESTS BESTANDEN</code> (all tests passed). Exit code 0 means success. (The console output of the scripts is in German.)</p>
+<p>The app self-test can also be viewed in the browser (with the server running): <code>http://localhost:8000/app-en/index.html?test=1</code> – the result appears at the bottom as JSON.</p>
+
+<h3 id="bedienung-token">Token report</h3>
+<p>Overview of the tokens used per task (from the local Claude Code session logs):</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 tools/token_report.py</code></pre>
+
+<h3 id="bedienung-veroeffentlichung">Check before publishing</h3>
+<p>Checks all files of the English publication set for personal data (paths, names, e-mail addresses):</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 tools/veroeffentlichung_pruefen.py</code></pre>
+
+<h3 id="bedienung-git">Version control</h3>
+<p>Show the change history:</p>
+<pre class="befehl"><code>cd /path/to/project
+git log --oneline</code></pre>
+<p>What has changed since the last commit?</p>
+<pre class="befehl"><code>cd /path/to/project
+git status
+git diff</code></pre>
+<p>Save your own changes (locally):</p>
+<pre class="befehl"><code>cd /path/to/project
+./build_docs.sh &amp;&amp; git add -A &amp;&amp; git commit -m "Description of the change"</code></pre>

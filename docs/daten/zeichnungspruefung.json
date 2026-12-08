@@ -1,0 +1,751 @@
+{
+ "stand": "2026-12-08T01:10:00+01:00",
+ "hinweis": "Vollständige Zeichnungsrevision: jedes Bauteil einzeln groß gerendert (klassisch und jung, hell und dunkel, Reglerstellungen Minimum, Mitte und Maximum sowie Schalterzustände) und angesehen; zusätzlich automatische Geometrieprüfung im Selbsttest.",
+ "hinweis_en": "Complete drawing review: every component rendered large on its own (classic and young, light and dark, controls at minimum, middle and maximum, plus switch states) and looked at; plus the automatic geometry check in the self-test.",
+ "bauteile": 93,
+ "bilder": 1033,
+ "befunde": [
+  {
+   "bauteil": "Drossel und Ferrit",
+   "ansicht": "Animation, dunkel",
+   "befund": "Kernstrich 80 px nach rechts versetzt (feste Koordinaten statt relativ zum Symbol) – vom Projektinhaber gemeldet",
+   "befund_en": "Core bar shifted 80 px to the right (fixed coordinates instead of relative to the symbol) – reported by the owner",
+   "behoben": true
+  },
+  {
+   "bauteil": "Drossel und Ferrit",
+   "ansicht": "Animation",
+   "befund": "Beschriftung „Dämpfung“ lag auf der Kondensatorleitung",
+   "befund_en": "“Attenuation” label lay on the capacitor wire",
+   "behoben": true
+  },
+  {
+   "bauteil": "Drossel und Ferrit",
+   "ansicht": "Animation",
+   "befund": "Zeitdiagramm war immer leer (Zeitfenster 20 µs)",
+   "befund_en": "Time diagram was always empty (20 µs window)",
+   "behoben": true
+  },
+  {
+   "bauteil": "Drossel und Ferrit",
+   "ansicht": "Drossel/Kondensator aus",
+   "befund": "Knotenpunkte blieben ohne Kondensator stehen; Bauteile ohne Beschriftung",
+   "befund_en": "Nodes stayed without the capacitor; parts unlabelled",
+   "behoben": true
+  },
+  {
+   "bauteil": "Widerstand",
+   "ansicht": "Parallelschaltung",
+   "befund": "Stromlose Zusatzmasche und Knotenpunkte ohne Verzweigung",
+   "befund_en": "Current-free extra loop and nodes without a branch",
+   "behoben": true
+  },
+  {
+   "bauteil": "Spule",
+   "ansicht": "RL-Glied",
+   "befund": "Nord- und Südpol vertauscht (Rechte-Hand-Regel)",
+   "befund_en": "North and south pole swapped (right-hand rule)",
+   "behoben": true
+  },
+  {
+   "bauteil": "Spule",
+   "ansicht": "beide Animationen",
+   "befund": "Feldlinien liefen durch drei Beschriftungen",
+   "befund_en": "Field lines ran through three labels",
+   "behoben": true
+  },
+  {
+   "bauteil": "Potentiometer",
+   "ansicht": "alle Schleiferstellungen",
+   "befund": "Leitung durch „Schleifer S“; Schleifer- und Bahnenden ohne Anschluss",
+   "befund_en": "Wire through “wiper S”; wiper and track ends without terminals",
+   "behoben": true
+  },
+  {
+   "bauteil": "Potentiometer",
+   "ansicht": "mit Last",
+   "befund": "Lastwiderstand lag mitten im Messgerätkasten",
+   "befund_en": "Load resistor sat inside the meter box",
+   "behoben": true
+  },
+  {
+   "bauteil": "Trimmer",
+   "ansicht": "Stellung 0/5/10",
+   "befund": "Kennlinie verdeckte die Rückleitung, Stromkreis wirkte unterbrochen; Achse ohne Einheit",
+   "befund_en": "Graph covered the return wire, circuit looked open; axis without unit",
+   "behoben": true
+  },
+  {
+   "bauteil": "NTC-Heißleiter",
+   "ansicht": "Animation",
+   "befund": "Schaltzeichen ohne Schrägstrich und „−t°“; Beschriftung klebte am Thermometer",
+   "befund_en": "Symbol without slash and “−t°”; label stuck to the thermometer",
+   "behoben": true
+  },
+  {
+   "bauteil": "PTC-Kaltleiter",
+   "ansicht": "Animation",
+   "befund": "Schaltzeichen ohne Strich und „+t°“; Beschriftung klebte am Thermometer",
+   "befund_en": "Symbol without stroke and “+t°”; label stuck to the thermometer",
+   "behoben": true
+  },
+  {
+   "bauteil": "LDR",
+   "ansicht": "Animation",
+   "befund": "Lichtquelle verdeckte „LDR“; Lichtpfeile des Schaltzeichens fehlten",
+   "befund_en": "Light source hid “LDR”; light arrows of the symbol missing",
+   "behoben": true
+  },
+  {
+   "bauteil": "Varistor",
+   "ansicht": "Animation",
+   "befund": "Schrägstrich unterhalb des Körpers statt quer hindurch; Zeitdiagramm zu 80 % abgeschnitten",
+   "befund_en": "Slash below the body instead of across it; time diagram 80 % cut off",
+   "behoben": true
+  },
+  {
+   "bauteil": "Elektrolytkondensator",
+   "ansicht": "Animation",
+   "befund": "Leitung lief durch die Ladungsanzeige; Zeitdiagramm unten abgeschnitten und zu kurz",
+   "befund_en": "Wire ran through the charge indicator; time diagram cut off and too short",
+   "behoben": true
+  },
+  {
+   "bauteil": "Drehkondensator",
+   "ansicht": "Animation",
+   "befund": "Antennenstäbe und Plattenschienen als Leitungen mit losen Enden gezeichnet",
+   "befund_en": "Antenna rods and plate bars drawn as wires with loose ends",
+   "behoben": true
+  },
+  {
+   "bauteil": "Superkondensator",
+   "ansicht": "Animation",
+   "befund": "Lücke von 12 px zwischen den beiden Zellen",
+   "befund_en": "12 px gap between the two cells",
+   "behoben": true
+  },
+  {
+   "bauteil": "Transformator",
+   "ansicht": "Animation",
+   "befund": "Sekundärleitungen endeten 40 px neben der Wicklung",
+   "befund_en": "Secondary wires ended 40 px beside the winding",
+   "behoben": true
+  },
+  {
+   "bauteil": "Schwingquarz",
+   "ansicht": "Animation",
+   "befund": "Teilerkette ohne Verbindungen, kein Weg zur Sekundenanzeige",
+   "befund_en": "Divider chain unconnected, no path to the seconds display",
+   "behoben": true
+  },
+  {
+   "bauteil": "Sicherung",
+   "ansicht": "Schaltzeichen",
+   "befund": "Schmelzleiter-Strich im Rechteck fehlte (DIN EN 60617)",
+   "befund_en": "Fuse-element line inside the rectangle was missing (IEC 60617)",
+   "behoben": true
+  },
+  {
+   "bauteil": "Relais",
+   "ansicht": "Animation",
+   "befund": "Lastleitung endete 4 px neben dem Ankerlager; „Lampe“ am Rand abgeschnitten; englische Kontaktbeschriftung von Leitung gekreuzt",
+   "befund_en": "Load wire ended 4 px beside the armature pivot; “lamp” cut off at the edge; English contact label crossed by a wire",
+   "behoben": true
+  },
+  {
+   "bauteil": "Diode",
+   "ansicht": "U = 0 / 0,9 / −3 V",
+   "befund": "Raumladungszone unsymmetrisch; Achse ohne Einheit; Arbeitspunkt halb außerhalb",
+   "befund_en": "Depletion zone asymmetric; axis without unit; operating point half outside",
+   "behoben": true
+  },
+  {
+   "bauteil": "Schottky-Diode",
+   "ansicht": "Schaltzeichen und Animation",
+   "befund": "S-Haken schwebten 12 px neben dem Balken bzw. fehlten ganz",
+   "befund_en": "S-hooks floated 12 px beside the bar or were missing",
+   "behoben": true
+  },
+  {
+   "bauteil": "Schottky-Diode",
+   "ansicht": "Animation",
+   "befund": "Regler „Spannung an der Diode“ widersprach den Anzeigen; jetzt Quelle mit gelöstem Arbeitspunkt",
+   "befund_en": "“Voltage at the diode” control contradicted the meters; now a source with a solved operating point",
+   "behoben": true
+  },
+  {
+   "bauteil": "Brückengleichrichter",
+   "ansicht": "Animation",
+   "befund": "„+“, „−“ und „~“ lagen auf den Leitungen; Zeitdiagramm zeigte nur 12 % einer Periode; falsche Knoten ohne Kondensator",
+   "befund_en": "“+”, “−” and “~” lay on the wires; time diagram showed only 12 % of a period; wrong nodes without the capacitor",
+   "behoben": true
+  },
+  {
+   "bauteil": "Fotodiode",
+   "ansicht": "Animation",
+   "befund": "Lichtpfeile fehlten; Beschriftung unter der Lichtquelle; Kennlinie abgeschnitten, Arbeitspunkt darauf",
+   "befund_en": "Light arrows missing; label under the light source; characteristic cut off with the operating point on it",
+   "behoben": true
+  },
+  {
+   "bauteil": "Solarzelle",
+   "ansicht": "Extremstellungen",
+   "befund": "Achsen ohne Einheit; Arbeitspunkte halb außerhalb",
+   "befund_en": "Axes without units; operating points half outside",
+   "behoben": true
+  },
+  {
+   "bauteil": "Kapazitätsdiode",
+   "ansicht": "Animation",
+   "befund": "Untere Leitung lief über das Diagramm; Text über dem Diagramm; Achse ohne Einheit",
+   "befund_en": "Bottom wire ran over the graph; text over the graph; axis without unit",
+   "behoben": true
+  },
+  {
+   "bauteil": "LED",
+   "ansicht": "verschiedene Stellungen",
+   "befund": "Widerstandsgerade lag waagerecht auf der Oberkante; Arbeitspunkt halb außerhalb",
+   "befund_en": "Load line lay flat on the top edge; operating point half outside",
+   "behoben": true
+  },
+  {
+   "bauteil": "Laserdiode",
+   "ansicht": "Schaltzeichen und Animation",
+   "befund": "Pfeil schwebte losgelöst; hinterer Spiegel unsichtbar; Texte überlagert",
+   "befund_en": "Arrow floated loose; rear mirror invisible; texts overlapping",
+   "behoben": true
+  },
+  {
+   "bauteil": "TVS-Diode",
+   "ansicht": "Animation",
+   "befund": "Dreiecke 19 px vom Balken entfernt; Diagrammtitel auf der Leitung; falsche Knoten",
+   "befund_en": "Triangles 19 px from the bar; graph title on the wire; wrong nodes",
+   "behoben": true
+  },
+  {
+   "bauteil": "Z-Diode",
+   "ansicht": "Animation",
+   "befund": "„U_E“ auf der Leitungsecke; Knoten an falscher Stelle; Kennlinie abgeschnitten",
+   "befund_en": "“U_E” on the wire corner; node in the wrong place; characteristic cut off",
+   "behoben": true
+  },
+  {
+   "bauteil": "Bipolartransistor (NPN)",
+   "ansicht": "beide Animationen",
+   "befund": "Basisleitung durch „B“ und ohne Anschluss; Index von „R_B“ berührte den Widerstand",
+   "befund_en": "Base wire through “B” and unconnected; “R_B” subscript touched the resistor",
+   "behoben": true
+  },
+  {
+   "bauteil": "PNP-Transistor",
+   "ansicht": "Animation",
+   "befund": "Emitterpfeil auf der Kollektorlinie; obere Schiene und Basisleitung mit 34-px-Lücken",
+   "befund_en": "Emitter arrow on the collector line; top rail and base wire with 34 px gaps",
+   "behoben": true
+  },
+  {
+   "bauteil": "Darlington-Transistor",
+   "ansicht": "Schaltzeichen und Animation",
+   "befund": "Stufen falsch verbunden, Diagonale durch das zweite Symbol, Leitung durch „M“ und Bildunterschrift – neu angeordnet",
+   "befund_en": "Stages wrongly connected, diagonal through the second symbol, wire through “M” and the caption – rearranged",
+   "behoben": true
+  },
+  {
+   "bauteil": "MOSFET (N-Kanal)",
+   "ansicht": "Querschnitt und Schaltzeichen",
+   "befund": "Zuleitungen endeten frei; Gate-Platte als Leitung gezeichnet",
+   "befund_en": "Leads ended loose; gate plate drawn as a wire",
+   "behoben": true
+  },
+  {
+   "bauteil": "P-Kanal-MOSFET",
+   "ansicht": "Animation",
+   "befund": "Substrat am Drain statt an der Source; Arbeitspunkt-Rechnung lieferte 0 A bei voll leitendem Transistor",
+   "befund_en": "Body tied to drain instead of source; operating-point calculation gave 0 A when fully on",
+   "behoben": true
+  },
+  {
+   "bauteil": "JFET",
+   "ansicht": "Animation",
+   "befund": "Als Rechteck ohne Gate gezeichnet – jetzt echtes Schaltzeichen mit Gate-Zweig; Gate-Pfeil der Bibliothek zeigte falsch herum",
+   "befund_en": "Drawn as a rectangle without a gate – now a real symbol with a gate branch; library gate arrow pointed the wrong way",
+   "behoben": true
+  },
+  {
+   "bauteil": "IGBT",
+   "ansicht": "Animation",
+   "befund": "Freilaufdiode antiparallel zum IGBT statt parallel zum Motor; 16-px-Lücke; Kurve oben abgeschnitten; Beschriftungen überlagert",
+   "befund_en": "Flyback diode across the IGBT instead of the motor; 16 px gap; curve cut off at the top; labels overlapping",
+   "behoben": true
+  },
+  {
+   "bauteil": "Fototransistor",
+   "ansicht": "Animation",
+   "befund": "Arbeitswiderstand ohne Verbindung zur 5-V-Leitung; Knoten ohne Abzweig",
+   "befund_en": "Load resistor not connected to the 5 V rail; node without a branch",
+   "behoben": true
+  },
+  {
+   "bauteil": "Thyristor",
+   "ansicht": "Animation",
+   "befund": "Gate-Leitung endete 17 px vor der Zündsteuerung und lief durch „Zündimpuls“",
+   "befund_en": "Gate wire ended 17 px short of the trigger and ran through “gate pulse”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Triac",
+   "ansicht": "Schaltzeichen und Animation",
+   "befund": "MT1/MT2 endeten 17 px vor dem Umriss; Gate-Leitung mit Lücke",
+   "befund_en": "MT1/MT2 ended 17 px short of the outline; gate wire with a gap",
+   "behoben": true
+  },
+  {
+   "bauteil": "Diac",
+   "ansicht": "Animation",
+   "befund": "Diac nicht am Triac-Gate angeschlossen – Dimmer funktionslos gezeichnet; „230 V~“ ragte hinaus",
+   "befund_en": "Diac not connected to the triac gate – dimmer drawn non-functional; “230 V~” stuck out",
+   "behoben": true
+  },
+  {
+   "bauteil": "Timer NE555",
+   "ansicht": "Animation",
+   "befund": "Versorgung endete in der Luft; Statustext im IC-Block von der Ausgangsleitung gekreuzt; Zeitdiagramm mit 55 Perioden",
+   "befund_en": "Supply ended in mid-air; status text inside the IC crossed by the output wire; time diagram with 55 periods",
+   "behoben": true
+  },
+  {
+   "bauteil": "Operationsverstärker",
+   "ansicht": "Animation",
+   "befund": "Kennlinie lag über der Schaltung; Eingangsleitung lief durch R_1; Gegenkopplung kreuzte die Versorgung",
+   "befund_en": "Graph lay over the circuit; input wire ran through R_1; feedback crossed the supply",
+   "behoben": true
+  },
+  {
+   "bauteil": "Spannungsregler",
+   "ansicht": "Animation",
+   "befund": "Ausgangskondensator hing in der Luft statt an Masse; Thermometer über der Schaltung; Hervorhebung im Dunkelmodus unlesbar",
+   "befund_en": "Output capacitor hung in mid-air instead of to ground; thermometer over the circuit; highlight unreadable in dark mode",
+   "behoben": true
+  },
+  {
+   "bauteil": "Alle (Kern)",
+   "ansicht": "Kennlinien",
+   "befund": "Titel und Achsenname überlagert; Kurven liefen als Waagerechte am Rand weiter; Arbeitspunkt ragte am Anschlag hinaus",
+   "befund_en": "Title and axis name overlapping; curves ran on as a horizontal line at the edge; operating point stuck out at the limit",
+   "behoben": true
+  },
+  {
+   "bauteil": "Alle (Kern)",
+   "ansicht": "Zeitdiagramme",
+   "befund": "Titel und Legende lagen über den Kurven; Bildschirmfotos zeigten leere Diagramme",
+   "befund_en": "Title and legend lay over the curves; screenshots showed empty diagrams",
+   "behoben": true
+  },
+  {
+   "bauteil": "Alle (Kern)",
+   "ansicht": "Quellen",
+   "befund": "Wechselspannungsquellen ohne Sinus im Symbol (DIN EN 60617)",
+   "befund_en": "AC sources without a sine in the symbol (IEC 60617)",
+   "behoben": true
+  },
+  {
+   "bauteil": "Alle (Kern)",
+   "ansicht": "Messanzeigen",
+   "befund": "Winzige Werte unlesbar („0,000128 pA“), Bindestrich statt Minuszeichen",
+   "befund_en": "Tiny values unreadable (“0.000128 pA”), hyphen instead of minus sign",
+   "behoben": true
+  },
+  {
+   "bauteil": "Brückengleichrichter",
+   "ansicht": "Animation",
+   "befund": "Minusleitung kreuzte die Trafoleitung – Brücke in Leiterform neu gezeichnet, keine Kreuzung mehr",
+   "befund_en": "Minus wire crossed the transformer wire – bridge redrawn in ladder form, no crossing any more",
+   "behoben": true
+  },
+  {
+   "bauteil": "Kapazitätsdiode",
+   "ansicht": "Animation, alle Reglerstellungen",
+   "befund": "Stromkreis unvollständig: keine Steuerspannungsquelle – ergänzt mit Entkopplungswiderstand und Koppelkondensator; der Regler verstellt diese Quelle",
+   "befund_en": "Circuit incomplete: no tuning voltage source – added with a decoupling resistor and a coupling capacitor; the control sets this source",
+   "behoben": true
+  },
+  {
+   "bauteil": "Schaltregler (Step-down)",
+   "ansicht": "Animation, alle Betriebsarten",
+   "befund": "„Rückführung“ ragte aus der Fläche; „C“ berührte die Platte; Achsenwerte überlappten; Hilfetext nannte eine Farbe, die in „Jung“ anders ist",
+   "befund_en": "“Feedback” stuck out of the area; “C” touched the plate; axis values overlapped; help text named a colour that differs in “young”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Motortreiber (H-Brücke)",
+   "ansicht": "alle Betriebsarten",
+   "befund": "Warntext lief durch Leitungen; Bremspfad falsch zusammengesetzt; Schalter Q1–Q4 wirkten außerhalb von „von Hand“ scheinbar – jetzt ausgegraut",
+   "befund_en": "Warning text ran through wires; braking path wrongly assembled; switches Q1–Q4 seemed active outside “manual” – now greyed out",
+   "behoben": true
+  },
+  {
+   "bauteil": "Spannungsreferenz (TL431)",
+   "ansicht": "Animation, Extremwerte",
+   "befund": "Eingangsspannung links abgeschnitten; „+“ zu weit vom Symbol; Z-Diodenmodell lieferte unrealistische Werte – jetzt Kennlinie mit Knick",
+   "befund_en": "Input voltage cut off on the left; “+” too far from the symbol; Zener model gave unrealistic values – now a characteristic with a knee",
+   "behoben": true
+  },
+  {
+   "bauteil": "Logikgatter",
+   "ansicht": "alle Gatter und Eingangskombinationen",
+   "befund": "Beschriftung „10 kΩ“ lag auf einer Leitung; „nicht benutzt“ ragte in den Gatterrahmen; „&“ im Kopfsymbol der Oberfläche „Jung“ unsichtbar",
+   "befund_en": "“10 kΩ” label lay on a wire; “not used” stuck into the gate frame; “&” invisible in the header symbol of the young edition",
+   "behoben": true
+  },
+  {
+   "bauteil": "Flipflop",
+   "ansicht": "RS (NOR/NAND) und D-Flipflop",
+   "befund": "Zeitachse unten abgeschnitten; Spuren zu dicht; Farbangabe im Text passte nicht zu „Jung“",
+   "befund_en": "Time axis cut off at the bottom; traces too close; colour named in the text did not match “young”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Zähler und Schieberegister",
+   "ansicht": "Lauflicht und 74HC595",
+   "befund": "„Reset“ lag im Taktgeber-Block; „9 V“ stieß an die Batterie; Flankendreieck am Takteingang fehlte",
+   "befund_en": "“Reset” lay inside the clock block; “9 V” touched the battery; edge triangle at the clock input was missing",
+   "behoben": true
+  },
+  {
+   "bauteil": "Optokoppler",
+   "ansicht": "Minimum, Mitte, Maximum",
+   "befund": "Reglerbeschriftung brach zeichenweise um; Kennlinie bei großem R_L flach – jetzt mit Maßstab und Achsenwerten",
+   "befund_en": "Control label wrapped character by character; characteristic flat at large R_L – now scaled with axis values",
+   "behoben": true
+  },
+  {
+   "bauteil": "Mikrocontroller",
+   "ansicht": "alle Chips und Geschwindigkeiten",
+   "befund": "Einrückung im Code ging verloren; Pegeltexte lagen über dem Chiprand; Text stieß an das Masse-Symbol",
+   "befund_en": "Code indentation was lost; level texts lay over the chip edge; text touched the ground symbol",
+   "behoben": true
+  },
+  {
+   "bauteil": "AD-/DA-Wandler",
+   "ansicht": "AD und DA, Extremwerte",
+   "befund": "Text ragte aus der Fläche; Achsenbeschriftung überlagerte den Titel; Welligkeit zeigte den Einschwingvorgang",
+   "befund_en": "Text stuck out of the area; axis label overlapped the title; ripple showed the settling phase",
+   "behoben": true
+  },
+  {
+   "bauteil": "Audioverstärker (LM386)",
+   "ansicht": "Minimum, Mitte, Maximum",
+   "befund": "Verstärkerdreieck doppelt so hoch wie geplant; Zeitdiagramme unten abgeschnitten; Beschriftungen an den Kondensatoren überlappt; nur eine Clipping-Grenze",
+   "befund_en": "Amplifier triangle twice as tall as planned; time diagrams cut off at the bottom; labels at the capacitors overlapping; only one clipping limit",
+   "behoben": true
+  },
+  {
+   "bauteil": "Operationsverstärker",
+   "ansicht": "Animation",
+   "befund": "Eingangsleitung kreuzte den Gegenkopplungszweig ohne Kennzeichnung – jetzt mit Leitungsbrücke (von der neuen Kreuzungsprüfung gefunden)",
+   "befund_en": "Input wire crossed the feedback branch unmarked – now with a wire bridge (found by the new crossing check)",
+   "behoben": true
+  },
+  {
+   "bauteil": "Schalter und Taster",
+   "ansicht": "alle Kontaktarten und Entprellarten",
+   "befund": "Geschlossener Kontakt nicht von der Leitung zu unterscheiden; „C“ auf den Kondensatorplatten; Zeitachse überlappte die Legende",
+   "befund_en": "Closed contact indistinguishable from the wire; “C” on the capacitor plates; time axis overlapped the legend",
+   "behoben": true
+  },
+  {
+   "bauteil": "Reedkontakt",
+   "ansicht": "Abstände, Tacho",
+   "befund": "Pole an den Zungenspitzen vertauscht; Kennlinie lief am Rand entlang; Tachokabel kreuzte die Gabel; Reifen im Dunkelmodus unsichtbar",
+   "befund_en": "Poles at the reed tips swapped; characteristic ran along the edge; speedometer cable crossed the fork; tyre invisible in dark mode",
+   "behoben": true
+  },
+  {
+   "bauteil": "Elektromagnet",
+   "ansicht": "Strom, Kern, Polung, Abschalten",
+   "befund": "Kraftpfeil lag über der Wicklung; Beschriftungen auf Feldlinien schlecht lesbar; Platte fiel unter den Tisch",
+   "befund_en": "Force arrow lay over the winding; labels hard to read on field lines; plate fell below the table",
+   "behoben": true
+  },
+  {
+   "bauteil": "Lautsprecher",
+   "ansicht": "Frequenzen, Impedanz",
+   "befund": "Linien kreuzten „Membran“ und „Lautsprecher“; Sicke unsichtbar; Pegelkurve verließ den Rahmen; Anzeigen wie „405 µ%“",
+   "befund_en": "Lines crossed “membrane” and “loudspeaker”; surround invisible; level curve left the frame; readings like “405 µ%”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Gleichstrommotor",
+   "ansicht": "Spannung, Last, blockiert",
+   "befund": "Bürsten-Beschriftung auf dem Kommutator; Elektronenpfad endete falsch; „polt um“ stand fast ständig",
+   "befund_en": "Brush labels on the commutator; electron path ended wrongly; “commutating” showed almost constantly",
+   "behoben": true
+  },
+  {
+   "bauteil": "Schrittmotor",
+   "ansicht": "Frequenzen, Halbschritt, Last",
+   "befund": "Tabelle ragte aus der Fläche; Spulen verdeckten die Polbuchstaben; Winkel als „140,7 m°“",
+   "befund_en": "Table stuck out of the area; coils hid the pole letters; angles shown as “140.7 m°”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Servomotor",
+   "ansicht": "Pulsbreiten, Last, ohne Signal",
+   "befund": "Text überlagerte den Diagrammtitel; Achsenwerte fehlten; Gradzahlen kollidierten mit der Sollmarke",
+   "befund_en": "Text overlapped the graph title; axis values missing; degree numbers collided with the setpoint mark",
+   "behoben": true
+  },
+  {
+   "bauteil": "Bürstenloser Motor (BLDC)",
+   "ansicht": "PWM, Last, Richtung",
+   "befund": "Zu lange Zeilen ragten aus der Fläche; Vorzeichen in der Tabelle zu klein",
+   "befund_en": "Lines too long stuck out of the area; signs in the table too small",
+   "behoben": true
+  },
+  {
+   "bauteil": "Generator / Dynamo",
+   "ansicht": "Drehzahlen, Gleichrichter",
+   "befund": "Beschriftung neben der Lampe kollidierte; „Spule“ wurde als „Inductor“ übersetzt",
+   "befund_en": "Label beside the lamp collided; “coil” was translated as “inductor”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Mikrofon",
+   "ansicht": "beide Bauarten, Extremwerte",
+   "befund": "Frequenzgangkurve fehlte; „10 µF“ kollidierte mit dem „+“; Membran schwang durch das Schutzgitter; JFET-Schrift in „Jung“ unsichtbar",
+   "befund_en": "Frequency response curve missing; “10 µF” collided with the “+”; membrane swung through the grille; JFET text invisible in “young”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Piezo-Summer",
+   "ansicht": "Summer und Sensor",
+   "befund": "Auswahltexte quetschten die Beschriftung; zackige Spitzen durch eine zu hohe Oberwelle; Scheibe schwang mit falscher Phasenlage",
+   "befund_en": "Option texts squeezed the label; jagged peaks from too high a harmonic; disc vibrated with the wrong phase",
+   "behoben": true
+  },
+  {
+   "bauteil": "Hall-Sensor",
+   "ansicht": "Hall-Effekt und Drehzahlsensor",
+   "befund": "Titel und Achsenname der Kennlinie überlagert; Kraftbeschriftungen nicht eindeutig zugeordnet; Schaltschwellen kaum sichtbar; Felge überlappte den Sensor",
+   "befund_en": "Title and axis name of the characteristic overlapping; force labels not clearly assigned; switching thresholds barely visible; rim overlapped the sensor",
+   "behoben": true
+  },
+  {
+   "bauteil": "Thermoelement",
+   "ansicht": "Typen K, J, T, S, Extremwerte",
+   "befund": "Schalterbeschriftung brach im Wort um; Bindestrich statt Minuszeichen; Beschriftung „im Ofen“ passte nicht zu −200 °C",
+   "befund_en": "Switch label broke mid-word; hyphen instead of minus sign; label “in the furnace” did not fit −200 °C",
+   "behoben": true
+  },
+  {
+   "bauteil": "Dehnungsmessstreifen",
+   "ansicht": "Viertel-, Halb-, Vollbrücke",
+   "befund": "Aufruffehler beim Symbol (NaN); Kraftpfeil und Beschriftung kollidierten mit Gewicht und Batterie; Mäander im Dunkelmodus schlecht sichtbar",
+   "befund_en": "Call error in the symbol (NaN); force arrow and label collided with weight and battery; meander poorly visible in dark mode",
+   "behoben": true
+  },
+  {
+   "bauteil": "Feuchtesensor",
+   "ansicht": "Feuchte und Temperatur, Extremwerte",
+   "befund": "Elektrodensegment ragte aus dem Schichtstapel; Taupunkt-Beschriftung überlappte Rand und Kurve",
+   "befund_en": "Electrode segment stuck out of the layer stack; dew-point label overlapped edge and curve",
+   "behoben": true
+  },
+  {
+   "bauteil": "Drehgeber",
+   "ansicht": "alle Typen, beide Richtungen",
+   "befund": "Prellen unsichtbar (zu kurzes Fenster); Hinweistext stieß an das Masse-Symbol; Beschriftung C stand auch im optischen Modus",
+   "befund_en": "Bounce invisible (window too short); hint text touched the ground symbol; label C shown in optical mode too",
+   "behoben": true
+  },
+  {
+   "bauteil": "Beschleunigungssensor",
+   "ansicht": "Neigung, Gehen, Aufprall",
+   "befund": "Anker zu kontrastarm; C1/C2-Anzeige zu lang",
+   "befund_en": "Anchors too low in contrast; C1/C2 reading too long",
+   "behoben": true
+  },
+  {
+   "bauteil": "Ultraschallsensor",
+   "ansicht": "Abstände, Temperaturen, Hindernisarten",
+   "befund": "Beschriftungen im Zeitdiagramm überlagert; Wellenbögen liefen über „Hindernis“",
+   "befund_en": "Labels in the timing diagram overlapping; wave arcs ran over “obstacle”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Bewegungsmelder (PIR)",
+   "ansicht": "alle Szenen",
+   "befund": "Zustandstext überlagerte den Diagrammtitel; Zonenfarben in „Jung“ anders als im Text",
+   "befund_en": "Status text overlapped the graph title; zone colours in “young” differed from the text",
+   "behoben": true
+  },
+  {
+   "bauteil": "Gassensor",
+   "ansicht": "Gase, Heizung, Extremwerte",
+   "befund": "Achsenbeschriftung kollidierte mit der Skalenzahl; Gasmoleküle verdeckten Beschriftungen; „Aufwärmen“ bei ausgeschalteter Heizung",
+   "befund_en": "Axis label collided with the scale number; gas molecules hid labels; “warming up” with the heater off",
+   "behoben": true
+  },
+  {
+   "bauteil": "Hall-Sensor",
+   "ansicht": "Schaltzeichen",
+   "befund": "Schaltzeichen des Hall-Generators trug ein „H“ statt des Kreuzes für magnetische Abhängigkeit – angepasst nach IEC 60617 S00688 (Widerstand S00555 + Kreuz S00123 + zwei Anschlüsse); Beleg: Ohkubo, Report of IEC-IEEE joint standardization, IWSSD 2016, Fig. 6",
+   "befund_en": "The Hall generator symbol carried an “H” instead of the cross for magnetic dependence – corrected to IEC 60617 S00688 (resistor S00555 + cross S00123 + two connections); source: Ohkubo, Report of IEC-IEEE joint standardization, IWSSD 2016, Fig. 6",
+   "behoben": true
+  },
+  {
+   "bauteil": "Batterie und Akku",
+   "ansicht": "Alle vier Zellchemien, Lastwiderstand, Ladezustand, Schalter",
+   "befund": "Restlaufzeit in falscher Einheit; tiefgestelltes „Kl“ im Achsennamen ragte in den Diagrammtitel; Elektronen standen bei ausgeschaltetem Verbraucher still; Plus/Minus im Kachelsymbol zu weit entfernt",
+   "befund_en": "Remaining runtime in the wrong unit; subscript in the axis name reached into the diagram title; electrons stood still with the load off; plus/minus in the tile symbol too far away",
+   "behoben": true
+  },
+  {
+   "bauteil": "Lithium-Akku mit Ladeschaltung",
+   "ansicht": "Vier Betriebsfälle, C-Rate, Startladung",
+   "befund": "Hilfetext zeigte „undefined“; Zellbeschriftung lag auf dem Batteriesymbol; Spitzenstrom beim Kurzschluss nicht sichtbar",
+   "befund_en": "Help text showed “undefined”; cell label lay on the battery symbol; peak current during the short circuit not visible",
+   "behoben": true
+  },
+  {
+   "bauteil": "Lithium-Akku, H-Brücke, Schaltregler",
+   "ansicht": "Schaltzeichen MOSFET (Symbolbibliothek)",
+   "befund": "Die Bibliothek zeichnete den Kanal der MOSFETs durchgehend – das ist das Zeichen des Verarmungstyps. Jetzt nach DIN EN 60617 dreifach unterbrochen (Anreicherungstyp, selbstsperrend); in allen drei Bauteilen neu angesehen",
+   "befund_en": "The library drew the MOSFET channel as a solid line – the symbol of the depletion type. Now broken into three parts per IEC 60617 (enhancement type, normally off); re-checked in all three components",
+   "behoben": true
+  },
+  {
+   "bauteil": "Brennstoffzelle",
+   "ansicht": "Wasserstoff-Zufuhr, Laststrom, Stack",
+   "befund": "„Luft (O₂)“ stand auf einer Leitung; Linie bei 1,23 V lag außerhalb der Achse, ihre Beschriftung berührte den Rahmen; „U = …“ berührte die Gasbeschriftung",
+   "befund_en": "“Air (O₂)” sat on a wire; the 1.23 V line lay outside the axis and its label touched the frame; “U = …” touched the gas label",
+   "behoben": true
+  },
+  {
+   "bauteil": "Glühlampe, Glimmlampe, Elektronenröhre",
+   "ansicht": "Alle Regler- und Schalterstellungen, hell/dunkel, jung",
+   "befund": "Bei der Abnahme keine Fehler; Achsenname mit Tiefstellung im Kern 20 px höher gesetzt, damit er den Diagrammtitel nicht berührt (auch beim JFET geprüft)",
+   "befund_en": "No errors at acceptance; axis name with subscript moved 20 px higher in the core so it does not touch the diagram title (also checked on the JFET)",
+   "behoben": true
+  },
+  {
+   "bauteil": "Netzteil, Konstantstromquelle, Funktionsgenerator",
+   "ansicht": "Alle Regler- und Auswahlstellungen, hell/dunkel, jung",
+   "befund": "Bei der Abnahme keine weiteren Fehler; Brückengleichrichter im Netzteil in Leiterform, Strom- und Spannungsquelle nach Norm unterschieden",
+   "befund_en": "No further errors at acceptance; bridge rectifier in the power supply in ladder form, current and voltage source distinguished per standard",
+   "behoben": true
+  },
+  {
+   "bauteil": "RC-Tiefpass und Hochpass",
+   "ansicht": "Tief-/Hochpass, Sinus/Rechteck, Extremwerte von R, C und f",
+   "befund": "Asymptote ragte aus dem Bode-Diagramm; „−3 dB“ und „f_g“ lagen auf der Kurve; Titel und Legende überlappten; Zahlen mit falschem SI-Vorsatz",
+   "befund_en": "Asymptote stuck out of the Bode plot; “−3 dB” and “f_g” lay on the curve; title and legend overlapped; numbers with a wrong SI prefix",
+   "behoben": true
+  },
+  {
+   "bauteil": "Gleichrichter mit Glättung",
+   "ansicht": "Einweg/Brücke, C und Laststrom an den Grenzen",
+   "befund": "Bei zu kleinem C rechnete die Konstantstromlast den Elko negativ (jetzt begrenzt mit Warnung); Elko-Beschriftung kollidierte mit dem „+“",
+   "befund_en": "With too small a C the constant-current load drove the capacitor negative (now limited, with a warning); capacitor label collided with the “+”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Spannungsverdoppler",
+   "ansicht": "Villard, Delon, Kaskade mit 1–4 Stufen, Last",
+   "befund": "Knoten am Massepunkt der Kaskade fehlte; Kondensatornamen fehlten an den Spannungswerten; Auswahltexte brachen um",
+   "befund_en": "Junction dot at the cascade ground point was missing; capacitor names missing at the voltage values; option texts wrapped",
+   "behoben": true
+  },
+  {
+   "bauteil": "Emitterschaltung",
+   "ansicht": "Amplitude, Arbeitspunkt, R_C, C_E an/aus",
+   "befund": "Beschriftung C_K2 von einer Leitung gekreuzt; Tiefstellungen überlappten die Wertzeilen; Kachel zu gedrängt",
+   "befund_en": "Label C_K2 crossed by a wire; subscripts overlapped the value lines; tile too crowded",
+   "behoben": true
+  },
+  {
+   "bauteil": "Astabile Kippstufe",
+   "ansicht": "R_B, C, U_B von 3 bis 9 V",
+   "befund": "Koppelzweige mit Leitungsbrücken; Beschriftung LED2 lag auf den Lichtpfeilen; Startwert U_B auf 6 V gesetzt, damit die Grundansicht U_EBO einhält (bei 9 V erscheint die Warnung weiterhin)",
+   "befund_en": "Coupling branches drawn with wire bridges; label LED2 lay on the light arrows; default U_B set to 6 V so the start view stays within U_EBO (the warning still appears at 9 V)",
+   "behoben": true
+  },
+  {
+   "bauteil": "Schmitt-Trigger",
+   "ansicht": "Invertierend/nicht invertierend, Sinus/Dreieck, Rauschen, R1/R2",
+   "befund": "Statuszeile lief durch das Massesymbol; zweiter Ast der Hystereseschleife falsch gezeichnet; Schwellenbeschriftung ragte aus dem Rahmen",
+   "befund_en": "Status line ran through the ground symbol; second branch of the hysteresis loop drawn wrongly; threshold labels stuck out of the frame",
+   "behoben": true
+  },
+  {
+   "bauteil": "Phasenschieber-Oszillator",
+   "ansicht": "Verstärkung 10–60, R und C an den Grenzen",
+   "befund": "Hinweistext lag auf dem Massesymbol; Kachel unlesbar; Anzeige „345 m“ statt 0,34",
+   "befund_en": "Note text lay on the ground symbol; tile unreadable; display “345 m” instead of 0.34",
+   "behoben": true
+  },
+  {
+   "bauteil": "Wien-Brücken-Oszillator",
+   "ansicht": "Alle vier Stabilisierungen, Verstärkung, Frequenz",
+   "befund": "U_aus überlappte die Phasenachse; Hervorhebung der Dioden vertauscht; wirksame Verstärkung bei Dioden falsch berechnet",
+   "befund_en": "U_out overlapped the phase axis; diode highlighting swapped; effective gain wrong with diodes",
+   "behoben": true
+  },
+  {
+   "bauteil": "Aktives Filter (Sallen-Key)",
+   "ansicht": "Tief-/Hochpass, alle Filtertypen, freie Güte, f_g",
+   "befund": "Werte lagen auf den Kondensatorplatten; Steigungsbeschriftungen auf den Kurven; Vorzeichen beim Hochpass fehlte",
+   "befund_en": "Values lay on the capacitor plates; slope labels on the curves; sign missing for the high-pass",
+   "behoben": true
+  },
+  {
+   "bauteil": "Wheatstone-Brücke",
+   "ansicht": "Poti, NTC, DMS Viertel-/Halb-/Vollbrücke",
+   "befund": "Messwert lag auf Leitung bzw. Poti-Pfeil; „−ϑ“ an einer Leitung; Kurve lief aus dem Rahmen",
+   "befund_en": "Reading lay on a wire or the pot arrow; “−ϑ” touched a wire; curve ran out of the frame",
+   "behoben": true
+  },
+  {
+   "bauteil": "PWM-Dimmer",
+   "ansicht": "Quellen, Lasten, Tastgrad, 5 Hz–20 kHz",
+   "befund": "Motor-Zuleitung endete nicht am Anschluss; Lampenbeschriftung verdeckte das Symbol; „12 V“ in der bunten Fassung abgeschnitten",
+   "befund_en": "Motor lead did not end at the terminal; lamp label covered the symbol; “12 V” clipped in the colourful edition",
+   "behoben": true
+  },
+  {
+   "bauteil": "Halbaddierer",
+   "ansicht": "Alle vier Eingangskombinationen, Volladdierer",
+   "befund": "Beschriftung „Summe S“ kollidierte mit den Formeln; LED-Beschriftungen zu nah an den Lichtpfeilen",
+   "befund_en": "Label “sum S” collided with the formulas; LED labels too close to the light arrows",
+   "behoben": true
+  },
+  {
+   "bauteil": "Wechselrichter",
+   "ansicht": "Drei Kurvenformen, Filter, Trafo, Frequenz",
+   "befund": "Beschriftung „C 25 µF“ lag auf einer Leitung; Klirrfaktor beim modifizierten Sinus im Text zu niedrig (korrigiert auf ≈ 31 % bzw. 48 %)",
+   "befund_en": "Label “C 25 µF” lay on a wire; THD of the modified sine too low in the text (corrected to ≈ 31 % or 48 %)",
+   "behoben": true
+  },
+  {
+   "bauteil": "Feuchtesensor",
+   "ansicht": "Feuchte 5/55/100 %, Temperatur −10/20/50 °C",
+   "befund": "Kennlinie auf das aktuelle HS1101LF umgestellt (Datenblatt); dabei fiel auf, dass die Beschriftung „Taupunkt …“ bei mehreren Stellungen von der Kurve bzw. der 0-°C-Linie gekreuzt wurde – sie steht jetzt fest oben im Diagramm",
+   "befund_en": "Curve switched to the current HS1101LF (datasheet); this showed that the “dew point …” label was crossed by the curve or the 0 °C line in several positions – it now sits at a fixed place at the top of the diagram",
+   "behoben": true
+  },
+  {
+   "bauteil": "Lithium-Akku mit Ladeschaltung",
+   "ansicht": "Schutz-MOSFETs, alle Betriebsfälle",
+   "befund": "Die beiden Schutz-MOSFETs hatten die Sources in der Mitte (gemeinsame Source). Dann ließe die Body-Diode des Entlade-FET gerade den Entladestrom durch – im Widerspruch zum Text. Jetzt wie im FS8205A mit gemeinsamem Drain, die Body-Dioden sind eingezeichnet (Anode an der Source) und leuchten im neuen Betriebsfall „Nach Tiefentladung“",
+   "befund_en": "The two protection MOSFETs had their sources in the middle (common source). The discharge FET’s body diode would then pass the discharge current – contradicting the text. Now with a common drain as in the FS8205A, the body diodes are drawn (anode at the source) and light up in the new operating case “after deep discharge”",
+   "behoben": true
+  },
+  {
+   "bauteil": "Wechselrichter",
+   "ansicht": "H-Brücke, alle Kurvenformen",
+   "befund": "Body-Dioden der vier MOSFETs eingezeichnet (Freilauf für Filterdrossel und Trafo); die Beschriftungen von Q3 und Q4 stehen jetzt rechts, damit sie nicht an der Diode von Q1/Q2 liegen",
+   "befund_en": "Body diodes of the four MOSFETs drawn (freewheeling for filter inductor and transformer); the labels of Q3 and Q4 now sit on the right so they do not touch the diode of Q1/Q2",
+   "behoben": true
+  }
+ ]
+}

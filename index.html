@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simulation of Electronic Components</title>
+<style>
+  :root { --bg: #f4f6fa; --karte: #fff; --text: #17202b; --gedimmt: #5b6778; --rand: #dde3ec; --akzent: #0f766e; color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0e141c; --karte: #161e29; --text: #e6edf5; --gedimmt: #9aa7b8; --rand: #263243; --akzent: #2dd4bf; color-scheme: dark; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: var(--bg); color: var(--text); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Ubuntu, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 2.5rem 1rem 2rem; }
+  .kopf { text-align: center; margin-bottom: 2rem; }
+  .logo { display: inline-grid; place-items: center; width: 3.2rem; height: 3.2rem; border-radius: 14px; font-size: 1.8rem;
+    background: linear-gradient(135deg, #0f766e, #2563eb); color: #fff; margin-bottom: .6rem; }
+  h1 { font-size: clamp(1.8rem, 4.5vw, 2.7rem); margin: .2rem 0 .4rem; line-height: 1.15; }
+  .kopf p { color: var(--gedimmt); margin: 0 auto; max-width: 40rem; }
+  .wahl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+  .version { display: flex; flex-direction: column; text-decoration: none; color: inherit; border-radius: 22px; overflow: hidden;
+    background: var(--karte); border: 1px solid var(--rand); transition: transform .18s, box-shadow .18s; }
+  .version:hover, .version:focus-visible { transform: translateY(-5px); box-shadow: 0 18px 40px rgba(0,0,0,.16); outline: none; }
+  .vorschau { aspect-ratio: 16 / 10; background: #e2e8f0 center top / cover no-repeat; border-bottom: 1px solid var(--rand); }
+  .text { padding: 1.1rem 1.3rem 1.3rem; display: flex; flex-direction: column; gap: .35rem; flex: 1; }
+  .version h2 { margin: 0; font-size: 1.45rem; }
+  .version p { margin: 0; color: var(--gedimmt); }
+  .los { margin-top: auto; padding-top: .6rem; font-weight: 700; }
+  .klassisch .vorschau { background-image: url("docs/site-en/bilder/led.png"); }
+  .klassisch h2, .klassisch .los { color: var(--akzent); }
+  .jung { background: linear-gradient(160deg, #1b1240, #0b0820); color: #f5f3ff; border-color: transparent; }
+  .jung .vorschau { background-image: url("docs/site-en/bilder/jung-start.png"); border-color: rgba(255,255,255,.12); }
+  .jung p { color: #c4bdf0; }
+  .jung h2, .jung .los { background: linear-gradient(120deg, #22d3ee, #a855f7 50%, #f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .jung:hover { box-shadow: 0 18px 50px rgba(168, 85, 247, .4); }
+  .marke { display: inline-block; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--gedimmt); }
+  .jung .marke { color: #f472b6; }
+  .gleich { text-align: center; color: var(--gedimmt); font-size: .95rem; margin: 1.4rem 0 1.8rem; }
+  .doku { display: flex; gap: .8rem; justify-content: center; flex-wrap: wrap; }
+  .doku a { text-decoration: none; color: var(--text); background: var(--karte); border: 1px solid var(--rand); border-radius: 999px; padding: .55rem 1.1rem; font-weight: 600; }
+  .doku a:hover { border-color: var(--akzent); color: var(--akzent); }
+  .sprache { position: absolute; top: 1rem; right: 1rem; text-decoration: none; color: var(--text); background: var(--karte); border: 1px solid var(--rand); border-radius: 999px; padding: .35rem .9rem; font-weight: 600; font-size: .9rem; }
+  .sprache:hover { border-color: var(--akzent); }
+  @media (max-width: 760px) { .wahl { grid-template-columns: 1fr; } main { padding-top: 1.5rem; } }
+  @media (prefers-reduced-motion: reduce) { .version { transition: none; } }
+</style>
+<link rel="icon" href="assets/icon/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icon/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/icon/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/icon/icon-180.png">
+<meta name="theme-color" content="#0f766e">
+<link rel="manifest" href="site.webmanifest">
+</head>
+<body>
+<a class="sprache" href="index-de.html" lang="de">🇩🇪 Deutsch</a>
+<main>
+  <header class="kopf">
+    <div class="logo" aria-hidden="true">⏚</div>
+    <h1>Simulation of Electronic Components</h1>
+    <p><!--ZAHLEN:bauteile-->93<!--/ZAHLEN--> components with <!--ZAHLEN:animationen-->105<!--/ZAHLEN--> interactive animations and mouse help. Choose your interface:</p>
+  </header>
+  <div class="wahl">
+    <a class="version klassisch" href="app-en/index.html">
+      <div class="vorschau" role="img" aria-label="Preview of the classic edition"></div>
+      <div class="text">
+        <span class="marke">Edition 1</span>
+        <h2>Classic</h2>
+        <p>Clear and matter-of-fact – like a good textbook, but interactive. Light or dark.</p>
+        <span class="los">Open classic edition →</span>
+      </div>
+    </a>
+    <a class="version jung" href="app-jung-en/index.html">
+      <div class="vorschau" role="img" aria-label="Preview of the young edition"></div>
+      <div class="text">
+        <span class="marke">Edition 2</span>
+        <h2>Young ⚡</h2>
+        <p>Colourful and modern, with emojis, a progress tracker and a neon look – electronics? Easy!</p>
+        <span class="los">Open “young” edition →</span>
+      </div>
+    </a>
+  </div>
+  <p class="gleich">Both editions have the same content, animations and explanations – only the look is different. You can switch at any time (top right).</p>
+  <nav class="doku" aria-label="Documentation">
+    <a href="docs/site-en/index.html">📖 Documentation (website)</a>
+    <a href="docs/Documentation_Simulation_of_Electronic_Components.pdf">📄 Documentation (PDF)</a>
+  </nav>
+</main>
+</body>
+</html>

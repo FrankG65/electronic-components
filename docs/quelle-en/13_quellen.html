@@ -1,0 +1,62 @@
+<h2 id="quellen">Sources and datasheets</h2>
+<p>Wherever possible, the ratings in the app are backed by the <b>manufacturer’s datasheet</b>. Every component therefore has its own section “Datasheet values and sources” with a table: rating, value, type number and a source field. “verified” links to the datasheet the value was read from; “typical value” means a common value from the literature without a datasheet reference.</p>
+<p>The sources are kept in <code>docs/daten/datenblaetter.json</code>. From it the documentation build generates <code>app/sprache/datenblatt.js</code>, which the app and the documentation share – so each value exists in exactly one place.</p>
+<h3 id="quellen-werkzeug">Tool</h3>
+<p>Fetch a datasheet and report its text length (the PDFs are cached in <code>docs/daten/datenblatt-cache/</code> and are not kept in the repository):</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 tools/datenblatt.py laden https://www.vishay.com/docs/88503/1n4001.pdf</code></pre>
+<p>Search a datasheet for ratings (regular expression, last number = context lines):</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 tools/datenblatt.py suchen https://www.vishay.com/docs/88503/1n4001.pdf "VRRM|IF\(AV\)|VF" 1</code></pre>
+<p>Check the source table and show an overview:</p>
+<pre class="befehl"><code>cd /path/to/project
+python3 tools/datenblatt.py pruefen
+python3 tools/datenblatt.py bericht</code></pre>
+<h3 id="quellen-erreichbar">What was reachable</h3>
+<p>The datasheets are fetched directly from the manufacturers (HTTPS, ordinary browser identification, no personal data in the request). Status of the check:</p>
+<table>
+  <tr><th>Source</th><th>Result</th></tr>
+  <tr><td>Texas Instruments (ti.com)</td><td>✅ PDF download works (NE555, LM340/7805)</td></tr>
+  <tr><td>Vishay (vishay.com)</td><td>✅ works (1N4001–1N4007, 1N4148, BZX55, NTCLE100E3)</td></tr>
+  <tr><td>onsemi (onsemi.com)</td><td>✅ works (BC546–BC550)</td></tr>
+  <tr><td>Infineon (infineon.com)</td><td>✅ works with the new document address (IRLZ44N); the old <code>/dgdl/</code> link returns 404</td></tr>
+  <tr><td>Bourns (bourns.com)</td><td>✅ works (trimmer 3296)</td></tr>
+  <tr><td>Omron (omronfs.omron.com)</td><td>✅ works (relay G5LE)</td></tr>
+  <tr><td>Kingbright (kingbrightusa.com)</td><td>✅ works (LED WP7113ID); some file names return 404</td></tr>
+  <tr><td>Mouser (mouser.de)</td><td>✅ product pages reachable</td></tr>
+  <tr><td>Nexperia (nexperia.com)</td><td>❌ HTTP 403 (automated requests are rejected)</td></tr>
+  <tr><td>alldatasheet.com</td><td>❌ HTTP 403</td></tr>
+</table>
+<p>For manufacturers that reject automated requests, the values can be backed by another source for the same part (another maker of the same type number, a distributor product page) or entered by hand from the datasheet.</p>
+<h3 id="quellen-vollpruefung">Check of all components</h3>
+<p>In December 2026 the ratings of <b>all 93 entries</b> were checked against manufacturers’ datasheets: 3–8 key values of concrete reference types per component (for circuits, the parts used), each value with its location in the PDF text. Deviations were corrected in the component texts (German and English) – 72 corrections in total, e.g. P<sub>tot</sub> of the BC557 (625 instead of 500 mW), the NE555’s maximum frequency (≈ 100 kHz instead of 500 kHz) or the SM58’s sensitivity (1.6 mV/Pa). Blocked servers were not circumvented; another official source was used instead (another manufacturer of the same type, a distributor).</p>
+<table>
+  <tr><th>Group</th><th>Entries</th><th>verified</th><th>typical value</th></tr>
+  <tr><td>Basics</td><td>4</td><td>24</td><td>0</td></tr>
+  <tr><td>More passive components</td><td>12</td><td>69</td><td>4</td></tr>
+  <tr><td>Diodes</td><td>10</td><td>53</td><td>5</td></tr>
+  <tr><td>Transistors</td><td>8</td><td>44</td><td>1</td></tr>
+  <tr><td>Thyristors</td><td>3</td><td>16</td><td>2</td></tr>
+  <tr><td>Integrated circuits</td><td>13</td><td>136</td><td>5</td></tr>
+  <tr><td>Electromechanics and transducers</td><td>12</td><td>81</td><td>12</td></tr>
+  <tr><td>Sensors</td><td>9</td><td>56</td><td>3</td></tr>
+  <tr><td>Sources and lamps</td><td>9</td><td>43</td><td>8</td></tr>
+  <tr><td>Circuits</td><td>13</td><td>75</td><td>0</td></tr>
+  <tr><td><b>Total</b></td><td><b>93</b></td><td><b>597</b></td><td><b>40</b></td></tr>
+</table>
+<p>Not or only partly verified (values remain “typical value”):</p>
+<ul>
+  <li>Varactor diode: 1SV149 (Toshiba) not reachable; BB212 only as the original Philips PDF on a mirror site (NXP 404, Nexperia 403)</li>
+  <li>JFET: the J113 is not in the reachable onsemi datasheet (only J111/J112); the 2N3819 is verified</li>
+  <li>Logic gates and counter: TI’s CD4011B and CD4017B datasheets are image scans without text; verified via onsemi MC14011B and MC14017B (same type)</li>
+  <li>DC motor: Mabuchi FA-130 / RS-385 only as an image PDF without text; the Faulhaber coreless motor is verified</li>
+  <li>Stepper motor: 17HS4401 without a manufacturer datasheet (only contradictory dealer data); A4988 and 28BYJ-48 are verified</li>
+  <li>Servo MG90S, generators without a type (bottle dynamo, crank torch, alternator), BLDC examples (drone, hard disk, hub motor; Noctua answers HTTP 429)</li>
+  <li>Piezo: Murata 7BB-27-4 (403 or timeout); PKM17EPP-4001-B0 verified via the current version PKM17EPPH4001-B0</li>
+  <li>Motion detector (PIR): Nicera no longer lists the RE200B, HC-SR501 and AM312 are modules without a manufacturer – all values are typical values</li>
+  <li>Power supply: transformer Block VB 18/1/12 without a datasheet on block.eu; constant current source: PT4115 only as a JavaScript page</li>
+  <li>Fuel cell: Horizon datasheets 403; cell voltage and temperature are textbook values; the Ballard module is verified</li>
+  <li>Gas sensor: Winsen answers 403; verified via the Hanwei originals</li>
+</ul>
+<h3 id="quellen-stand">Status</h3>
+<!--GENERIERT:quellen-->

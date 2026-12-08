@@ -1,0 +1,32 @@
+<h2 id="browser">Unterstützte Browser</h2>
+<p>Die Apps, die Startseiten und die Doku-Websites laufen in allen gängigen Browsern. Verwendet werden nur breit unterstützte Web-Standards – kein Framework, keine Module, keine Chromium-eigenen Funktionen. Wo neuere CSS-Eigenschaften genutzt werden (<code>color-mix</code>, <code>backdrop-filter</code>), steht davor ein Rückfallwert, sodass ältere Browser nur etwas schlichter aussehen, aber vollständig funktionieren.</p>
+<h3 id="browser-mindest">Mindestversionen</h3>
+<table>
+  <tr><th>Browser</th><th>Engine</th><th>empfohlen ab</th><th>Grund für die Grenze</th></tr>
+  <tr><td>Google Chrome</td><td>Blink</td><td>111</td><td><code>color-mix()</code> (ältere Versionen nutzen den Rückfallwert)</td></tr>
+  <tr><td>Mozilla Firefox</td><td>Gecko</td><td>113</td><td><code>color-mix()</code>; <code>backdrop-filter</code> ab Version 103</td></tr>
+  <tr><td>Microsoft Edge</td><td>Blink</td><td>111</td><td>wie Chrome</td></tr>
+  <tr><td>Brave</td><td>Blink</td><td>1.49 (Chromium 111)</td><td>wie Chrome</td></tr>
+  <tr><td>Opera</td><td>Blink</td><td>97 (Chromium 111)</td><td>wie Chrome</td></tr>
+  <tr><td>Safari</td><td>WebKit</td><td>16.2</td><td>nicht getestet, sollte aber laufen</td></tr>
+</table>
+<p>Ohne die genannten Eigenschaften, also in deutlich älteren Browsern, bleiben alle Animationen, Regler, Messwerte und die Maus-Hilfe nutzbar; es fehlen nur weiche Farbverläufe und Milchglas-Effekte.</p>
+<h3 id="browser-ergebnis">Testergebnis je Browser</h3>
+<!--GENERIERT:browser-->
+<h3 id="browser-selbst">Selbst prüfen</h3>
+<p>Die Seite <code>test.html</code> führt den vollständigen Selbsttest in dem Browser aus, in dem sie geöffnet wird: alle Bauteile, alle Regler auf Minimum und Maximum, alle Hilfetexte, in beiden Oberflächen und beiden Sprachen. Server starten:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./start.sh --ohne-browser</code></pre>
+<p>Danach <code>http://localhost:8000/test.html</code> in jedem Browser aufrufen, der geprüft werden soll. Das Ergebnis steht oben auf der Seite.</p>
+<p>Einen bestimmten Browser direkt starten:</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./start.sh --browser firefox</code></pre>
+<p>Möglich sind <code>chrome</code>, <code>chromium</code>, <code>firefox</code>, <code>brave</code>, <code>edge</code> und <code>opera</code>. Ohne diese Option wird der Standardbrowser des Systems verwendet.</p>
+<p>Der automatische Selbsttest (<code>./test.sh</code>) startet zusätzlich jeden gefundenen Browser unsichtbar im Hintergrund, lässt ihn <code>test.html</code> ausführen und wertet das Ergebnis aus. Eine bereits laufende Browsersitzung wird dabei nicht angefasst: Jeder Testlauf bekommt ein eigenes, frisches Profil.</p>
+<h3 id="browser-hinweise">Besonderheiten</h3>
+<ul>
+  <li><b>Öffnen per Doppelklick (<code>file://</code>):</b> Die Apps selbst laufen auch ohne Server. Die Testseite <code>test.html</code> braucht dagegen den lokalen Server, weil Firefox den Zugriff zwischen lokalen Dateien unterbindet.</li>
+  <li><b>Firefox als Snap-Paket</b> (Ubuntu-Standard) kann nur auf Ordner unterhalb von <code>~/snap/firefox/</code> zugreifen. Der Selbsttest legt sein Testprofil deshalb dort an.</li>
+  <li><b>Opera und Brave</b> sind ebenfalls Snap-Pakete; sie verhalten sich wie Chrome, weil sie dieselbe Engine (Blink) verwenden.</li>
+  <li><b>Hell/Dunkel</b> richtet sich nach der Systemeinstellung und lässt sich in jeder App umschalten; die Wahl speichert der Browser lokal.</li>
+</ul>

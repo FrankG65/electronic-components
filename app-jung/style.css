@@ -1,0 +1,195 @@
+/* Version „Jung“ – bunte, moderne Oberfläche. Baut auf ../app/style.css auf (gleiche Zeichenklassen),
+ * überschreibt Farben, Formen und Layout. Standard: dunkles Neon-Design, umschaltbar auf helles Pastell. */
+:root, :root[data-theme="dark"] {
+  --bg: #0b0820; --karte: rgba(255, 255, 255, .065); --karte-fest: #191433; --text: #f5f3ff; --gedimmt: #b9b2e0; --rand: rgba(255, 255, 255, .13);
+  --akzent: #22d3ee; --akzent2: #f472b6; --akzent3: #a3e635; --akzent-hell: rgba(34, 211, 238, .16);
+  --verlauf: linear-gradient(120deg, #22d3ee, #a855f7 50%, #f472b6);
+  --draht: #e0e7ff; --symbol-fl: #1b1640; --flaeche: rgba(255, 255, 255, .07); --graph-bg: rgba(10, 6, 30, .55); --gitter: rgba(255, 255, 255, .08);
+  --elektron: #38bdf8; --loch: #fb7185; --kurve1: #a3e635; --kurve2: #f472b6; --kurve3: #facc15;
+  --p-zone: rgba(251, 113, 133, .22); --n-zone: rgba(56, 189, 248, .22); --sperr: rgba(250, 204, 21, .28); --metall: #8b93b8; --oxid: #fbbf24;
+  --feld: #c084fc; --magnet: #4ade80;
+  --buehne: radial-gradient(120% 120% at 0% 0%, rgba(168, 85, 247, .22), transparent 55%), radial-gradient(120% 120% at 100% 100%, rgba(34, 211, 238, .18), transparent 55%), rgba(8, 5, 25, .65);
+  color-scheme: dark;
+}
+:root[data-theme="light"] {
+  --bg: #fdf4ff; --karte: rgba(255, 255, 255, .8); --karte-fest: #ffffff; --text: #1e1b4b; --gedimmt: #5b5683; --rand: rgba(124, 58, 237, .16);
+  --akzent: #7c3aed; --akzent2: #db2777; --akzent3: #65a30d; --akzent-hell: rgba(124, 58, 237, .1);
+  --verlauf: linear-gradient(120deg, #06b6d4, #7c3aed 50%, #db2777);
+  --draht: #1e1b4b; --symbol-fl: #ffffff; --flaeche: rgba(124, 58, 237, .06); --graph-bg: rgba(255, 255, 255, .85); --gitter: rgba(30, 27, 75, .08);
+  --elektron: #0284c7; --loch: #e11d48; --kurve1: #16a34a; --kurve2: #db2777; --kurve3: #ca8a04;
+  --p-zone: #ffe4e6; --n-zone: #e0f2fe; --sperr: #fef9c3; --metall: #94a3b8; --oxid: #fde68a;
+  --feld: #9333ea; --magnet: #059669;
+  --buehne: radial-gradient(120% 120% at 0% 0%, rgba(168, 85, 247, .12), transparent 55%), radial-gradient(120% 120% at 100% 100%, rgba(6, 182, 212, .12), transparent 55%), #ffffff;
+  color-scheme: light;
+}
+
+body { font-family: ui-rounded, "SF Pro Rounded", system-ui, "Segoe UI", Ubuntu, sans-serif; background: var(--bg); }
+h1, h2, h3 { letter-spacing: -.01em; }
+
+/* bewegter Farbhintergrund */
+.hintergrund { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.hintergrund span { position: absolute; width: 60vmax; height: 60vmax; border-radius: 50%; filter: blur(80px); opacity: .45; animation: schweben 24s ease-in-out infinite alternate; }
+.hintergrund span:nth-child(1) { background: #7c3aed; left: -15vmax; top: -20vmax; }
+.hintergrund span:nth-child(2) { background: #db2777; right: -20vmax; top: 10vh; animation-delay: -8s; }
+.hintergrund span:nth-child(3) { background: #0891b2; left: 20vw; bottom: -30vmax; animation-delay: -16s; }
+:root[data-theme="light"] .hintergrund span { opacity: .18; }
+@keyframes schweben { to { transform: translate(8vmax, 6vmax) scale(1.15); } }
+
+/* Kopfleiste */
+.leiste { background: rgba(11, 8, 32, .55); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--rand); }
+:root[data-theme="light"] .leiste { background: rgba(255, 255, 255, .7); }
+.marke { font-size: 1.35rem; font-weight: 900; }
+.marke em { font-style: normal; background: var(--verlauf); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.logo { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 10px; background: var(--verlauf); color: #fff; font-size: 1.1rem; }
+.leiste-link { color: var(--text); }
+.pille { font-size: .85rem; font-weight: 700; padding: .25rem .7rem; border-radius: 999px; background: var(--akzent-hell); color: var(--akzent); border: 1px solid var(--rand); white-space: nowrap; }
+
+/* Navigation als Pillen-Leiste */
+#nav { position: sticky; top: 3.6rem; z-index: 4; display: flex; flex-direction: row; gap: .5rem; overflow-x: auto; padding: .7rem 1.2rem;
+  max-width: 1400px; margin: 0 auto; scrollbar-width: thin; }
+#nav a { white-space: nowrap; border-radius: 999px; padding: .4rem .9rem; background: var(--karte); border: 1px solid var(--rand); font-weight: 600;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); transition: transform .15s, background .15s; }
+#nav a:hover { transform: translateY(-2px); background: var(--akzent-hell); }
+#nav a.aktiv { background: var(--verlauf); color: #fff; border-color: transparent; box-shadow: 0 6px 20px rgba(168, 85, 247, .35); }
+#nav .nav-start { margin-bottom: 0; }
+main#inhalt { max-width: 1400px; margin: 0 auto; padding: .6rem 1.2rem 2rem; }
+
+/* Karten im Glas-Look */
+.karte { background: var(--karte); border: 1px solid var(--rand); border-radius: 24px; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .18); }
+.lead { color: var(--gedimmt); }
+
+/* Startseite */
+.kopf-start h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 900; margin: .6rem 0 .2rem;
+  background: var(--verlauf); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.kopf-start .lead { font-size: 1.2rem; max-width: 52rem; }
+.raster { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.1rem; }
+.kachel { position: relative; overflow: hidden; padding-top: 1rem; border-radius: 24px; }
+.kachel::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; background: linear-gradient(90deg, var(--c1), var(--c2)); }
+.kachel::after { content: ""; position: absolute; right: -40px; top: -40px; width: 140px; height: 140px; border-radius: 50%;
+  background: radial-gradient(circle, var(--c1), transparent 70%); opacity: .35; transition: transform .3s; }
+.kachel:hover { transform: translateY(-6px) rotate(-.5deg); border-color: var(--c1); box-shadow: 0 16px 40px rgba(0,0,0,.35); box-shadow: 0 16px 40px color-mix(in srgb, var(--c1) 35%, transparent); }
+.kachel:hover::after { transform: scale(1.4); }
+.kachel strong { font-size: 1.2rem; }
+.kachel .emoji { font-size: 2.2rem; line-height: 1; }
+.kachel .spruch { color: var(--c1); font-weight: 700; font-size: .9rem; }
+.kachel.erkundet strong::after { content: " ✓"; color: var(--akzent3); }
+.symbol-svg { height: 70px; }
+.legende-karte h3 { color: var(--akzent); }
+
+/* Farben je Bauteil */
+[data-id="widerstand"], body[data-bauteil="widerstand"] { --c1: #fb923c; --c2: #ef4444; }
+[data-id="kondensator"], body[data-bauteil="kondensator"] { --c1: #a855f7; --c2: #6366f1; }
+[data-id="spule"], body[data-bauteil="spule"] { --c1: #4ade80; --c2: #14b8a6; }
+[data-id="diode"], body[data-bauteil="diode"] { --c1: #facc15; --c2: #f97316; }
+[data-id="led"], body[data-bauteil="led"] { --c1: #f472b6; --c2: #ef4444; }
+[data-id="zdiode"], body[data-bauteil="zdiode"] { --c1: #38bdf8; --c2: #6366f1; }
+[data-id="transistor"], body[data-bauteil="transistor"] { --c1: #22d3ee; --c2: #a855f7; }
+[data-id="mosfet"], body[data-bauteil="mosfet"] { --c1: #a3e635; --c2: #22c55e; }
+[data-id="potentiometer"], body[data-bauteil="potentiometer"] { --c1: #f59e0b; --c2: #ec4899; }
+[data-id="relais"], body[data-bauteil="relais"] { --c1: #818cf8; --c2: #22d3ee; }
+body { --c1: #22d3ee; --c2: #a855f7; }
+
+/* Bauteilseite */
+.bauteil-kopf { position: relative; padding: 1.4rem 1.6rem; border-radius: 28px; color: #fff; margin: .4rem 0 1.2rem;
+  background: linear-gradient(120deg, var(--c1), var(--c2)); box-shadow: 0 16px 50px rgba(0,0,0,.35); box-shadow: 0 16px 50px color-mix(in srgb, var(--c1) 35%, transparent); }
+.bauteil-kopf h1 { font-size: clamp(1.9rem, 4vw, 2.8rem); font-weight: 900; }
+.bauteil-kopf .lead { color: rgba(255, 255, 255, .92); font-size: 1.15rem; }
+.bauteil-kopf .emoji { font-size: 2.6rem; display: inline-block; animation: wippen 2.4s ease-in-out infinite; }
+.bauteil-kopf .spruch { display: block; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; font-size: .8rem; opacity: .9; margin-top: .2rem; }
+@keyframes wippen { 50% { transform: translateY(-5px) rotate(6deg); } }
+.symbol-gross { background: rgba(255, 255, 255, .92); border: 0; border-radius: 18px; }
+.symbol-gross .draht, .symbol-gross .symbol { stroke: #1e1b4b; } .symbol-gross .symbol { fill: #fff; }
+.symbol-gross .symbol.gefuellt, .symbol-gross .pfeilspitze, .symbol-gross .knoten { fill: #1e1b4b; }
+.symbol-gross .beschr, .symbol-gross .gross-beschr, .symbol-gross .klein-beschr, .symbol-gross text { fill: #1e1b4b; }   /* alle Beschriftungen auf der hellen Symbolfläche dunkel */
+
+.sim h3 { font-size: 1.3rem; background: linear-gradient(90deg, var(--c1), var(--c2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sim-buehne { background: var(--buehne); border-radius: 20px; border: 1px solid var(--rand); }
+.sim-tipp { display: inline-block; margin: -.1rem 0 .8rem; padding: .3rem .8rem; border-radius: 999px; background: var(--akzent-hell); color: var(--text); font-weight: 600; }
+.sim-tipp::before { content: "👆 "; }
+.anzeige { background: var(--flaeche); border: 1px solid var(--rand); border-radius: 14px; }
+.anz-wert { font-size: 1.1rem; color: var(--text); }
+.anzeige.hinweis { outline: 2px solid var(--akzent2); box-shadow: 0 0 18px rgba(244,114,182,.45); box-shadow: 0 0 18px color-mix(in srgb, var(--akzent2) 45%, transparent); }
+.regler-zeile output { color: var(--c1); }
+
+/* Bedienelemente */
+button, select { border-radius: 999px; background: var(--karte); border-color: var(--rand); font-weight: 600; }
+button:hover, select:hover { border-color: var(--c1); }
+select option { background: var(--karte-fest); color: var(--text); }
+.schalter-knopf.an { background: linear-gradient(120deg, var(--c1), var(--c2)); color: #fff; border-color: transparent; box-shadow: 0 6px 18px rgba(0,0,0,.4); box-shadow: 0 6px 18px color-mix(in srgb, var(--c1) 40%, transparent); }
+input[type=range] { -webkit-appearance: none; appearance: none; height: 8px; border-radius: 999px; background: linear-gradient(90deg, var(--c1), var(--c2)); outline: none; }
+input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 22px; height: 22px; border-radius: 50%; background: #fff; border: 4px solid var(--c2); box-shadow: 0 2px 10px rgba(0, 0, 0, .35); cursor: grab; }
+input[type=range]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: #fff; border: 4px solid var(--c2); cursor: grab; }
+
+/* Erklär-Abschnitte */
+.abschnitt h2 { font-size: 1.35rem; color: var(--text); }
+.abschnitt { border-top: 5px solid transparent; border-image: linear-gradient(90deg, var(--c1), var(--c2)) 1; border-radius: 0 0 24px 24px; }
+.formel { background: var(--akzent-hell); border-left: 4px solid var(--c1); }
+.merke { background: var(--flaeche); background: color-mix(in srgb, var(--akzent2) 14%, transparent); border-left-color: var(--akzent2); }
+.abschnitt td, .abschnitt th { border-bottom-color: var(--rand); }
+code { background: var(--akzent-hell); }
+
+/* Weiter-Leiste */
+.weiter-leiste { display: flex; justify-content: space-between; gap: 1rem; margin-top: 1.4rem; flex-wrap: wrap; }
+.knopf-gross { display: inline-block; padding: .8rem 1.3rem; border-radius: 999px; font-weight: 800; text-decoration: none; color: #fff;
+  background: linear-gradient(120deg, var(--c1), var(--c2)); box-shadow: 0 10px 30px rgba(0,0,0,.35); box-shadow: 0 10px 30px color-mix(in srgb, var(--c1) 35%, transparent); transition: transform .15s; }
+.knopf-gross:hover { transform: translateY(-3px) scale(1.02); }
+.knopf-gross.zurueck { background: var(--karte); color: var(--text); border: 1px solid var(--rand); box-shadow: none; }
+
+/* SVG: Neon-Leuchten */
+:root:not([data-theme="light"]) .e { filter: drop-shadow(0 0 3px var(--elektron)); }
+:root:not([data-theme="light"]) .h { filter: drop-shadow(0 0 3px var(--loch)); }
+:root:not([data-theme="light"]) .kurve { filter: drop-shadow(0 0 3px currentColor); }
+.arbeitspunkt { fill: var(--akzent2); }
+
+/* Maus-Hilfe im Bubble-Look */
+#hilfe-tip { background: var(--karte-fest); border: 0; border-radius: 18px; padding: .7rem .9rem; color: var(--text);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, .35), 0 0 0 2px var(--c1, #22d3ee); }
+#hilfe-tip b { color: var(--c1, #22d3ee); font-size: 1rem; }
+#hilfe-tip b::before { content: "💡 "; }
+.hat-hilfe.hilfe-aktiv, .hat-hilfe:focus-visible { filter: drop-shadow(0 0 3px var(--c1)) drop-shadow(0 0 10px var(--c1)); }
+
+.fuss { text-align: center; color: var(--gedimmt); font-size: .9rem; padding: 1rem 1rem 2rem; }
+
+body.bildmodus #nav, body.bildmodus .fuss, body.bildmodus .weiter-leiste { display: none; }
+body.bildmodus main#inhalt { padding-top: .6rem; }
+@media (max-width: 900px) {
+  #nav { top: 3.4rem; }
+  .leiste-rechts .leiste-link:first-of-type { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hintergrund span, .bauteil-kopf .emoji { animation: none; }
+}
+
+/* Gruppen und Suche */
+.nav-suche { border-radius: 999px; background: var(--karte); border-color: var(--rand); }
+#nav { flex-direction: column; align-items: stretch; overflow: visible; }
+#nav .nav-suche { max-width: 22rem; }
+.nav-liste, .nav-treffer { flex-direction: row; flex-wrap: wrap; gap: .5rem; }
+/* Die Pillenleiste wird mit jedem Bauteil länger. Sie ist deshalb zugeklappt und öffnet
+   sich als eigener Scrollbereich über dem Inhalt – mit deckendem Hintergrund. */
+#nav { gap: .5rem; background: rgba(11, 8, 32, .72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--rand); }
+:root[data-theme="light"] #nav { background: rgba(255, 255, 255, .82); }
+#nav .nav-schalter { display: inline-block; align-self: flex-start; width: auto; border-radius: 999px; padding: .4rem 1rem;
+  background: var(--karte); border: 1px solid var(--rand); color: var(--text); font-weight: 700; cursor: pointer; }
+#nav .nav-schalter:hover { background: var(--akzent-hell); }
+#nav .nav-panel { max-height: min(40vh, 22rem); overflow-y: auto; overscroll-behavior: contain;
+  background: var(--karte-fest); border: 1px solid var(--rand); border-radius: 18px; padding: .7rem .9rem;
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); box-shadow: 0 16px 40px rgba(0, 0, 0, .35); }
+#nav.zu .nav-panel { display: none; }
+.nav-gruppe { width: 100%; padding: 0; margin: .5rem 0 0; color: var(--c1); }
+.gruppen-titel { background: linear-gradient(90deg, var(--c1), var(--c2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.gruppen-titel .anzahl { color: var(--gedimmt); background: var(--flaeche); -webkit-text-fill-color: var(--gedimmt); }
+.gruppen-marke { color: rgba(255,255,255,.9); }
+
+/* Schmale Bildschirme */
+@media (max-width: 760px) {
+  /* Auf dem Handy bleibt nur die Kopfzeile stehen – sonst nimmt der stehende Streifen zu viel Platz */
+  #nav { position: static; padding: .5rem .8rem; }
+  #nav .nav-panel { max-height: 55vh; min-width: 0; }
+  /* lange Namen (z. B. „Transistor-Verstärker (Emitterschaltung)“) umbrechen statt die Seite zu verbreitern */
+  #nav .nav-panel a { white-space: normal; max-width: 100%; }
+  .leiste-rechts { gap: .45rem; }
+  .pille { font-size: .75rem; padding: .2rem .5rem; }
+}
