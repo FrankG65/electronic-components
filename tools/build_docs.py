@@ -23,7 +23,8 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gemeinsam import PROJEKT, server, chrome, gruppen  # noqa: E402
+from gemeinsam import PROJEKT, server, chrome, gruppen, version  # noqa: E402
+VERSION = version()
 from token_report import auswerten, erhalten  # noqa: E402
 import zahlen_aktualisieren  # noqa: E402
 
@@ -312,6 +313,29 @@ def gen_quellen(sp):
     return satz + f'<table class="quellenliste">{kopf}{"".join(zeilen)}</table>'
 
 
+def datenblatt_zahlen():
+    t = lies_json("datenblaetter.json", {"quellen": [], "werte": []})
+    g = sum(1 for w in t["werte"] if w.get("status") == "geprüft")
+    return g, len(t["werte"]) - g, len(t["quellen"])
+
+
+def gen_datenblattgruppen(sp):
+    """Geprüfte Werte und Richtwerte je Gruppe – aus datenblaetter.json, damit die Zahlen nie veralten."""
+    t = lies_json("datenblaetter.json", {"quellen": [], "werte": []})
+    kopf = T(sp, "<tr><th>Gruppe</th><th>Einträge</th><th>geprüft</th><th>Richtwert</th></tr>",
+             "<tr><th>Group</th><th>Entries</th><th>verified</th><th>typical value</th></tr>")
+    zeilen, sg, sr, se = [], 0, 0, 0
+    for gid, name_de, name_en, ids in gruppen():
+        if not ids:
+            continue
+        w = [x for x in t["werte"] if x["bauteil"] in ids]
+        g = sum(1 for x in w if x.get("status") == "geprüft")
+        sg, sr, se = sg + g, sr + len(w) - g, se + len(ids)
+        zeilen.append(f"<tr><td>{T(sp, name_de, name_en)}</td><td>{len(ids)}</td><td>{g}</td><td>{len(w) - g}</td></tr>")
+    zeilen.append(f"<tr><td><b>{T(sp, 'Summe', 'Total')}</b></td><td><b>{se}</b></td><td><b>{sg}</b></td><td><b>{sr}</b></td></tr>")
+    return f"<table>{kopf}{''.join(zeilen)}</table>"
+
+
 def gen_aenderungen(sp):
     try:
         fmt = "%d.%m.%Y %H:%M" if sp == "de" else "%d %b %Y, %H:%M"
@@ -414,11 +438,15 @@ def baue(basis, sp, args, glossar, commit):
         zahlen_aktualisieren.main_mit(animationen)
     ersatz = {"vorgaben": gen_vorgaben(sp), "bauteile": bauteile_html, "tests": gen_tests(sp), "zeitprotokoll": gen_zeitprotokoll(sp),
               "aenderungen": gen_aenderungen(sp), "glossar": gen_glossar(glossar, sp), "quellen": gen_quellen(sp), "browser": gen_browser(sp),
-              "zeichnungen": gen_zeichnungen(sp), "bauteilliste": gen_bauteilliste(bauteile_html, sp)}
+              "zeichnungen": gen_zeichnungen(sp), "bauteilliste": gen_bauteilliste(bauteile_html, sp),
+              "datenblattgruppen": gen_datenblattgruppen(sp)}
     kapitel = []
+    dbz = datenblatt_zahlen()
     for pfad in sorted(glob.glob(os.path.join(DOCS, s["quelle"], "[0-9][0-9]*_*.html"))):
         t = (re.sub(r"<!--GENERIERT:(\w+)-->", lambda m: ersatz.get(m.group(1), f"[?: {m.group(1)}]"), lies(pfad)).replace("{{PROJEKTPFAD}}", PROJEKTPFAD)
-                   .replace("{{BAUTEILZAHL}}", str(anzahl)).replace("{{ANIMATIONSZAHL}}", str(animationen)))
+                   .replace("{{BAUTEILZAHL}}", str(anzahl)).replace("{{ANIMATIONSZAHL}}", str(animationen))
+                   .replace("{{VERSION}}", VERSION[0]).replace("{{VERSIONSDATUM}}", VERSION[2] if sp == "de" else VERSION[3])
+                   .replace("{{GEPRUEFT}}", str(dbz[0])).replace("{{RICHTWERTE}}", str(dbz[1])).replace("{{DATENBLAETTER}}", str(dbz[2])))
         kapitel.append(f'<section class="kapitel">{t}</section>')
     inhalt, toc = nummeriere_und_toc("\n".join(kapitel))
     # Breite Tabellen bekommen einen eigenen Rahmen, damit sie in sich scrollen und nicht die Seite verbreitern
@@ -431,7 +459,8 @@ def baue(basis, sp, args, glossar, commit):
     stand = jetzt.strftime("%d.%m.%Y, %H:%M Uhr") if sp == "de" else jetzt.strftime("%d %B %Y, %H:%M")
     seite = (lies(os.path.join(DOCS, "vorlage", s["vorlage"])).replace("{{CSS}}", lies(os.path.join(DOCS, "vorlage", "doku.css")))
              .replace("{{TITEL}}", s["titel"]).replace("{{STAND}}", stand).replace("{{COMMIT}}", commit)
-             .replace("{{ANZAHL}}", str(anzahl)).replace("{{TOC}}", toc).replace("{{INHALT}}", inhalt).replace("{{PROJEKTPFAD}}", PROJEKTPFAD))
+             .replace("{{ANZAHL}}", str(anzahl)).replace("{{TOC}}", toc).replace("{{INHALT}}", inhalt).replace("{{PROJEKTPFAD}}", PROJEKTPFAD)
+             .replace("{{VERSION}}", VERSION[0]).replace("{{VERSIONSDATUM}}", VERSION[2] if sp == "de" else VERSION[3]))
     if os.path.expanduser("~") in seite and PROJEKTPFAD != PROJEKT:
         raise SystemExit(f"Doku ({sp}) enthält einen persönlichen Pfad – bitte Platzhalter verwenden.")
     if sp == "en" and (PROJEKT in seite or os.path.expanduser("~") in seite):

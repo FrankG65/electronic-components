@@ -1,5 +1,5 @@
 {
- "zeit": "2026-12-08T07:08:21+01:00",
+ "zeit": "2026-12-08T08:40:55+01:00",
  "ok": true,
  "anzahl_bauteile": 93,
  "pruefungen": [
@@ -2039,8 +2039,8 @@
    "ok": true
   },
   {
-   "pruefung": "Glossar: alle 377 Einträge zweisprachig",
-   "pruefung_en": "Glossary: all 377 entries bilingual",
+   "pruefung": "Glossar: alle 378 Einträge zweisprachig",
+   "pruefung_en": "Glossary: all 378 entries bilingual",
    "ok": true
   },
   {
@@ -2051,6 +2051,11 @@
   {
    "pruefung": "Genannte Bauteilzahl stimmt überall mit der Liste überein (93)",
    "pruefung_en": "The stated number of components matches the list everywhere (93)",
+   "ok": true
+  },
+  {
+   "pruefung": "Versionsnummer 1.0.0 (aus VERSION) auf allen Startseiten, Apps, Doku, PDFs, README und Browser-Test",
+   "pruefung_en": "Version number 1.0.0 (from VERSION) on all start pages, apps, documentation, PDFs, README and browser test",
    "ok": true
   },
   {

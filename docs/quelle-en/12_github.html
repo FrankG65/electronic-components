@@ -1,29 +1,42 @@
 <h2 id="github">GitHub export and publication</h2>
-<p>For publication there is a <b>separate, clean export</b> into its own folder with a <b>fresh Git history</b>. The original project folder stays unchanged and is not uploaded, so the old commits containing the personal path stay private.</p>
-<h3 id="github-export">Creating the export</h3>
+<p>For publication there is a <b>separate, clean export</b> in the subfolder <code>github-export</code> with its <b>own Git history</b>. The original project folder is not uploaded, so the main project’s commits containing the personal path stay private. The repository has been published; the export folder is connected to GitHub through GitHub Desktop.</p>
+<h3 id="github-export">Updating the export</h3>
 <pre class="befehl"><code>cd /path/to/project
 ./tools/github_export.sh</code></pre>
-<p>The script runs in six steps: self-test, copy files, anonymise the requirements file and re-point the links, rebuild the documentation inside the export (with a neutral path), strict check for personal data, create a fresh Git history with one commit. <b>Nothing is pushed.</b></p>
-<p>A different target folder can be given:</p>
+<p>The script runs in six steps: self-test, update the files, anonymise the requirements file and re-link references, rebuild the documentation in the export (with a neutral path), strict check for personal data, new commit. <b>Nothing is pushed.</b></p>
+<ul>
+  <li><b>The Git history is kept:</b> the existing <code>.git</code> in the export folder – including the connection to GitHub made by GitHub Desktop – is never deleted or re-created. Only if there is no <code>.git</code> yet does the script create one, once.</li>
+  <li><b>Updating the files:</b> everything except <code>.git</code> is rewritten from the project, so files that no longer exist in the project also disappear from the export.</li>
+  <li><b>Check for personal data:</b> across all files <i>and</i> across the content of the new commit (all added lines) including the commit message. If anything is found, the script stops before committing.</li>
+  <li><b>New commit:</b> with the version number and the subject of the main project’s latest commit, e.g. “Version {{VERSION}}: …”. A custom message can be passed as the second argument. If nothing has changed, no commit is made.</li>
+  <li><b>Version tag:</b> for every new version number in the file <code>VERSION</code> the script creates a local tag <code>vX.Y.Z</code> (currently <code>v{{VERSION}}</code>). An existing tag is never moved.</li>
+</ul>
+<p>Another target folder or a custom commit message:</p>
 <pre class="befehl"><code>cd /path/to/project
-./tools/github_export.sh ~/projects/component-simulator</code></pre>
+./tools/github_export.sh ./github-export "New components: …"</code></pre>
+<h3 id="github-aktualisieren">Workflow for updates</h3>
+<ol>
+  <li>Finish, test and commit the changes in the main project (for a new version, first update <code>VERSION</code> and <code>CHANGELOG.md</code>, see “Versioning”).</li>
+  <li>Run the export script (command above).</li>
+  <li>In GitHub Desktop, select the repository <code>github-export</code> and click <b>Push origin</b>. This sends the new commit and any new version tag to GitHub.</li>
+</ol>
 <h3 id="github-inhalt">What the export contains</h3>
 <table>
   <tr><th>Topic</th><th>In the export</th></tr>
-  <tr><td>Default language</td><td><b>English</b>: <code>index.html</code> is the English start page, the German one is <code>index-de.html</code> and is reachable through the language switch</td></tr>
+  <tr><td>Default language</td><td><b>English</b>: <code>index.html</code> is the English start page; the German one is <code>index-de.html</code>, reachable via the language switch</td></tr>
   <tr><td>Languages</td><td>both – all four app editions, both documentation websites and both PDFs</td></tr>
-  <tr><td>Paths</td><td>all commands use <code>/path/to/project</code> instead of a personal folder; the requirement “a cd command with every call” is kept</td></tr>
-  <tr><td>Personal data</td><td>none: no home path, no user name, no e-mail address, no log paths; the quoted requirements text uses placeholders</td></tr>
+  <tr><td>Version</td><td><code>VERSION</code> and <code>CHANGELOG.md</code>; the version number is shown on all start pages, in the apps, in the documentation and in the README</td></tr>
+  <tr><td>Paths</td><td>all commands use <code>/path/to/project</code> instead of the personal folder; the rule “cd command in every call” is kept</td></tr>
+  <tr><td>Personal data</td><td>none: no home path, no user name, no e-mail address, no log paths; the quoted requirements text contains placeholders</td></tr>
   <tr><td>Licence</td><td><code>LICENSE</code> with the MIT licence, “Copyright (c) 2026 FrankG65” (year and name are set at the top of <code>tools/github_export.sh</code>)</td></tr>
-  <tr><td>README</td><td>English project description with images, quick start and project structure</td></tr>
-  <tr><td>Git</td><td>a new repository with exactly one commit; the original folder and its history are left out</td></tr>
+  <tr><td>README</td><td>English project description with pictures, quick start and project structure</td></tr>
+  <tr><td>Git</td><td>the export’s own history: one commit per export, one tag per version; the main project and its history stay out</td></tr>
 </table>
-<h3 id="github-upload">Uploading with GitHub Desktop</h3>
+<h3 id="github-upload">First upload (already done)</h3>
 <ol>
-  <li>In GitHub Desktop choose <b>File → Add Local Repository…</b> and select the <code>github-export</code> folder.</li>
-  <li>Click <b>Publish repository</b> at the top, choose a name (e.g. <code>electronic-components-simulator</code>) and decide whether the repository should be public or private. Clear “Keep this code private” to make it public.</li>
-  <li>After every new package, create the export again. Because this creates a fresh history, use <b>Publish</b> or <b>Push</b> again in GitHub Desktop; for an already published repository a <i>force push</i> is needed, or copy the files into the existing clone and commit there.</li>
+  <li>In GitHub Desktop choose <b>File → Add Local Repository…</b> and select the folder <code>github-export</code>.</li>
+  <li>Click <b>Publish repository</b>, choose a name and decide whether the repository is public or private.</li>
 </ol>
-<p class="merke">Before every upload the export script automatically checks for personal data. The check can also be run on its own:</p>
+<p class="merke">Before every commit the export script automatically checks for personal data. The check can also be run on its own:</p>
 <pre class="befehl"><code>cd /path/to/project/github-export
 python3 tools/veroeffentlichung_pruefen.py --alle --erlaubt FrankG65</code></pre>

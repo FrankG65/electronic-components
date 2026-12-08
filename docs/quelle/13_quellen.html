@@ -29,21 +29,8 @@ python3 tools/datenblatt.py bericht</code></pre>
 </table>
 <p>Für Hersteller, die automatische Abrufe abweisen, lassen sich die Werte über eine andere Quelle desselben Bauteils belegen (anderer Hersteller derselben Typnummer, Distributor-Produktseite) oder von Hand aus dem Datenblatt nachtragen.</p>
 <h3 id="quellen-vollpruefung">Prüfung aller Bauteile</h3>
-<p>Im Dezember 2026 wurden die Kennwerte <b>aller 93 Einträge</b> gegen Hersteller-Datenblätter geprüft: je Bauteil 3–8 Kernwerte konkreter Referenztypen (bei Schaltungen die verwendeten Bauteile), jeder Wert mit Fundstelle im PDF-Text. Abweichungen wurden in den Bauteiltexten (Deutsch und Englisch) korrigiert – insgesamt 72 Korrekturen, z. B. P<sub>tot</sub> des BC557 (625 statt 500 mW), Grenzfrequenz des NE555 (≈ 100 kHz statt 500 kHz) oder Empfindlichkeit des SM58 (1,6 mV/Pa). Gesperrte Server wurden nicht umgangen; dann diente eine andere offizielle Quelle (anderer Hersteller desselben Typs, Distributor).</p>
-<table>
-  <tr><th>Gruppe</th><th>Einträge</th><th>geprüft</th><th>Richtwert</th></tr>
-  <tr><td>Grundlagen</td><td>4</td><td>24</td><td>0</td></tr>
-  <tr><td>Weitere passive Bauteile</td><td>12</td><td>69</td><td>4</td></tr>
-  <tr><td>Dioden</td><td>10</td><td>53</td><td>5</td></tr>
-  <tr><td>Transistoren</td><td>8</td><td>44</td><td>1</td></tr>
-  <tr><td>Thyristoren</td><td>3</td><td>16</td><td>2</td></tr>
-  <tr><td>Integrierte Schaltungen</td><td>13</td><td>136</td><td>5</td></tr>
-  <tr><td>Elektromechanik und Wandler</td><td>12</td><td>81</td><td>12</td></tr>
-  <tr><td>Sensoren</td><td>9</td><td>56</td><td>3</td></tr>
-  <tr><td>Quellen und Leuchtmittel</td><td>9</td><td>43</td><td>8</td></tr>
-  <tr><td>Schaltungen</td><td>13</td><td>75</td><td>0</td></tr>
-  <tr><td><b>Summe</b></td><td><b>93</b></td><td><b>597</b></td><td><b>40</b></td></tr>
-</table>
+<p>Im Dezember 2026 wurden die Kennwerte <b>aller 93 Einträge</b> gegen {{DATENBLAETTER}} Hersteller-Datenblätter geprüft: je Bauteil 3–8 Kernwerte konkreter Referenztypen (bei Schaltungen die verwendeten Bauteile), jeder Wert mit Fundstelle im PDF-Text. Abweichungen wurden in den Bauteiltexten (Deutsch und Englisch) korrigiert – insgesamt 72 Korrekturen, z. B. P<sub>tot</sub> des BC557 (625 statt 500 mW), Grenzfrequenz des NE555 (≈ 100 kHz statt 500 kHz) oder Empfindlichkeit des SM58 (1,6 mV/Pa). Gesperrte Server wurden nicht umgangen; dann diente eine andere offizielle Quelle (anderer Hersteller desselben Typs, Distributor).</p>
+<!--GENERIERT:datenblattgruppen-->
 <p>Nicht oder nur teilweise belegt (Werte bleiben „Richtwert“):</p>
 <ul>
   <li>Kapazitätsdiode: 1SV149 (Toshiba) nicht erreichbar; BB212 nur als Original-Philips-PDF auf einer Spiegelseite (NXP 404, Nexperia 403)</li>

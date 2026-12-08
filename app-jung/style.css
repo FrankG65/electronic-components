@@ -39,6 +39,7 @@ h1, h2, h3 { letter-spacing: -.01em; }
 .leiste { background: rgba(11, 8, 32, .55); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--rand); }
 :root[data-theme="light"] .leiste { background: rgba(255, 255, 255, .7); }
 .marke { font-size: 1.35rem; font-weight: 900; }
+.versionsnummer { font-size: .72rem; font-weight: 700; color: var(--gedimmt); margin-left: .35rem; white-space: nowrap; -webkit-text-fill-color: var(--gedimmt); }
 .marke em { font-style: normal; background: var(--verlauf); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .logo { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 10px; background: var(--verlauf); color: #fff; font-size: 1.1rem; }
 .leiste-link { color: var(--text); }

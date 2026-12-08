@@ -1,0 +1,28 @@
+<h2 id="versionierung">Versioning</h2>
+<p>Current state: <b>version {{VERSION}}</b> of {{VERSIONSDATUM}}.</p>
+<p>The version number lives in exactly one place, the file <code>VERSION</code> (line 1: number, line 2: date). The documentation build inserts it everywhere: on both start pages, in the header of all four app editions, in the header and title page of the documentation websites and PDFs, in the README and in the browser test. The self-test checks that all these pages show the number from <code>VERSION</code>.</p>
+<h3 id="versionierung-regel">Rule (Semantic Versioning)</h3>
+<table>
+  <tr><th>Part</th><th>When to increase</th><th>Example</th></tr>
+  <tr><td><b>Patch</b> x.y.<b>Z</b></td><td>bug fixes and corrections: drawings, values, texts, layout</td><td>1.0.0 → 1.0.1</td></tr>
+  <tr><td><b>Minor</b> x.<b>Y</b>.0</td><td>new components, circuits or functions</td><td>1.0.1 → 1.1.0</td></tr>
+  <tr><td><b>Major</b> <b>X</b>.0.0</td><td>fundamental rework (structure, interface, data format)</td><td>1.4.2 → 2.0.0</td></tr>
+</table>
+<p>Steps for a new version: change number and date in <code>VERSION</code>, add an entry to <code>CHANGELOG.md</code> and to this chapter, build and test the documentation, commit, then run the GitHub export. The export script creates the tag <code>v</code> + version number.</p>
+<pre class="befehl"><code>cd /path/to/project
+./build_docs.sh
+./tools/github_export.sh</code></pre>
+<h3 id="versionierung-aenderungen">Versions</h3>
+<p>The same list is kept in <code>CHANGELOG.md</code>.</p>
+<h4>1.0.0 – 8 December 2026</h4>
+<p>First published version.</p>
+<ul>
+  <li><b>93 entries</b> in 10 groups: basics, passive components, diodes, transistors, thyristors, integrated circuits, electromechanics and transducers, sensors, sources and lamps, and 13 complete circuits.</li>
+  <li><b>105 interactive animations</b> with sliders, meters and mouse help for every part of the drawings.</li>
+  <li><b>Two interfaces</b> (classic and “young”), each in <b>English and German</b>; light and dark mode; search and collapsible navigation.</li>
+  <li><b>Circuit symbols to IEC 60617</b> from a common symbol library; automatic geometry check of every drawing in every control position (loose wire ends, lines through labels, crossings without a wire bridge).</li>
+  <li><b>Datasheet check:</b> the ratings of all entries were checked against {{DATENBLAETTER}} manufacturers’ datasheets – {{GEPRUEFT}} values verified with a link to the source, {{RICHTWERTE}} typical values where no datasheet was available.</li>
+  <li><b>MOSFET symbols</b> as enhancement types with optional body diode; lithium battery protection circuit with a common drain as in the FS8205A.</li>
+  <li><b>Documentation</b> as website and PDF in both languages, with glossary, drawing review log, test results, time and token log.</li>
+  <li><b>Self-test and browser test</b> in Chrome, Firefox, Brave and Opera, including layout checks at phone width.</li>
+</ul>

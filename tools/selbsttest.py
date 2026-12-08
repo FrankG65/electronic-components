@@ -11,11 +11,12 @@ import html
 import json
 import os
 import re
+import subprocess
 import sys
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gemeinsam import PROJEKT, server, chrome, browser_ergebnisse, browser_ergebnisse_leeren, bauteil_ids  # noqa: E402
+from gemeinsam import PROJEKT, server, chrome, browser_ergebnisse, browser_ergebnisse_leeren, bauteil_ids, version as projekt_version  # noqa: E402
 import browser as browser_modul  # noqa: E402
 
 SEITEN = ["/index.html", "/index-en.html", "/app/index.html", "/app/style.css", "/app/core.js",
@@ -173,6 +174,30 @@ def main():
     pruefe(not falsch, f"Genannte Bauteilzahl stimmt überall mit der Liste überein ({soll})",
            f"The stated number of components matches the list everywhere ({soll})",
            f"Abweichende Angaben (richtig wären {soll}): {falsch}")
+
+    # 5c) Versionsnummer aus VERSION auf allen Seiten, die sie zeigen sollen
+    nummer = projekt_version()[0]
+    falsch = []
+    for datei in ("index.html", "index-en.html", "index-de.html", "README.md", "test.html", "app/index.html", "app-en/index.html",
+                  "app-jung/index.html", "app-jung-en/index.html", "docs/site/index.html", "docs/site-en/index.html"):
+        pfad = os.path.join(PROJEKT, datei)
+        if not os.path.exists(pfad):
+            if datei != "index-de.html" and datei != "index-en.html":
+                falsch.append(f"{datei}: fehlt")
+            continue
+        text = re.sub(r"<!--.*?-->", "", open(pfad, encoding="utf-8").read(), flags=re.S)
+        gefunden = set(re.findall(r"(?:\bVersion|\bv)\s*(\d+\.\d+\.\d+)", text))
+        if gefunden != {nummer}:
+            falsch.append(f"{datei}: {sorted(gefunden) or 'keine Versionsangabe'}")
+    for pdf in PDFS:
+        pfad = os.path.join(PROJEKT, pdf)
+        if os.path.exists(pfad):
+            erste = subprocess.run(["pdftotext", "-l", "1", pfad, "-"], capture_output=True, text=True).stdout
+            if nummer not in erste:
+                falsch.append(f"{pdf}: Titelseite ohne Version {nummer}")
+    pruefe(not falsch, f"Versionsnummer {nummer} (aus VERSION) auf allen Startseiten, Apps, Doku, PDFs, README und Browser-Test",
+           f"Version number {nummer} (from VERSION) on all start pages, apps, documentation, PDFs, README and browser test",
+           f"Fehlende oder abweichende Versionsangaben: {falsch}")
 
     # 6) PDFs gültig (werden vom Doku-Build erzeugt)
     for pdf in PDFS:

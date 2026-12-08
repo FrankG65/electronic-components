@@ -15,7 +15,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gemeinsam import PROJEKT, gruppen, bauteil_ids  # noqa: E402
+from gemeinsam import PROJEKT, gruppen, bauteil_ids, version  # noqa: E402
 
 
 def ersetze(pfad, name, text):
@@ -42,7 +42,12 @@ def alte_animationszahl():
     return int(m.group(1)) if m else 0
 
 
+VERSION_SEITEN = ["index.html", "index-en.html", "index-de.html", "README.md", "test.html",
+                  "app/index.html", "app-en/index.html", "app-jung/index.html", "app-jung-en/index.html"]
+
+
 def main_mit(animationen=None):
+    nummer, _, datum_de, datum_en = version()
     n = len(bauteil_ids())
     anim = animationen or alte_animationszahl()
     gefuellt = [g for g in gruppen() if g[3]]
@@ -60,10 +65,18 @@ def main_mit(animationen=None):
         (os.path.join(PROJEKT, "README.md"), "bauteile", str(n)),
         (os.path.join(PROJEKT, "README.md"), "animationen", str(anim)),
         (os.path.join(PROJEKT, "README.md"), "gruppen", liste_en),
+        # Versionsnummer und -datum aus der Datei VERSION
+        *[(os.path.join(PROJEKT, f), "version", nummer) for f in VERSION_SEITEN],
+        (os.path.join(PROJEKT, "index.html"), "datum_de" if os.path.exists(os.path.join(PROJEKT, "index-en.html")) else "datum_en",
+         datum_de if os.path.exists(os.path.join(PROJEKT, "index-en.html")) else datum_en),
+        (os.path.join(PROJEKT, "index-en.html"), "datum_en", datum_en),
+        (os.path.join(PROJEKT, "index-de.html"), "datum_de", datum_de),
+        (os.path.join(PROJEKT, "README.md"), "datum_en", datum_en),
+        (os.path.join(PROJEKT, "test.html"), "datum_de", datum_de),
     ]:
         if ersetze(pfad, name, text):
             geaendert.append(f"{os.path.basename(pfad)}:{name}")
-    print(f"Zahlen: {n} Bauteile, {anim} Animationen, {len(gefuellt)} Gruppen ({liste_de})")
+    print(f"Version {nummer} ({datum_de}) – Zahlen: {n} Bauteile, {anim} Animationen, {len(gefuellt)} Gruppen ({liste_de})")
     print("geändert / changed:", ", ".join(geaendert) if geaendert else "nichts / nothing")
     return 0
 

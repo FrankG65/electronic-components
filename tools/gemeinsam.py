@@ -27,6 +27,19 @@ def finde_chrome():
     raise SystemExit("Kein Chrome/Chromium gefunden – bitte google-chrome oder chromium installieren.")
 
 
+MONATE_DE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+MONATE_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def version():
+    """Versionsnummer und Datum aus der Datei VERSION (Zeile 1: x.y.z, Zeile 2: JJJJ-MM-TT).
+    Liefert (nummer, datum_iso, datum_de, datum_en)."""
+    zeilen = [z.strip() for z in open(os.path.join(PROJEKT, "VERSION"), encoding="utf-8").read().splitlines() if z.strip()]
+    nummer, datum = zeilen[0], zeilen[1]
+    j, m, t = (int(x) for x in datum.split("-"))
+    return nummer, datum, f"{t}. {MONATE_DE[m - 1]} {j}", f"{t} {MONATE_EN[m - 1]} {j}"
+
+
 def gruppen():
     """Liest die Bauteilgruppen aus app/laden.js – die einzige Stelle, an der die Bauteile eingetragen sind.
     Reads the component groups from app/laden.js, the single place where components are registered.

@@ -2,6 +2,8 @@
 
 # Simulation of Electronic Components
 
+**Version <!--ZAHLEN:version-->1.0.0<!--/ZAHLEN-->** of <!--ZAHLEN:datum_en-->8 December 2026<!--/ZAHLEN--> · [Changelog](CHANGELOG.md)
+
 An interactive learning app that explains electronic components – their construction, how they work and how they interact – with **animations that show what happens inside**. It runs completely offline in any modern browser: plain HTML, CSS and JavaScript, no build step, no dependencies.
 
 ![Start page of the “young” edition](docs/site-en/bilder/jung-start.png)

@@ -17,6 +17,7 @@
     background: linear-gradient(135deg, #0f766e, #2563eb); color: #fff; margin-bottom: .6rem; }
   h1 { font-size: clamp(1.8rem, 4.5vw, 2.7rem); margin: .2rem 0 .4rem; line-height: 1.15; }
   .kopf p { color: var(--gedimmt); margin: 0 auto; max-width: 40rem; }
+  .kopf .versionszeile { margin-top: .6rem; font-size: .9rem; }
   .wahl { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
   .version { display: flex; flex-direction: column; text-decoration: none; color: inherit; border-radius: 22px; overflow: hidden;
     background: var(--karte); border: 1px solid var(--rand); transition: transform .18s, box-shadow .18s; }
@@ -58,6 +59,7 @@
     <div class="logo" aria-hidden="true">⏚</div>
     <h1>Simulation of Electronic Components</h1>
     <p><!--ZAHLEN:bauteile-->93<!--/ZAHLEN--> components with <!--ZAHLEN:animationen-->105<!--/ZAHLEN--> interactive animations and mouse help. Choose your interface:</p>
+    <p class="versionszeile">Version <!--ZAHLEN:version-->1.0.0<!--/ZAHLEN--> of <!--ZAHLEN:datum_en-->8 December 2026<!--/ZAHLEN--> · <a href="docs/site-en/index.html#versionierung">Changes</a></p>
   </header>
   <div class="wahl">
     <a class="version klassisch" href="app-en/index.html">

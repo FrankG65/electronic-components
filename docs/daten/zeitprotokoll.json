@@ -263,6 +263,15 @@
    "details_en": "Symbol library: MOSFET option body (N-channel anode at the source, P-channel anode at the drain) with mouse help; Li-ion protection circuit corrected to a common drain as in the FS8205A, both body diodes with mouse help, new operating case “after deep discharge” (pre-charge through the glowing body diode until release at 3.0 V, V_ODR from the DW01A datasheet); inverter with body diodes",
    "start": "2026-12-08T05:27:00+01:00",
    "ende": "2026-12-08T06:20:00+01:00"
+  },
+  {
+   "nr": 29,
+   "aufgabe": "Export-Skript mit fortlaufender Historie, Versionsnummer 1.0.0",
+   "details": "Export-Skript behält die .git (Remote aus GitHub Desktop), aktualisiert die Dateien, prüft auf persönliche Daten auch im neuen Commit und in der Nachricht, legt einen normalen Commit und den Tag v1.0.0 an; zentrale Datei VERSION, Anzeige auf Startseiten, in allen Apps, Doku-Websites, PDF-Titelseiten, README und Browser-Test; CHANGELOG.md und Kapitel Versionierung; Selbsttest prüft die Versionsangaben; Datenblattzahlen in der Doku werden jetzt erzeugt",
+   "aufgabe_en": "Export script with continuous history, version number 1.0.0",
+   "details_en": "Export script keeps the .git (remote from GitHub Desktop), updates the files, checks for personal data also in the new commit and its message, makes a normal commit and the tag v1.0.0; central file VERSION, shown on start pages, in all apps, documentation websites, PDF title pages, README and browser test; CHANGELOG.md and chapter Versioning; self-test checks the version numbers; datasheet counts in the documentation are now generated",
+   "start": "2026-12-08T07:27:00+01:00",
+   "ende": "2026-12-08T08:30:00+01:00"
   }
  ]
 }

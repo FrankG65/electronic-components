@@ -21,13 +21,13 @@
 <body>
 <header class="kopf">
   <span class="marke"><img class="logo-bild" src="../../assets/icon/icon-64.png" alt="" width="22" height="22"> {{TITEL}} – Dokumentation</span>
-  <span class="kopf-rechts">Stand {{STAND}} · <a href="../site-en/index.html" lang="en">🇬🇧 English</a> · <a href="../../index-de.html">Zur App ▶</a></span>
+  <span class="kopf-rechts">Version {{VERSION}} · Stand {{STAND}} · <a href="../site-en/index.html" lang="en">🇬🇧 English</a> · <a href="../../index-de.html">Zur App ▶</a></span>
 </header>
 
 <section class="titelseite">
   <div class="band">
     <img class="band-logo" src="../../assets/icon/icon-128.png" alt="" width="72" height="72">
-    <p class="ober">Projektdokumentation</p>
+    <p class="ober">Projektdokumentation · Version {{VERSION}}</p>
     <h1>{{TITEL}}</h1>
     <p class="unter">Interaktive Lern-App: Aufbau, Funktionsweise und Wechselwirkungen elektronischer Bauteile – mit Animationen</p>
   </div>
@@ -41,7 +41,8 @@
   </svg>
   <dl class="meta">
     <dt>Stand</dt><dd>{{STAND}}</dd>
-    <dt>Version (Git-Commit)</dt><dd><code>{{COMMIT}}</code></dd>
+    <dt>Version</dt><dd>{{VERSION}} vom {{VERSIONSDATUM}}</dd>
+    <dt>Git-Commit</dt><dd><code>{{COMMIT}}</code></dd>
     <dt>Bauteile in der App</dt><dd>{{ANZAHL}}</dd>
     <dt>Auftraggeber</dt><dd>[Name]</dd>
     <dt>Umsetzung</dt><dd>Claude (KI-Assistent von Anthropic) über Claude Remote Control</dd>

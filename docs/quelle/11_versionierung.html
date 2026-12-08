@@ -1,0 +1,27 @@
+<h2 id="versionierung">Versionierung</h2>
+<p>Aktueller Stand: <b>Version {{VERSION}}</b> vom {{VERSIONSDATUM}}.</p>
+<p>Die Versionsnummer steht an genau einer Stelle, in der Datei <code>VERSION</code> (Zeile 1: Nummer, Zeile 2: Datum). Beim Doku-Build wird sie überall eingesetzt: auf beiden Startseiten, in der Kopfzeile aller vier App-Fassungen, in Kopf und Titelseite der Doku-Websites und PDFs, in der README und im Browser-Test. Der Selbsttest prüft, dass alle diese Seiten die Nummer aus <code>VERSION</code> zeigen.</p>
+<h3 id="versionierung-regel">Regel (Semantic Versioning)</h3>
+<table>
+  <tr><th>Teil</th><th>Wann erhöhen</th><th>Beispiel</th></tr>
+  <tr><td><b>Patch</b> x.y.<b>Z</b></td><td>Fehlerkorrekturen: Zeichnungen, Werte, Texte, Layout</td><td>1.0.0 → 1.0.1</td></tr>
+  <tr><td><b>Minor</b> x.<b>Y</b>.0</td><td>neue Bauteile, Schaltungen oder Funktionen</td><td>1.0.1 → 1.1.0</td></tr>
+  <tr><td><b>Major</b> <b>X</b>.0.0</td><td>grundlegender Umbau (Aufbau, Oberfläche, Datenformat)</td><td>1.4.2 → 2.0.0</td></tr>
+</table>
+<p>Ablauf für eine neue Version: Nummer und Datum in <code>VERSION</code> ändern, einen Eintrag in <code>CHANGELOG.md</code> (englisch) und hier im Kapitel ergänzen, Doku bauen und testen, committen, dann den GitHub-Export laufen lassen. Das Exportskript setzt dabei den Tag <code>v</code> + Versionsnummer.</p>
+<pre class="befehl"><code>cd "{{PROJEKTPFAD}}"
+./build_docs.sh
+./tools/github_export.sh</code></pre>
+<h3 id="versionierung-aenderungen">Versionen</h3>
+<h4>1.0.0 – 8. Dezember 2026</h4>
+<p>Erste veröffentlichte Version.</p>
+<ul>
+  <li><b>93 Einträge</b> in 10 Gruppen: Grundlagen, passive Bauteile, Dioden, Transistoren, Thyristoren, integrierte Schaltungen, Elektromechanik und Wandler, Sensoren, Quellen und Leuchtmittel sowie 13 vollständige Schaltungen.</li>
+  <li><b>105 interaktive Animationen</b> mit Reglern, Messanzeigen und Maus-Hilfe für jedes Teil der Zeichnungen.</li>
+  <li><b>Zwei Oberflächen</b> (klassisch und „Jung“), jeweils auf <b>Deutsch und Englisch</b>; hell und dunkel; Suche und zuklappbare Navigation.</li>
+  <li><b>Schaltzeichen nach DIN EN 60617</b> aus einer gemeinsamen Symbolbibliothek; automatische Geometrieprüfung jeder Zeichnung in jeder Reglerstellung (lose Leitungsenden, Linien durch Beschriftungen, Kreuzungen ohne Leitungsbrücke).</li>
+  <li><b>Datenblattprüfung:</b> Die Kennwerte aller Einträge wurden gegen {{DATENBLAETTER}} Hersteller-Datenblätter geprüft – {{GEPRUEFT}} Werte mit Link zur Quelle belegt, {{RICHTWERTE}} Richtwerte, wo kein Datenblatt erreichbar war.</li>
+  <li><b>MOSFET-Schaltzeichen</b> als Anreicherungstyp mit wahlweiser Body-Diode; Schutzschaltung des Lithium-Akkus mit gemeinsamem Drain wie im FS8205A.</li>
+  <li><b>Dokumentation</b> als Website und PDF in beiden Sprachen, mit Glossar, Zeichnungsprüfprotokoll, Testergebnissen, Zeit- und Tokenprotokoll.</li>
+  <li><b>Selbsttest und Browser-Test</b> in Chrome, Firefox, Brave und Opera, auch mit Layoutprüfung in Handybreite.</li>
+</ul>

@@ -21,13 +21,13 @@
 <body>
 <header class="kopf">
   <span class="marke"><img class="logo-bild" src="../../assets/icon/icon-64.png" alt="" width="22" height="22"> {{TITEL}} – Documentation</span>
-  <span class="kopf-rechts">As of {{STAND}} · <a href="../site/index.html" lang="de">🇩🇪 Deutsch</a> · <a href="../../index.html">Open the app ▶</a></span>
+  <span class="kopf-rechts">Version {{VERSION}} · as of {{STAND}} · <a href="../site/index.html" lang="de">🇩🇪 Deutsch</a> · <a href="../../index.html">Open the app ▶</a></span>
 </header>
 
 <section class="titelseite">
   <div class="band">
     <img class="band-logo" src="../../assets/icon/icon-128.png" alt="" width="72" height="72">
-    <p class="ober">Project documentation</p>
+    <p class="ober">Project documentation · Version {{VERSION}}</p>
     <h1>{{TITEL}}</h1>
     <p class="unter">Interactive learning app: construction, operation and interaction of electronic components – with animations</p>
   </div>
@@ -41,7 +41,8 @@
   </svg>
   <dl class="meta">
     <dt>As of</dt><dd>{{STAND}}</dd>
-    <dt>Version (Git commit)</dt><dd><code>{{COMMIT}}</code></dd>
+    <dt>Version</dt><dd>{{VERSION}} of {{VERSIONSDATUM}}</dd>
+    <dt>Git commit</dt><dd><code>{{COMMIT}}</code></dd>
     <dt>Components in the app</dt><dd>{{ANZAHL}}</dd>
     <dt>Languages</dt><dd>English and German</dd>
     <dt>Implementation</dt><dd>Claude (AI assistant by Anthropic) via Claude Remote Control</dd>

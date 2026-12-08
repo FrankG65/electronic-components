@@ -4335,5 +4335,25 @@
    "TE",
    "TE Connectivity"
   ]
+ },
+ {
+  "begriff": "VERSION / CHANGELOG",
+  "erklaerung": "Zwei Dateien im Projektordner: VERSION enthält die aktuelle Versionsnummer (z. B. 1.0.0) und ihr Datum, CHANGELOG.md die Liste der Änderungen je Version. Die Nummer folgt der semantischen Versionierung (Major.Minor.Patch).",
+  "auch": [
+   "VERSION",
+   "CHANGELOG",
+   "CHANGELOG.md",
+   "Versionsnummer",
+   "Semantic Versioning"
+  ],
+  "begriff_en": "VERSION / CHANGELOG",
+  "erklaerung_en": "Two files in the project folder: VERSION holds the current version number (e.g. 1.0.0) and its date, CHANGELOG.md the list of changes per version. The number follows semantic versioning (major.minor.patch).",
+  "auch_en": [
+   "VERSION",
+   "CHANGELOG",
+   "CHANGELOG.md",
+   "version number",
+   "Semantic Versioning"
+  ]
  }
 ]
